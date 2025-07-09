@@ -1,0 +1,90 @@
+{
+  "publications": [
+    {
+      "title": "On the use of trajectory data for tackling data scarcity.",
+      "year": 2025,
+      "month": 0,
+      "day": 14,
+      "authors": "Gerard Pons, Besim Bilalli, Alberto Abelló, Santiago Blanco Sánchez",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2025.102523",
+      "pages": "102523"
+    },
+    {
+      "title": "Towards Continuous Experiment-Driven MLOps.",
+      "year": 2025,
+      "month": 0,
+      "day": 4,
+      "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "CAIN",
+      "url": "https://doi.org/10.1109/CAIN66642.2025.00018",
+      "pages": "89-94"
+    },
+    {
+      "title": "Towards Continuous Experiment-driven MLOps.",
+      "year": 2025,
+      "month": null,
+      "day": 11,
+      "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2503.03455",
+      "pages": "Unknown"
+    },
+    {
+      "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
+      "year": 2025,
+      "month": null,
+      "day": 20,
+      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2505.02737",
+      "pages": "Unknown"
+    },
+    {
+      "title": "Capturing Analytical Intents from Text.",
+      "year": 2024,
+      "month": 0,
+      "day": 22,
+      "authors": "Gerard Pons, Miona Dimic, Besim Bilalli",
+      "venue": "ADBIS (Short Papers)",
+      "url": "https://doi.org/10.1007/978-3-031-70421-5_8",
+      "pages": "81-94"
+    },
+    {
+      "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
+      "year": 2024,
+      "month": 0,
+      "day": 22,
+      "authors": "Gerard Pons Recasens, Besim Bilalli, Anna Queralt",
+      "venue": "ISWC (1)",
+      "url": "https://doi.org/10.1007/978-3-031-77844-5_9",
+      "pages": "162-179"
+    },
+    {
+      "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
+      "year": 2024,
+      "month": 0,
+      "day": 11,
+      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2411.01023",
+      "pages": "Unknown"
+    },
+    {
+      "title": "Learning fishing information from AIS data.",
+      "year": 2022,
+      "month": 0,
+      "day": 11,
+      "authors": "Gerard Pons Recasens, Besim Bilalli, Alberto Abelló, Santiago Blanco Sánchez",
+      "venue": "HANIMOB@SIGSPATIAL",
+      "url": "https://doi.org/10.1145/3557921.3565543",
+      "pages": "9-18"
+    }
+  ],
+  "metadata": {
+    "lastUpdated": "2025-07-09T11:27:01.088Z",
+    "personID": "12/9794-1",
+    "minYear": 2000,
+    "count": 8
+  }
+}
