@@ -264,38 +264,7 @@ jobs:
                     fs.writeFileSync(filename, JSON.stringify(fileData, null, 2));
                     console.log(`   ✓ Saved ${filename} (${data.publications.length} publications)`);
                 }
-                
-                // Save combined file
-                const allPublicationsData = {
-                    publications: allPublications,
-                    metadata: {
-                        lastUpdated: new Date().toISOString(),
-                        totalCount: allPublications.length,
-                        sources: Object.keys(personalDictionary).length,
-                        generatedBy: 'GitHub Action'
-                    }
-                };
-                
-                fs.writeFileSync('data/all-publications.json', JSON.stringify(allPublicationsData, null, 2));
-                console.log(`   ✓ Saved data/all-publications.json (${allPublications.length} publications)`);
-                
-                // Create a summary file
-                const summary = {
-                    lastUpdated: new Date().toISOString(),
-                    totalPublications: allPublications.length,
-                    individualCounts: Object.fromEntries(
-                        Object.entries(individualFiles).map(([key, data]) => [key, data.publications.length])
-                    ),
-                    errors: Object.fromEntries(
-                        Object.entries(individualFiles)
-                            .filter(([key, data]) => data.error)
-                            .map(([key, data]) => [key, data.error])
-                    )
-                };
-                
-                fs.writeFileSync('data/summary.json', JSON.stringify(summary, null, 2));
-                console.log(`   ✓ Saved data/summary.json`);
-                
+              
                 console.log('\n🎉 All files saved successfully!');
                 
             } catch (error) {
