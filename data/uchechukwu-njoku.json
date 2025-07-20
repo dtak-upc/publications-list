@@ -11,6 +11,16 @@
       "pages": "126191"
     },
     {
+      "title": "Towards fair machine learning using many-objective feature selection.",
+      "year": 2025,
+      "month": 0,
+      "day": 16,
+      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
+      "venue": "Appl. Soft Comput.",
+      "url": "https://doi.org/10.1016/j.asoc.2025.113411",
+      "pages": "113411"
+    },
+    {
       "title": "Finding Relevant Information in Big Datasets with ML.",
       "year": 2024,
       "month": 0,
@@ -62,9 +72,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-07-13T03:31:22.147Z",
+    "lastUpdated": "2025-07-20T03:33:03.786Z",
     "personID": "319/0064",
     "minYear": 2000,
-    "count": 6
+    "count": 7
   }
 }

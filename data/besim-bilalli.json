@@ -11,6 +11,16 @@
       "pages": "126191"
     },
     {
+      "title": "Towards fair machine learning using many-objective feature selection.",
+      "year": 2025,
+      "month": 0,
+      "day": 16,
+      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
+      "venue": "Appl. Soft Comput.",
+      "url": "https://doi.org/10.1016/j.asoc.2025.113411",
+      "pages": "113411"
+    },
+    {
       "title": "On the use of trajectory data for tackling data scarcity.",
       "year": 2025,
       "month": 0,
@@ -312,9 +322,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-07-13T03:31:09.772Z",
+    "lastUpdated": "2025-07-20T03:32:50.868Z",
     "personID": "185/2351",
     "minYear": 2000,
-    "count": 31
+    "count": 32
   }
 }
