@@ -8,7 +8,8 @@
       "authors": "Gerard Pons, Besim Bilalli, Alberto Abelló, Santiago Blanco Sánchez",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2025.102523",
-      "pages": "102523"
+      "pages": "102523",
+      "slug": "gerard-pons"
     },
     {
       "title": "Towards Continuous Experiment-Driven MLOps.",
@@ -18,7 +19,8 @@
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CAIN",
       "url": "https://doi.org/10.1109/CAIN66642.2025.00018",
-      "pages": "89-94"
+      "pages": "89-94",
+      "slug": "gerard-pons"
     },
     {
       "title": "Towards Continuous Experiment-driven MLOps.",
@@ -28,7 +30,8 @@
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2503.03455",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "gerard-pons"
     },
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
@@ -38,7 +41,8 @@
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2505.02737",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "gerard-pons"
     },
     {
       "title": "Capturing Analytical Intents from Text.",
@@ -48,7 +52,8 @@
       "authors": "Gerard Pons, Miona Dimic, Besim Bilalli",
       "venue": "ADBIS (Short Papers)",
       "url": "https://doi.org/10.1007/978-3-031-70421-5_8",
-      "pages": "81-94"
+      "pages": "81-94",
+      "slug": "gerard-pons"
     },
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
@@ -58,7 +63,8 @@
       "authors": "Gerard Pons Recasens, Besim Bilalli, Anna Queralt",
       "venue": "ISWC (1)",
       "url": "https://doi.org/10.1007/978-3-031-77844-5_9",
-      "pages": "162-179"
+      "pages": "162-179",
+      "slug": "gerard-pons"
     },
     {
       "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
@@ -68,7 +74,8 @@
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2411.01023",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "gerard-pons"
     },
     {
       "title": "Learning fishing information from AIS data.",
@@ -78,11 +85,12 @@
       "authors": "Gerard Pons Recasens, Besim Bilalli, Alberto Abelló, Santiago Blanco Sánchez",
       "venue": "HANIMOB@SIGSPATIAL",
       "url": "https://doi.org/10.1145/3557921.3565543",
-      "pages": "9-18"
+      "pages": "9-18",
+      "slug": "gerard-pons"
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-08-05T16:24:55.068Z",
+    "lastUpdated": "2025-08-05T16:44:23.924Z",
     "personID": "12/9794-1",
     "minYear": 2000,
     "count": 8

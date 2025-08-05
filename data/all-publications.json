@@ -8,7 +8,8 @@
       "authors": "Alberto Abelló, Ladjel Bellatreche, Oscar Romero, Panos Vassiliadis, Robert Wrembel",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2024.102509",
-      "pages": "102509"
+      "pages": "102509",
+      "slug": "oscar-romero"
     },
     {
       "title": "On many-objective feature selection and the need for interpretability.",
@@ -18,7 +19,8 @@
       "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "Expert Syst. Appl.",
       "url": "https://doi.org/10.1016/j.eswa.2024.126191",
-      "pages": "126191"
+      "pages": "126191",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Towards fair machine learning using many-objective feature selection.",
@@ -28,7 +30,8 @@
       "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "Appl. Soft Comput.",
       "url": "https://doi.org/10.1016/j.asoc.2025.113411",
-      "pages": "113411"
+      "pages": "113411",
+      "slug": "besim-bilalli"
     },
     {
       "title": "On the use of trajectory data for tackling data scarcity.",
@@ -38,7 +41,8 @@
       "authors": "Gerard Pons, Besim Bilalli, Alberto Abelló, Santiago Blanco Sánchez",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2025.102523",
-      "pages": "102523"
+      "pages": "102523",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Supporting Data Discovery Tasks at Scale with FREYJA.",
@@ -48,7 +52,8 @@
       "authors": "Marc Maynou, Sergi Nadal",
       "venue": "EDBT",
       "url": "https://doi.org/10.48786/edbt.2025.101",
-      "pages": "1110-1113"
+      "pages": "1110-1113",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Hyppo: Efficient Discovery and Execution of Data Science Pipelines in Collaborative Environments.",
@@ -58,7 +63,8 @@
       "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alkis Simitsis, Alberto Abelló, Sergi Nadal",
       "venue": "EDBT",
       "url": "https://doi.org/10.48786/edbt.2025.107",
-      "pages": "1134-1137"
+      "pages": "1134-1137",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Challenges to Enforce Data Quality in Data Spaces.",
@@ -68,7 +74,8 @@
       "authors": "Claudia P. Ayala, Besim Bilalli, Cristina Gómez, Jose-Norberto Mazón, Oscar Romero",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3931/panel1.pdf",
-      "pages": "85-87"
+      "pages": "85-87",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Towards Continuous Experiment-Driven MLOps.",
@@ -78,7 +85,8 @@
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CAIN",
       "url": "https://doi.org/10.1109/CAIN66642.2025.00018",
-      "pages": "89-94"
+      "pages": "89-94",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
@@ -88,7 +96,8 @@
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2505.02737",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Exploring Content-Based Catalogs for Enhanced Discovery Services in Data Spaces.",
@@ -98,7 +107,8 @@
       "authors": "Adriana Morejón, Alberto Berenguer, Lucia de Espona, David Tomás, Jose-Norberto Mazón",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3931/short7.pdf",
-      "pages": "79-84"
+      "pages": "79-84",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Augmenting Tourism Websites With Voice Commands for Increasing Accessibility in Smart Tourism Destinations.",
@@ -108,7 +118,8 @@
       "authors": "César González-Mora, Irene Garrigós, Marco A. Celdrán-Bernabeu, David Giner-Sánchez, Jose-Norberto Mazón",
       "venue": "IEEE Access",
       "url": "https://doi.org/10.1109/ACCESS.2025.3575725",
-      "pages": "98158-98174"
+      "pages": "98158-98174",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Model-Driven Development of Web Augmenters for Facilitating Environmental Open Data Consumption.",
@@ -118,7 +129,8 @@
       "authors": "Paula González-Martínez, César González-Mora, Irene Garrigós, Jose-Norberto Mazón, José M. Cecilia",
       "venue": "IEEE Access",
       "url": "https://doi.org/10.1109/ACCESS.2025.3553686",
-      "pages": "51551-51572"
+      "pages": "51551-51572",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Web API Change-Proneness Prediction.",
@@ -128,7 +140,8 @@
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "SANER",
       "url": "https://doi.org/10.1109/SANER60148.2024.00050",
-      "pages": "429-434"
+      "pages": "429-434",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Capturing Analytical Intents from Text.",
@@ -138,7 +151,8 @@
       "authors": "Gerard Pons, Miona Dimic, Besim Bilalli",
       "venue": "ADBIS (Short Papers)",
       "url": "https://doi.org/10.1007/978-3-031-70421-5_8",
-      "pages": "81-94"
+      "pages": "81-94",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
@@ -148,7 +162,8 @@
       "authors": "Gerard Pons Recasens, Besim Bilalli, Anna Queralt",
       "venue": "ISWC (1)",
       "url": "https://doi.org/10.1007/978-3-031-77844-5_9",
-      "pages": "162-179"
+      "pages": "162-179",
+      "slug": "besim-bilalli"
     },
     {
       "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
@@ -158,7 +173,8 @@
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2412.06637",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
@@ -168,7 +184,8 @@
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2411.01023",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Finding Relevant Information in Big Datasets with ML.",
@@ -178,7 +195,8 @@
       "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "EDBT",
       "url": "https://doi.org/10.48786/edbt.2024.85",
-      "pages": "846-849"
+      "pages": "846-849",
+      "slug": "besim-bilalli"
     },
     {
       "title": "HealthMesh: An Architectural Framework for Federated Healthcare Data Management.",
@@ -188,7 +206,8 @@
       "authors": "Aniol Bisquert, Achraf Hmimou, Josep Lluis Berral, Alberto Gutierrez-Torre, Oscar Romero",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3653/paper5.pdf",
-      "pages": "45-54"
+      "pages": "45-54",
+      "slug": "achraf-hmimou"
     },
     {
       "title": "Incremental schema integration for data wrangling via knowledge graphs.",
@@ -198,7 +217,8 @@
       "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
       "venue": "Semantic Web",
       "url": "https://doi.org/10.3233/SW-233347",
-      "pages": "793-830"
+      "pages": "793-830",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
@@ -208,7 +228,8 @@
       "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3653/short5.pdf",
-      "pages": "83-87"
+      "pages": "83-87",
+      "slug": "besim-bilalli"
     },
     {
       "title": "There is no Data Science without Data Governance: a Proposal Based on Knowledge Graphs.",
@@ -218,7 +239,8 @@
       "authors": "Besim Bilalli, Petar Jovanovic, Sergi Nadal, Anna Queralt, Oscar Romero",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3653/panel1.pdf",
-      "pages": "88-90"
+      "pages": "88-90",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Reproducible experiments for generating pre-processing pipelines for AutoETL.",
@@ -228,7 +250,8 @@
       "authors": "Joseph Giovanelli, Besim Bilalli, Alberto Abelló, Fernando Silva-Coira, Guillermo de Bernardo",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2023.102314",
-      "pages": "102314"
+      "pages": "102314",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Mitigating Data Sparsity in Integrated Data through Text Conceptualization.",
@@ -238,7 +261,8 @@
       "authors": "Md. Ataur Rahman, Sergi Nadal, Oscar Romero, Dimitris Sacharidis",
       "venue": "ICDE",
       "url": "https://doi.org/10.1109/ICDE60146.2024.00269",
-      "pages": "3490-3504"
+      "pages": "3490-3504",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Workload Placement on Heterogeneous CPU-GPU Systems.",
@@ -248,7 +272,8 @@
       "authors": "Marcos N. L. Carvalho, Alkis Simitsis, Anna Queralt, Oscar Romero",
       "venue": "Proc. VLDB Endow.",
       "url": "https://www.vldb.org/pvldb/vol17/p4241-carvalho.pdf",
-      "pages": "4241-4244"
+      "pages": "4241-4244",
+      "slug": "oscar-romero"
     },
     {
       "title": "Performance Analysis of Distributed GPU-Accelerated Task-Based Workflows.",
@@ -258,7 +283,8 @@
       "authors": "Marcos N. L. Carvalho, Anna Queralt, Oscar Romero, Alkis Simitsis, Cristian Tatu, Rosa M. Badia",
       "venue": "EDBT",
       "url": "https://doi.org/10.48786/edbt.2024.59",
-      "pages": "690-703"
+      "pages": "690-703",
+      "slug": "oscar-romero"
     },
     {
       "title": "HYPPO: Using Equivalences to Optimize Pipelines in Exploratory Machine Learning.",
@@ -268,7 +294,8 @@
       "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alkis Simitsis, Alberto Abelló, Sergi Nadal",
       "venue": "ICDE",
       "url": "https://doi.org/10.1109/ICDE60146.2024.00024",
-      "pages": "221-234"
+      "pages": "221-234",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Discovery of Semantic Non-Syntactic Joins.",
@@ -278,7 +305,8 @@
       "authors": "Marc Maynou, Sergi Nadal",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3653/short3.pdf",
-      "pages": "73-77"
+      "pages": "73-77",
+      "slug": "sergi-nadal"
     },
     {
       "title": "moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows.",
@@ -288,7 +316,8 @@
       "authors": "Paolo Ceravolo, Tiziana Catarci, Marco Console, Philippe Cudré-Mauroux, Sven Groppe, Katja Hose, Jaroslav Pokorný, Oscar Romero, Robert Wrembel",
       "venue": "SIGWEB Newsl.",
       "url": "https://doi.org/10.1145/3643603.3643607",
-      "pages": "4:1-4:16"
+      "pages": "4:1-4:16",
+      "slug": "oscar-romero"
     },
     {
       "title": "Unveiling Touristic Pulse: Harnessing Social Sensing for Dynamic Insights.",
@@ -298,7 +327,8 @@
       "authors": "José Giner-Pérez de Lucía, Julio Fernández-Pedauye, Marco A. Celdrán-Bernabeu, Jose-Norberto Mazón, José M. Cecilia",
       "venue": "ISCC",
       "url": "https://doi.org/10.1109/ISCC61673.2024.10733596",
-      "pages": "1-6"
+      "pages": "1-6",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "CNN Modeling for Recognizing Rice Leaf Diseases.",
@@ -308,7 +338,8 @@
       "authors": "Urmi Ghosh, Sakib Rokoni, Md. Ataur Rahman, Md. Sadekur Rahman, Md. Tarek Habib",
       "venue": "ICCCNT",
       "url": "https://doi.org/10.1109/ICCCNT61001.2024.10725764",
-      "pages": "1-6"
+      "pages": "1-6",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Miniaturized 3-Lead Electrocardiogram System Based on Einthoven Triangle for Wireless Cardiac Care Monitoring.",
@@ -318,7 +349,8 @@
       "authors": "Md. Ataur Rahman, Md. Rokunuzzaman Robel, Basanagouda Patil, Syed Haider Saleem, Sagar Sanjay Borkhatariya, Madhu Bhaskaran, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
       "url": "https://doi.org/10.1002/aisy.202300659",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Augmenting Retail Data With Open Data for Smarter Tourism Destinations.",
@@ -328,7 +360,8 @@
       "authors": "Olimpia Alcaraz, Alberto Berenguer, David Tomás, Marco A. Celdrán-Bernabeu, Jose-Norberto Mazón",
       "venue": "IEEE Access",
       "url": "https://doi.org/10.1109/ACCESS.2024.3480326",
-      "pages": "153154-153170"
+      "pages": "153154-153170",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Evaluating the Impact of Content Deletion on Tabular Data Similarity and Retrieval Using Contextual Word Embeddings.",
@@ -338,7 +371,8 @@
       "authors": "Alberto Berenguer, David Tomás, Jose-Norberto Mazón",
       "venue": "ECIR (2)",
       "url": "https://doi.org/10.1007/978-3-031-56060-6_28",
-      "pages": "433-447"
+      "pages": "433-447",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Word embeddings for retrieving tabular data from research publications.",
@@ -348,7 +382,8 @@
       "authors": "Alberto Berenguer, Jose-Norberto Mazón, David Tomás",
       "venue": "Mach. Learn.",
       "url": "https://doi.org/10.1007/s10994-023-06472-0",
-      "pages": "2227-2248"
+      "pages": "2227-2248",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Using Large Language Models to Enhance the Reusability of Sensor Data.",
@@ -358,7 +393,8 @@
       "authors": "Alberto Berenguer, Adriana Morejón, David Tomás, Jose-Norberto Mazón",
       "venue": "Sensors",
       "url": "https://doi.org/10.3390/s24020347",
-      "pages": "347"
+      "pages": "347",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "From Research on Data-Intensive Software to Innovation in Data Spaces: A Search Service for Tabular Data.",
@@ -368,7 +404,8 @@
       "authors": "Alberto Berenguer, Olimpia Alcaraz, David Tomás, Jose-Norberto Mazón",
       "venue": "IEEE Softw.",
       "url": "https://doi.org/10.1109/MS.2024.3359333",
-      "pages": "59-66"
+      "pages": "59-66",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Wrapper Methods for Multi-Objective Feature Selection.",
@@ -378,7 +415,8 @@
       "authors": "Uchechukwu Njoku, Besim Bilalli, Alberto Abelló, Gianluca Bontempi",
       "venue": "EDBT",
       "url": "https://doi.org/10.48786/edbt.2023.58",
-      "pages": "697-709"
+      "pages": "697-709",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Measuring and Predicting the Quality of a Join for Data Discovery.",
@@ -388,7 +426,8 @@
       "authors": "Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2305.19629",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
@@ -398,7 +437,8 @@
       "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2311.18746",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Web API evolution patterns: A usage-driven approach.",
@@ -408,7 +448,8 @@
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "J. Syst. Softw.",
       "url": "https://doi.org/10.1016/j.jss.2023.111609",
-      "pages": "111609"
+      "pages": "111609",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Generating valid test data through data cloning.",
@@ -418,7 +459,8 @@
       "authors": "Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal",
       "venue": "Future Gener. Comput. Syst.",
       "url": "https://doi.org/10.1016/j.future.2023.02.020",
-      "pages": "179-191"
+      "pages": "179-191",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Automated database design for document stores with multicriteria optimization.",
@@ -428,7 +470,8 @@
       "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló, Esteban Zimányi",
       "venue": "Knowl. Inf. Syst.",
       "url": "https://doi.org/10.1007/s10115-023-01828-3",
-      "pages": "3045-3078"
+      "pages": "3045-3078",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Graph-Driven Federated Data Management.",
@@ -438,7 +481,8 @@
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
       "venue": "IEEE Trans. Knowl. Data Eng.",
       "url": "https://doi.org/10.1109/TKDE.2021.3077044",
-      "pages": "509-520"
+      "pages": "509-520",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Enhancing iteration performance on distributed task-based workflows.",
@@ -448,7 +492,8 @@
       "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
       "venue": "Future Gener. Comput. Syst.",
       "url": "https://doi.org/10.1016/j.future.2023.07.032",
-      "pages": "359-375"
+      "pages": "359-375",
+      "slug": "anna-queralt"
     },
     {
       "title": "BN-DRISHTI: Bangla Document Recognition Through Instance-Level Segmentation of Handwritten Text Images.",
@@ -458,7 +503,8 @@
       "authors": "Sheikh Mohammad Jubaer, Nazifa Tabassum, Md. Ataur Rahman, Mohammad Khairul Islam",
       "venue": "ICDAR Workshops (2)",
       "url": "https://doi.org/10.1007/978-3-031-41501-2_14",
-      "pages": "195-212"
+      "pages": "195-212",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Improving open data web API documentation through interactivity and natural language generation.",
@@ -468,7 +514,8 @@
       "authors": "César González-Mora, Cristina Barros, Irene Garrigós, José Jacobo Zubcoff, Elena Lloret, Jose-Norberto Mazón",
       "venue": "Comput. Stand. Interfaces",
       "url": "https://doi.org/10.1016/j.csi.2022.103657",
-      "pages": "103657"
+      "pages": "103657",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Towards a Model-Driven Development of Environmental-Aware Web Augmenters Based on Open Data.",
@@ -478,7 +525,8 @@
       "authors": "Paula González-Martínez, César González-Mora, Irene Garrigós, Jose-Norberto Mazón, José M. Cecilia",
       "venue": "ICWE",
       "url": "https://doi.org/10.1007/978-3-031-34444-2_29",
-      "pages": "367-370"
+      "pages": "367-370",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Tabular Open Government Data Search for Data Spaces based on Word Embeddings.",
@@ -488,7 +536,8 @@
       "authors": "Alberto Berenguer, David Tomás, Jose-Norberto Mazón",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3369/paper6.pdf",
-      "pages": "61-70"
+      "pages": "61-70",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Enhancing smartness in second-home tourism destinations through social sensing for predicting occupancy levels.",
@@ -498,7 +547,8 @@
       "authors": "Constancio Amurrio Garcìa, Marco A. Celdrán-Bernabeu, Jose-Norberto Mazón, Juan-Carlos Cano, José M. Cecilia",
       "venue": "IE",
       "url": "https://doi.org/10.1109/IE57519.2023.10179103",
-      "pages": "1-8"
+      "pages": "1-8",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Contextual word embeddings for tabular data search and integration.",
@@ -508,7 +558,8 @@
       "authors": "José Pilaluisa, David Tomás, Borja Navarro-Colorado, Jose-Norberto Mazón",
       "venue": "Neural Comput. Appl.",
       "url": "https://doi.org/10.1007/s00521-022-08066-8",
-      "pages": "9319-9333"
+      "pages": "9319-9333",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Automatic driver distraction detection using deep convolutional neural networks.",
@@ -518,7 +569,8 @@
       "authors": "Md. Uzzol Hossain, Md. Ataur Rahman, Md. Manowarul Islam, Arnisha Akhter, Md. Ashraf Uddin, Bikash Kumar Paul",
       "venue": "Intell. Syst. Appl.",
       "url": "https://doi.org/10.1016/j.iswa.2022.200075",
-      "pages": "200075"
+      "pages": "200075",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Operationalizing and automating Data Governance.",
@@ -528,7 +580,8 @@
       "authors": "Sergi Nadal, Petar Jovanovic, Besim Bilalli, Oscar Romero",
       "venue": "J. Big Data",
       "url": "https://doi.org/10.1186/s40537-022-00673-5",
-      "pages": "117"
+      "pages": "117",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Trends in Design, Optimization, Languages, and Analytical Processing of Big Data (DOLAP 2020).",
@@ -538,7 +591,8 @@
       "authors": "Katja Hose, Oscar Romero, Il-Yeol Song",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2021.101929",
-      "pages": "101929"
+      "pages": "101929",
+      "slug": "oscar-romero"
     },
     {
       "title": "FAIRification of Citizen Science Data Through Metadata-Driven Web API Development.",
@@ -548,7 +602,8 @@
       "authors": "Reynaldo Alvarez, César González-Mora, José Jacobo Zubcoff, Irene Garrigós, Jose-Norberto Mazón, Hector Raúl González Diez",
       "venue": "ICWE",
       "url": "https://doi.org/10.1007/978-3-031-09917-5_11",
-      "pages": "162-176"
+      "pages": "162-176",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Data pre-processing pipeline generation for AutoETL.",
@@ -558,7 +613,8 @@
       "authors": "Joseph Giovanelli, Besim Bilalli, Alberto Abelló",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2021.101957",
-      "pages": "101957"
+      "pages": "101957",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Graph-Driven Federated Data Management (Extended Abstract).",
@@ -568,7 +624,8 @@
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
       "venue": "ICDE",
       "url": "https://doi.org/10.1109/ICDE53745.2022.00130",
-      "pages": "1507-1508"
+      "pages": "1507-1508",
+      "slug": "sergi-nadal"
     },
     {
       "title": "RosneT: A Block Tensor Algebra Library for Out-of-Core Quantum Computing Simulation.",
@@ -578,7 +635,8 @@
       "authors": "Sergio Sánchez Ramírez, Javier Conejero, Francesc Lordan, Anna Queralt, Toni Cortes, Rosa M. Badia, Artur García-Sáez",
       "venue": "CoRR",
       "url": "https://arxiv.org/abs/2201.06620",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "anna-queralt"
     },
     {
       "title": "A Tabular Open Data Search Engine Based on Word Embeddings for Data Integration.",
@@ -588,7 +646,8 @@
       "authors": "Alberto Berenguer, Jose-Norberto Mazón, David Tomás",
       "venue": "ADBIS (Short Papers)",
       "url": "https://doi.org/10.1007/978-3-031-15743-1_10",
-      "pages": "99-108"
+      "pages": "99-108",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Learning fishing information from AIS data.",
@@ -598,7 +657,8 @@
       "authors": "Gerard Pons Recasens, Besim Bilalli, Alberto Abelló, Santiago Blanco Sánchez",
       "venue": "HANIMOB@SIGSPATIAL",
       "url": "https://doi.org/10.1145/3557921.3565543",
-      "pages": "9-18"
+      "pages": "9-18",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Impact of Filter Feature Selection on Classification: An Empirical Study.",
@@ -608,7 +668,8 @@
       "authors": "Uchechukwu Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3130/paper8.pdf",
-      "pages": "71-80"
+      "pages": "71-80",
+      "slug": "besim-bilalli"
     },
     {
       "title": "DOGO4ML: Development, Operation and Data Governance for ML-based Software Systems.",
@@ -618,7 +679,8 @@
       "authors": "Claudia P. Ayala, Besim Bilalli, Cristina Gómez, Silverio Martínez-Fernández",
       "venue": "RCIS Workshops",
       "url": "https://ceur-ws.org/Vol-3144/RP-paper3.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "D3M: Automated Data-Driven Decision Making.",
@@ -628,7 +690,8 @@
       "authors": "Carles Farré, Javier Flores, Sergi Nadal, Alejandra Volkova",
       "venue": "RCIS Workshops",
       "url": "https://ceur-ws.org/Vol-3144/RP-paper2.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "The Knowledge Graph Lifecycle in NTT DATA.",
@@ -638,7 +701,8 @@
       "authors": "Javier Flores, Emmanuel Jamin, Sergi Nadal, Oscar Romero",
       "venue": "ISWC (Posters/Demos/Industry)",
       "url": "https://ceur-ws.org/Vol-3254/paper402.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "A Data Quality Framework for Graph-Based Virtual Data Integration Systems.",
@@ -648,7 +712,8 @@
       "authors": "Yalei Li, Sergi Nadal, Oscar Romero",
       "venue": "ADBIS",
       "url": "https://doi.org/10.1007/978-3-031-15740-0_9",
-      "pages": "104-117"
+      "pages": "104-117",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Big DataBase Management System.",
@@ -658,7 +723,8 @@
       "authors": "Alberto Abelló, Sergi Nadal",
       "venue": "EDBT/ICDT Workshops",
       "url": "https://ceur-ws.org/Vol-3135/dataplat_keynote1.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Enabling Dynamic and Intelligent Workflows for HPC, Data Analytics, and AI Convergence.",
@@ -668,7 +734,8 @@
       "authors": "Jorge Ejarque, Rosa M. Badia, Loïc Albertin, Giovanni Aloisio, Enrico Baglione, Yolanda Becerra, Stefan Boschert, Julian R. Berlin, Alessandro D'Anca, Donatello Elia, François Exertier, Sandro Fiore, José Flich, Arnau Folch, Steven J. Gibbons, Nikolay Koldunov, Francesc Lordan, Stefano Lorito, Finn Løvholt, Jorge Macías Sánchez, Fabrizio Marozzo, Alberto Michelini, Marisol Monterrubio Velasco, Marta Pienkowska, Josep de la Puente, Anna Queralt, Enrique S. Quintana-Ortí, Juan Esteban Rodriguez, Fabrizio Romano, Riccardo Rossi, Jedrzej Rybicki, Miroslaw Kupczyk, Jacopo Selva, Domenico Talia, Roberto Tonini, Paolo Trunfio, Manuela Volpe",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2204.09287",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "anna-queralt"
     },
     {
       "title": "High-level ETL for semantic data warehouses.",
@@ -678,7 +745,8 @@
       "authors": "Rudra Pratap Deb Nath, Oscar Romero, Torben Bach Pedersen, Katja Hose",
       "venue": "Semantic Web",
       "url": "https://doi.org/10.3233/SW-210429",
-      "pages": "85-132"
+      "pages": "85-132",
+      "slug": "oscar-romero"
     },
     {
       "title": "Revisiting active object stores: Bringing data locality to the limit with NVM.",
@@ -688,7 +756,8 @@
       "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
       "venue": "Future Gener. Comput. Syst.",
       "url": "https://doi.org/10.1016/j.future.2021.10.025",
-      "pages": "425-439"
+      "pages": "425-439",
+      "slug": "anna-queralt"
     },
     {
       "title": "BN-HTRd: A Benchmark Dataset for Document Level Offline Bangla Handwritten Text Recognition (HTR) and Line Segmentation.",
@@ -698,7 +767,8 @@
       "authors": "Md. Ataur Rahman, Nazifa Tabassum, Mitu Paul, Riya Pal, Mohammad Khairul Islam",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2206.08977",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "A framework for assessing the peer review duration of journals: case study in computer science.",
@@ -708,7 +778,8 @@
       "authors": "Besim Bilalli, Rana Faisal Munir, Alberto Abelló",
       "venue": "Scientometrics",
       "url": "https://doi.org/10.1007/s11192-020-03742-9",
-      "pages": "545-563"
+      "pages": "545-563",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Quarry: A User-centered Big Data Integration Platform.",
@@ -718,7 +789,8 @@
       "authors": "Petar Jovanovic, Sergi Nadal, Oscar Romero, Alberto Abelló, Besim Bilalli",
       "venue": "Inf. Syst. Frontiers",
       "url": "https://doi.org/10.1007/s10796-020-10001-y",
-      "pages": "9-33"
+      "pages": "9-33",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Towards Scalable Data Discovery.",
@@ -728,7 +800,8 @@
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "EDBT",
       "url": "https://doi.org/10.5441/002/edbt.2021.47",
-      "pages": "433-438"
+      "pages": "433-438",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "Effective and Scalable Data Discovery with NextiaJD.",
@@ -738,7 +811,8 @@
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "EDBT",
       "url": "https://doi.org/10.5441/002/edbt.2021.85",
-      "pages": "690-693"
+      "pages": "690-693",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "TopoGraph: an End-To-End Framework to Build and Analyze Graph Cubes.",
@@ -748,7 +822,8 @@
       "authors": "Amine Ghrab, Oscar Romero, Sabri Skhiri, Esteban Zimányi",
       "venue": "Inf. Syst. Frontiers",
       "url": "https://doi.org/10.1007/s10796-020-10000-z",
-      "pages": "203-226"
+      "pages": "203-226",
+      "slug": "oscar-romero"
     },
     {
       "title": "Improving Web API Usage Logging.",
@@ -758,7 +833,8 @@
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "CoRR",
       "url": "https://arxiv.org/abs/2103.10811",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Managing the Cloud Continuum: Lessons Learnt from a Real Fog-to-Cloud Deployment.",
@@ -768,7 +844,8 @@
       "authors": "Xavi Masip-Bruin, Eva Marín-Tordera, Sergio Sánchez-López, Jordi Garcia, Admela Jukan, Ana Juan Ferrer, Anna Queralt, Antonio Salis, Andrea Bartoli, Matija Cankar, Cristovao Cordeiro, Jens Jensen, John Kennedy",
       "venue": "Sensors",
       "url": "https://doi.org/10.3390/s21092974",
-      "pages": "2974"
+      "pages": "2974",
+      "slug": "anna-queralt"
     },
     {
       "title": "Framework for Prioritization of Open Data Publication: An Application to Smart Cities.",
@@ -778,7 +855,8 @@
       "authors": "Alvaro E. Prieto, Jose-Norberto Mazón, Adolfo Lozano Tello",
       "venue": "IEEE Trans. Emerg. Top. Comput.",
       "url": "https://doi.org/10.1109/TETC.2019.2893016",
-      "pages": "131-143"
+      "pages": "131-143",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Revisiting Active Object Stores: Bringing Data Locality to the Limit With NVM.",
@@ -788,7 +866,8 @@
       "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
       "venue": "CoRR",
       "url": "https://arxiv.org/abs/2111.06851",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "anna-queralt"
     },
     {
       "title": "Visual Expression Analysis from Face Images Using Morphological Processing.",
@@ -798,7 +877,8 @@
       "authors": "Md. Habibur Rahman, Israt Jahan, Yeasmin Ara Akter",
       "venue": "ICO",
       "url": "https://doi.org/10.1007/978-3-030-93247-3_12",
-      "pages": "108-119"
+      "pages": "108-119",
+      "slug": "yeasmin-ara"
     },
     {
       "title": "Towards a tabular open data search engine for public sector information.",
@@ -808,7 +888,8 @@
       "authors": "Alberto Berenguer, Jose-Norberto Mazón, David Tomás",
       "venue": "IEEE BigData",
       "url": "https://doi.org/10.1109/BigData52589.2021.9671806",
-      "pages": "5851-5853"
+      "pages": "5851-5853",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Open Data Consumption Through the Generation of Disposable Web APIs.",
@@ -818,7 +899,8 @@
       "authors": "Paloma Cáceres Garcia de Marina, José María Cavero Barca, Carlos E. Cuesta, Miguel Ángel Garrido Blázquez, Irene Garrigós, César González-Mora, Jose-Norberto Mazón, Almudena Sierra-Alonso, Belén Vela, José Jacobo Zubcoff",
       "venue": "IEEE Access",
       "url": "https://doi.org/10.1109/ACCESS.2021.3082182",
-      "pages": "76354-76363"
+      "pages": "76354-76363",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Effective data pre-processing for AutoML.",
@@ -828,7 +910,8 @@
       "authors": "Joseph Giovanelli, Besim Bilalli, Alberto Abelló",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-2840/paper1.pdf",
-      "pages": "1-10"
+      "pages": "1-10",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Systematic Mapping of Open Data Studies: Classification and Trends From a Technological Perspective.",
@@ -838,7 +921,8 @@
       "authors": "Robert Enríquez-Reyes, Susana Cadena-Vela, Andrés Fuster Guilló, Jose-Norberto Mazón, Luis-Daniel Ibáñez, Elena Simperl",
       "venue": "IEEE Access",
       "url": "https://doi.org/10.1109/ACCESS.2021.3052025",
-      "pages": "12968-12988"
+      "pages": "12968-12988",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "DocDesign 2.0: Automated Database Design for Document Stores with Multi-criteria Optimization.",
@@ -848,7 +932,8 @@
       "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló",
       "venue": "EDBT",
       "url": "https://doi.org/10.5441/002/edbt.2021.81",
-      "pages": "674-677"
+      "pages": "674-677",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Amorphous Metal Oxide Bilayers to Avoid Sneak-Path Currents for High-Density Resistive Memory Arrays.",
@@ -858,7 +943,8 @@
       "authors": "Shruti Nirantar, Md. Ataur Rahman, Edwin Mayes, Madhu Bhaskaran, Sumeet Walia, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
       "url": "https://doi.org/10.1002/aisy.202000222",
-      "pages": "2000222"
+      "pages": "2000222",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "PatternLens: Inferring evolutive patterns from web API usage logs.",
@@ -868,7 +954,8 @@
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "CAiSE Forum",
       "url": "https://doi.org/10.1007/978-3-030-79108-7_17",
-      "pages": "146-153"
+      "pages": "146-153",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Overcoming misattribution to understand open data reuse in smart cities.",
@@ -878,7 +965,8 @@
       "authors": "Jose-Norberto Mazón, Rob Brennan, Markus Helfert",
       "venue": "IEEE BigData",
       "url": "https://doi.org/10.1109/BigData52589.2021.9671577",
-      "pages": "5966-5968"
+      "pages": "5966-5968",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Open Data Accessibility Based on Voice Commands.",
@@ -888,7 +976,8 @@
       "authors": "César González-Mora, Irene Garrigós, Jose-Norberto Mazón, Sven Casteleyn, Sergio Firmenich",
       "venue": "ICWE",
       "url": "https://doi.org/10.1007/978-3-030-74296-6_34",
-      "pages": "456-463"
+      "pages": "456-463",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Configuring Parallelism for Hybrid Layouts Using Multi-Objective Optimization.",
@@ -898,7 +987,8 @@
       "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
       "venue": "Big Data",
       "url": "https://doi.org/10.1089/big.2019.0068",
-      "pages": "235-247"
+      "pages": "235-247",
+      "slug": "oscar-romero"
     },
     {
       "title": "Keeping the Data Lake in Form: Proximity Mining for Pre-Filtering Schema Matching.",
@@ -908,7 +998,8 @@
       "authors": "Ayman Alserafi, Alberto Abelló, Oscar Romero, Toon Calders",
       "venue": "ACM Trans. Inf. Syst.",
       "url": "https://doi.org/10.1145/3388870",
-      "pages": "26:1-26:30"
+      "pages": "26:1-26:30",
+      "slug": "oscar-romero"
     },
     {
       "title": "CAPre: Code-Analysis based Prefetching for Persistent Object Stores.",
@@ -918,7 +1009,8 @@
       "authors": "Rizkallah Touma, Anna Queralt, Toni Cortes",
       "venue": "CoRR",
       "url": "https://arxiv.org/abs/2005.11259",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "anna-queralt"
     },
     {
       "title": "A Data-Driven Approach to Measure the Usability of Web APIs.",
@@ -928,7 +1020,8 @@
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "SEAA",
       "url": "https://doi.org/10.1109/SEAA51224.2020.00021",
-      "pages": "64-71"
+      "pages": "64-71",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Databases and Information Systems in the AI Era: Contributions from ADBIS, TPDL and EDA 2020 Workshops and Doctoral Consortium.",
@@ -938,7 +1031,8 @@
       "authors": "Ladjel Bellatreche, Fadila Bentayeb, Mária Bieliková, Omar Boussaid, Barbara Catania, Paolo Ceravolo, Elena Demidova, Mírian Halfeld Ferrari, María Teresa Gómez-López, Carmem S. Hara, Slavica Kordic, Ivan Lukovic, Andrea Mannocci, Paolo Manghi, Francesco Osborne, Christos Papatheodorou, Sonja Ristic, Dimitris Sacharidis, Oscar Romero, Angelo A. Salatino, Guilaine Talens, Maurice van Keulen, Thanasis Vergoulis, Maja Zumer",
       "venue": "ADBIS/TPDL/EDA Workshops",
       "url": "https://doi.org/10.1007/978-3-030-55814-7_1",
-      "pages": "3-20"
+      "pages": "3-20",
+      "slug": "oscar-romero"
     },
     {
       "title": "Data Engineering for Data Science: Two Sides of the Same Coin.",
@@ -948,7 +1042,8 @@
       "authors": "Oscar Romero, Robert Wrembel",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-030-59065-9_13",
-      "pages": "157-166"
+      "pages": "157-166",
+      "slug": "oscar-romero"
     },
     {
       "title": "A cost-based storage format selector for materialized results in big data frameworks.",
@@ -958,7 +1053,8 @@
       "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
       "venue": "Distributed Parallel Databases",
       "url": "https://doi.org/10.1007/s10619-019-07271-0",
-      "pages": "335-364"
+      "pages": "335-364",
+      "slug": "oscar-romero"
     },
     {
       "title": "An Alternative View on Data Processing Pipelines from the DOLAP 2019 Perspective.",
@@ -968,7 +1064,8 @@
       "authors": "Oscar Romero, Robert Wrembel, Il-Yeol Song",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2019.101489",
-      "pages": "101489"
+      "pages": "101489",
+      "slug": "oscar-romero"
     },
     {
       "title": "High-Level ETL for Semantic Data Warehouses - Full Version.",
@@ -978,7 +1075,8 @@
       "authors": "Rudra Pratap Deb Nath, Oscar Romero, Torben Bach Pedersen, Katja Hose",
       "venue": "CoRR",
       "url": "https://arxiv.org/abs/2006.07180",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "oscar-romero"
     },
     {
       "title": "Model-Driven Development of Web APIs to Access Integrated Tabular Open Data.",
@@ -988,7 +1086,8 @@
       "authors": "César González-Mora, David Tomás, Irene Garrigós, José Jacobo Zubcoff, Jose-Norberto Mazón",
       "venue": "IEEE Access",
       "url": "https://doi.org/10.1109/ACCESS.2020.3036462",
-      "pages": "202669-202686"
+      "pages": "202669-202686",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Workflow environments for advanced cyberinfrastructure platforms.",
@@ -998,7 +1097,8 @@
       "authors": "Rosa M. Badia, Jorge Ejarque, Francesc Lordan, Daniele Lezzi, Javier Conejero, Javier Álvarez Cid-Fuentes, Yolanda Becerra, Anna Queralt",
       "venue": "CoRR",
       "url": "https://arxiv.org/abs/2006.07066",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "anna-queralt"
     },
     {
       "title": "Model-based generation of Web Application Programming Interfaces to access open data \"In Prepress\".",
@@ -1008,7 +1108,8 @@
       "authors": "César González-Mora, Irene Garrigós, José Jacobo Zubcoff, Jose-Norberto Mazón",
       "venue": "J. Web Eng.",
       "url": "https://journals.riverpublishers.com/index.php/JWE/article/view/5791",
-      "pages": "194-217"
+      "pages": "194-217",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Scalable Data Discovery Using Profiles.",
@@ -1018,7 +1119,8 @@
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "CoRR",
       "url": "https://arxiv.org/abs/2012.00890",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "On the Performance Impact of Using JSON, Beyond Impedance Mismatch.",
@@ -1028,7 +1130,8 @@
       "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló",
       "venue": "ADBIS (Short Papers)",
       "url": "https://doi.org/10.1007/978-3-030-54623-6_7",
-      "pages": "73-83"
+      "pages": "73-83",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Artificial Somatosensors: Feedback Receptors for Electronic Skins.",
@@ -1038,7 +1141,8 @@
       "authors": "Md. Ataur Rahman, Sumeet Walia, Sumaiya Naznee, Mohammad Taha, Shruti Nirantar, Fahmida Rahman, Madhu Bhaskaran, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
       "url": "https://doi.org/10.1002/aisy.202070106",
-      "pages": "2070106"
+      "pages": "2070106",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "SETLBI: An Integrated Platform for Semantic Business Intelligence.",
@@ -1048,7 +1152,8 @@
       "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero, Amrit Bhattacharjee",
       "venue": "WWW (Companion Volume)",
       "url": "https://doi.org/10.1145/3366424.3383533",
-      "pages": "167-171"
+      "pages": "167-171",
+      "slug": "oscar-romero"
     },
     {
       "title": "Applying Natural Language Processing Techniques to Generate Open Data Web APIs Documentation.",
@@ -1058,7 +1163,8 @@
       "authors": "César González-Mora, Cristina Barros, Irene Garrigós, José Jacobo Zubcoff, Elena Lloret, Jose-Norberto Mazón",
       "venue": "ICWE",
       "url": "https://doi.org/10.1007/978-3-030-50578-3_28",
-      "pages": "416-432"
+      "pages": "416-432",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Automatically Configuring Parallelism for Hybrid Layouts.",
@@ -1068,7 +1174,8 @@
       "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
       "venue": "ADBIS (Short Papers and Workshops)",
       "url": "https://doi.org/10.1007/978-3-030-30278-8_15",
-      "pages": "120-125"
+      "pages": "120-125",
+      "slug": "oscar-romero"
     },
     {
       "title": "ARDI: Automatic Generation of RDFS Models from Heterogeneous Data Sources.",
@@ -1078,7 +1185,8 @@
       "authors": "Shumet Tadesse, Cristina Gómez, Oscar Romero, Katja Hose, Kashif Rabbani",
       "venue": "EDOC",
       "url": "https://doi.org/10.1109/EDOC.2019.00031",
-      "pages": "190-196"
+      "pages": "190-196",
+      "slug": "oscar-romero"
     },
     {
       "title": "A Genetic-Based Search for Adaptive Table Recognition in Spreadsheets.",
@@ -1088,7 +1196,8 @@
       "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
       "venue": "ICDAR",
       "url": "https://doi.org/10.1109/ICDAR.2019.00206",
-      "pages": "1274-1279"
+      "pages": "1274-1279",
+      "slug": "oscar-romero"
     },
     {
       "title": "DECO: A Dataset of Annotated Spreadsheets for Layout and Table Recognition.",
@@ -1098,7 +1207,8 @@
       "authors": "Elvis Koci, Maik Thiele, Josephine Rehak, Oscar Romero, Wolfgang Lehner",
       "venue": "ICDAR",
       "url": "https://doi.org/10.1109/ICDAR.2019.00207",
-      "pages": "1280-1285"
+      "pages": "1280-1285",
+      "slug": "oscar-romero"
     },
     {
       "title": "S3Mining: A model-driven engineering approach for supporting novice data miners in selecting suitable classifiers.",
@@ -1108,7 +1218,8 @@
       "authors": "Roberto Espinosa, Diego García-Saiz, Marta E. Zorrilla, José Jacobo Zubcoff, Jose-Norberto Mazón",
       "venue": "Comput. Stand. Interfaces",
       "url": "https://doi.org/10.1016/j.csi.2019.03.004",
-      "pages": "143-158"
+      "pages": "143-158",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Defining a Master Data Management Approach for Increasing Open Data Understandability.",
@@ -1118,7 +1229,8 @@
       "authors": "Susana Cadena-Vela, Jose-Norberto Mazón, Andrés Fuster Guilló",
       "venue": "OTM Workshops",
       "url": "https://doi.org/10.1007/978-3-030-40907-4_17",
-      "pages": "169-178"
+      "pages": "169-178",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Multidimensional Integration of RDF Datasets.",
@@ -1128,7 +1240,8 @@
       "authors": "Jam Jahanzeb Khan Behan, Oscar Romero, Esteban Zimányi",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-030-27520-4_9",
-      "pages": "119-135"
+      "pages": "119-135",
+      "slug": "oscar-romero"
     },
     {
       "title": "Keeping the Data Lake in Form: DS-kNN Datasets Categorization Using Proximity Mining.",
@@ -1138,7 +1251,8 @@
       "authors": "Ayman Alserafi, Alberto Abelló, Oscar Romero, Toon Calders",
       "venue": "MEDI",
       "url": "https://doi.org/10.1007/978-3-030-32065-2_3",
-      "pages": "35-49"
+      "pages": "35-49",
+      "slug": "oscar-romero"
     },
     {
       "title": "Evaluating different i*-based approaches for selecting functional requirements while balancing and optimizing non-functional requirements: A controlled experiment.",
@@ -1148,7 +1262,8 @@
       "authors": "José Jacobo Zubcoff, Irene Garrigós, Sven Casteleyn, Jose-Norberto Mazón, José Alfonso Aguilar, Francisco Gomariz-Castillo",
       "venue": "Inf. Softw. Technol.",
       "url": "https://doi.org/10.1016/j.infsof.2018.09.004",
-      "pages": "68-84"
+      "pages": "68-84",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Comparison of Classical Machine Learning Approaches on Bangla Textual Emotion Analysis.",
@@ -1158,7 +1273,8 @@
       "authors": "Md. Ataur Rahman, Md. Hanif Seddiqui",
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1907.07826",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "N-gram Statistical Stemmer for Bangla Corpus.",
@@ -1168,7 +1284,8 @@
       "authors": "Rabeya Sadia, Md. Ataur Rahman, Md. Hanif Seddiqui",
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1912.11612",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Classification of Changes in API Evolution.",
@@ -1178,7 +1295,8 @@
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "EDOC",
       "url": "https://doi.org/10.1109/EDOC.2019.00037",
-      "pages": "243-249"
+      "pages": "243-249",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Using Semantic Web technologies in the development of data warehouses: A systematic mapping.",
@@ -1188,7 +1306,8 @@
       "authors": "Ricardo Gacitúa, Jose-Norberto Mazón, Ania Cravero",
       "venue": "WIREs Data Mining Knowl. Discov.",
       "url": "https://doi.org/10.1002/widm.1293",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "PRESISTANT: Learning based assistant for data pre-processing.",
@@ -1198,7 +1317,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Robert Wrembel",
       "venue": "Data Knowl. Eng.",
       "url": "https://doi.org/10.1016/j.datak.2019.101727",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "An integration-oriented ontology to govern evolution in Big Data ecosystems.",
@@ -1208,7 +1328,8 @@
       "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2018.01.006",
-      "pages": "3-19"
+      "pages": "3-19",
+      "slug": "sergi-nadal"
     },
     {
       "title": "XLIndy: Interactive Recognition and Information Extraction in Spreadsheets.",
@@ -1218,7 +1339,8 @@
       "authors": "Elvis Koci, Dana Kuban, Nico Luettig, Dominik Olwig, Maik Thiele, Julius Gonsior, Wolfgang Lehner, Oscar Romero",
       "venue": "DocEng",
       "url": "https://doi.org/10.1145/3342558.3345409",
-      "pages": "25:1-25:4"
+      "pages": "25:1-25:4",
+      "slug": "oscar-romero"
     },
     {
       "title": "Workflow Environments for Advanced Cyberinfrastructure Platforms.",
@@ -1228,7 +1350,8 @@
       "authors": "Rosa M. Badia, Jorge Ejarque, Francesc Lordan, Daniele Lezzi, Javier Conejero, Javier Álvarez Cid-Fuentes, Yolanda Becerra, Anna Queralt",
       "venue": "ICDCS",
       "url": "https://doi.org/10.1109/ICDCS.2019.00171",
-      "pages": "1720-1729"
+      "pages": "1720-1729",
+      "slug": "anna-queralt"
     },
     {
       "title": "ODIN: A Dataspace Management System.",
@@ -1238,7 +1361,8 @@
       "authors": "Sergi Nadal, Kashif Rabbani, Oscar Romero, Shumet Tadesse",
       "venue": "ISWC (Satellites)",
       "url": "https://ceur-ws.org/Vol-2456/paper48.pdf",
-      "pages": "185-188"
+      "pages": "185-188",
+      "slug": "sergi-nadal"
     },
     {
       "title": "LSV-UdS at HASOC 2019: The Problem of Defining Hate.",
@@ -1248,7 +1372,8 @@
       "authors": "Dana Ruiter, Md. Ataur Rahman, Dietrich Klakow",
       "venue": "FIRE (Working Notes)",
       "url": "https://ceur-ws.org/Vol-2517/T3-11.pdf",
-      "pages": "263-270"
+      "pages": "263-270",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Mapreduce performance model for Hadoop 2.x.",
@@ -1258,7 +1383,8 @@
       "authors": "Daria Glushkova, Petar Jovanovic, Alberto Abelló",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2017.11.006",
-      "pages": "32-43"
+      "pages": "32-43",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Intermediate Results Materialization Selection and Format for Data-Intensive Flows.",
@@ -1268,7 +1394,8 @@
       "authors": "Rana Faisal Munir, Sergi Nadal, Oscar Romero, Alberto Abelló, Petar Jovanovic, Maik Thiele, Wolfgang Lehner",
       "venue": "Fundam. Informaticae",
       "url": "https://doi.org/10.3233/FI-2018-1734",
-      "pages": "111-138"
+      "pages": "111-138",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Table Recognition in Spreadsheets via a Graph Representation.",
@@ -1278,7 +1405,8 @@
       "authors": "Elvis Koci, Maik Thiele, Wolfgang Lehner, Oscar Romero",
       "venue": "DAS",
       "url": "https://doi.org/10.1109/DAS.2018.48",
-      "pages": "139-144"
+      "pages": "139-144",
+      "slug": "oscar-romero"
     },
     {
       "title": "A Cost-based Storage Format Selector for Materialization in Big Data Frameworks.",
@@ -1288,7 +1416,8 @@
       "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1806.03901",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "oscar-romero"
     },
     {
       "title": "MDM: Governing Evolution in Big Data Ecosystems.",
@@ -1298,7 +1427,8 @@
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
       "venue": "EDBT",
       "url": "https://doi.org/10.5441/002/edbt.2018.84",
-      "pages": "682-685"
+      "pages": "682-685",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Interactive multidimensional modeling of linked data for exploratory OLAP.",
@@ -1308,7 +1438,8 @@
       "authors": "Enrico Gallinucci, Matteo Golfarelli, Stefano Rizzi, Alberto Abelló, Oscar Romero",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2018.06.004",
-      "pages": "86-104"
+      "pages": "86-104",
+      "slug": "oscar-romero"
     },
     {
       "title": "Intelligent assistance for data pre-processing.",
@@ -1318,7 +1449,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Robert Wrembel",
       "venue": "Comput. Stand. Interfaces",
       "url": "https://doi.org/10.1016/j.csi.2017.05.004",
-      "pages": "101-109"
+      "pages": "101-109",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Graph BI & Analytics: Current State and Future Challenges.",
@@ -1328,7 +1460,8 @@
       "authors": "Amine Ghrab, Oscar Romero, Salim Jouili, Sabri Skhiri",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-319-98539-8_1",
-      "pages": "3-18"
+      "pages": "3-18",
+      "slug": "oscar-romero"
     },
     {
       "title": "FAME: Supporting Continuous Requirements Elicitation by Combining User Feedback and Monitoring.",
@@ -1338,7 +1471,8 @@
       "authors": "Marc Oriol, Melanie J. C. Stade, Farnaz Fotrousi, Sergi Nadal, Jovan Varga, Norbert Seyff, Alberto Abelló, Xavier Franch, Jordi Marco, Oleg Schmidt",
       "venue": "RE",
       "url": "https://doi.org/10.1109/RE.2018.00030",
-      "pages": "217-227"
+      "pages": "217-227",
+      "slug": "sergi-nadal"
     },
     {
       "title": "ATUN-HL: Auto Tuning of Hybrid Layouts Using Workload and Data Characteristics.",
@@ -1348,7 +1482,8 @@
       "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
       "venue": "ADBIS",
       "url": "https://doi.org/10.1007/978-3-319-98398-1_14",
-      "pages": "200-215"
+      "pages": "200-215",
+      "slug": "oscar-romero"
     },
     {
       "title": "Introduction to CEBDA 2018.",
@@ -1358,7 +1493,8 @@
       "authors": "Shadi Ibrahim, Manish Parashar, Anna Queralt, Domenico Talia",
       "venue": "IPDPS Workshops",
       "url": "https://doi.org/10.1109/IPDPSW.2018.00185",
-      "pages": "1204"
+      "pages": "1204",
+      "slug": "anna-queralt"
     },
     {
       "title": "Towards Automated Data Integration in Software Analytics.",
@@ -1368,7 +1504,8 @@
       "authors": "Silverio Martínez-Fernández, Petar Jovanovic, Xavier Franch, Andreas Jedlitschka",
       "venue": "BIRTE",
       "url": "https://doi.org/10.1145/3242153.3242159",
-      "pages": "6:1-6:5"
+      "pages": "6:1-6:5",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Analytical metadata modeling for next generation BI systems.",
@@ -1378,7 +1515,8 @@
       "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
       "venue": "J. Syst. Softw.",
       "url": "https://doi.org/10.1016/j.jss.2018.06.039",
-      "pages": "240-254"
+      "pages": "240-254",
+      "slug": "oscar-romero"
     },
     {
       "title": "PRESISTANT: Learning based assistant for data pre-processing.",
@@ -1388,7 +1526,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Robert Wrembel",
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1803.01024",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
@@ -1398,7 +1537,8 @@
       "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1801.05161",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Machine Learning-based Query Augmentation for SPARQL Endpoints.",
@@ -1408,7 +1548,8 @@
       "authors": "Mariano Rico, Rizkallah Touma, Anna Queralt, María S. Pérez",
       "venue": "WEBIST",
       "url": "https://doi.org/10.5220/0006925300570067",
-      "pages": "57-67"
+      "pages": "57-67",
+      "slug": "anna-queralt"
     },
     {
       "title": "Supporting Open Dataset Publication Decisions Based on Open Source Software Reuse.",
@@ -1418,7 +1559,8 @@
       "authors": "Alvaro E. Prieto, Jose-Norberto Mazón, Adolfo Lozano Tello, Luis-Daniel Ibáñez",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-2062/paper03.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "PRESISTANT: Data Pre-processing Assistant.",
@@ -1428,7 +1570,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Rana Faisal Munir, Robert Wrembel",
       "venue": "CAiSE Forum",
       "url": "https://doi.org/10.1007/978-3-319-92901-9_6",
-      "pages": "57-65"
+      "pages": "57-65",
+      "slug": "besim-bilalli"
     },
     {
       "title": "A Situational Approach for the Definition and Tailoring of a Data-Driven Software Evolution Method.",
@@ -1438,7 +1581,8 @@
       "authors": "Xavier Franch, Jolita Ralyté, Anna Perini, Alberto Abelló, David Ameller, Jesús Gorroñogoitia, Sergi Nadal, Marc Oriol, Norbert Seyff, Alberto Siena, Angelo Susi",
       "venue": "CAiSE",
       "url": "https://doi.org/10.1007/978-3-319-91563-0_37",
-      "pages": "603-618"
+      "pages": "603-618",
+      "slug": "sergi-nadal"
     },
     {
       "title": "mF2C: towards a coordinated management of the IoT-fog-cloud continuum.",
@@ -1448,7 +1592,8 @@
       "authors": "Xavi Masip-Bruin, Eva Marín-Tordera, Ana Juan Ferrer, Anna Queralt, Admela Jukan, Jordi Garcia, Daniele Lezzi, Jens Jensen, Cristovao Cordeiro, Alexander J. Leckey, Antonio Salis, Denis Guilhot, Matija Cankar",
       "venue": "SmartObjects@MobiHoc",
       "url": "https://doi.org/10.1145/3213299.3213307",
-      "pages": "8:1-8:8"
+      "pages": "8:1-8:8",
+      "slug": "anna-queralt"
     },
     {
       "title": "Table Identification and Reconstruction in Spreadsheets.",
@@ -1458,7 +1603,8 @@
       "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
       "venue": "CAiSE",
       "url": "https://doi.org/10.1007/978-3-319-59536-8_33",
-      "pages": "527-541"
+      "pages": "527-541",
+      "slug": "oscar-romero"
     },
     {
       "title": "Dataclay: A distributed data store for effective inter-player data sharing.",
@@ -1468,7 +1614,8 @@
       "authors": "Jonathan Martí, Anna Queralt, Daniel Gasull, Alex Barceló, Juan José Costa, Toni Cortes",
       "venue": "J. Syst. Softw.",
       "url": "https://doi.org/10.1016/j.jss.2017.05.080",
-      "pages": "129-145"
+      "pages": "129-145",
+      "slug": "anna-queralt"
     },
     {
       "title": "New Trends in Databases and Information Systems: Contributions from ADBIS 2017 Workshops.",
@@ -1478,7 +1625,8 @@
       "authors": "Andreas Behrend, Diego Calvanese, Tania Cerquitelli, Silvia Chiusano, Christiane Engels, Stéphane Jean, Natalija Kozmina, Béatrice Markhoff, Oscar Romero, Sahar Vahdati",
       "venue": "ADBIS (Short Papers and Workshops)",
       "url": "https://doi.org/10.1007/978-3-319-67162-8_13",
-      "pages": "111-122"
+      "pages": "111-122",
+      "slug": "oscar-romero"
     },
     {
       "title": "SM4MQ: A Semantic Model for Multidimensional Queries.",
@@ -1488,7 +1636,8 @@
       "authors": "Jovan Varga, Ekaterina Dobrokhotova, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
       "venue": "ESWC (1)",
       "url": "https://doi.org/10.1007/978-3-319-58068-5_28",
-      "pages": "449-464"
+      "pages": "449-464",
+      "slug": "oscar-romero"
     },
     {
       "title": "DS-Prox: Dataset Proximity Mining for Governing the Data Lake.",
@@ -1498,7 +1647,8 @@
       "authors": "Ayman Alserafi, Toon Calders, Alberto Abelló, Oscar Romero",
       "venue": "SISAP",
       "url": "https://doi.org/10.1007/978-3-319-68474-1_20",
-      "pages": "284-299"
+      "pages": "284-299",
+      "slug": "oscar-romero"
     },
     {
       "title": "Data generator for evaluating ETL process quality.",
@@ -1508,7 +1658,8 @@
       "authors": "Vasileios Theodorou, Petar Jovanovic, Alberto Abelló, Emona Nakuçi",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2016.04.005",
-      "pages": "80-100"
+      "pages": "80-100",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "A software reference architecture for semantic-aware Big Data systems.",
@@ -1518,7 +1669,8 @@
       "authors": "Sergi Nadal, Victor Herrero, Oscar Romero, Alberto Abelló, Xavier Franch, Stijn Vansummeren, Danilo Valerio",
       "venue": "Inf. Softw. Technol.",
       "url": "https://doi.org/10.1016/j.infsof.2017.06.001",
-      "pages": "75-92"
+      "pages": "75-92",
+      "slug": "sergi-nadal"
     },
     {
       "title": "PyCOMPSs: Parallel computational workflows in Python.",
@@ -1528,7 +1680,8 @@
       "authors": "Enric Tejedor, Yolanda Becerra, Guillem Alomar, Anna Queralt, Rosa M. Badia, Jordi Torres, Toni Cortes, Jesús Labarta",
       "venue": "Int. J. High Perform. Comput. Appl.",
       "url": "https://doi.org/10.1177/1094342015594678",
-      "pages": "66-82"
+      "pages": "66-82",
+      "slug": "anna-queralt"
     },
     {
       "title": "Predicting Access to Persistent Objects Through Static Code Analysis.",
@@ -1538,7 +1691,8 @@
       "authors": "Rizkallah Touma, Anna Queralt, Toni Cortes, María S. Pérez",
       "venue": "ADBIS (Short Papers and Workshops)",
       "url": "https://doi.org/10.1007/978-3-319-67162-8_7",
-      "pages": "54-62"
+      "pages": "54-62",
+      "slug": "anna-queralt"
     },
     {
       "title": "MapReduce Performance Models for Hadoop 2.x.",
@@ -1548,7 +1702,8 @@
       "authors": "Daria Glushkova, Petar Jovanovic, Alberto Abelló",
       "venue": "EDBT/ICDT Workshops",
       "url": "https://ceur-ws.org/Vol-1810/DOLAP_paper_28.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
@@ -1558,7 +1713,8 @@
       "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
       "venue": "EDBT/ICDT Workshops",
       "url": "https://ceur-ws.org/Vol-1810/DOLAP_paper_09.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Big Data Management Challenges in SUPERSEDE.",
@@ -1568,7 +1724,8 @@
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Jovan Varga",
       "venue": "EDBT/ICDT Workshops",
       "url": "https://ceur-ws.org/Vol-1810/EuroPro_paper_06.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "sergi-nadal"
     },
     {
       "title": "A Data-Driven Approach to Improve the Process of Data-Intensive API Creation and Evolution.",
@@ -1578,7 +1735,8 @@
       "authors": "Alberto Abelló, Claudia P. Ayala, Carles Farré, Cristina Gómez, Marc Oriol, Oscar Romero",
       "venue": "CAiSE-Forum-DC",
       "url": "https://ceur-ws.org/Vol-1848/CAiSE2017_Forum_Paper1.pdf",
-      "pages": "1-8"
+      "pages": "1-8",
+      "slug": "oscar-romero"
     },
     {
       "title": "On the predictive power of meta-features in OpenML.",
@@ -1588,7 +1746,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet",
       "venue": "Int. J. Appl. Math. Comput. Sci.",
       "url": "https://doi.org/10.1515/amcs-2017-0048",
-      "pages": "697-712"
+      "pages": "697-712",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Towards Semantic Assessment of Summarizability in Self-service Business Intelligence.",
@@ -1598,7 +1757,8 @@
       "authors": "Luis-Daniel Ibáñez, Jose-Norberto Mazón, Elena Simperl",
       "venue": "ADBIS (Short Papers and Workshops)",
       "url": "https://doi.org/10.1007/978-3-319-67162-8_18",
-      "pages": "174-185"
+      "pages": "174-185",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "SETL: A programmable semantic extract-transform-load framework for semantic data warehouses.",
@@ -1608,7 +1768,8 @@
       "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2017.01.005",
-      "pages": "17-43"
+      "pages": "17-43",
+      "slug": "oscar-romero"
     },
     {
       "title": "ResilientStore: A Heuristic-Based Data Format Selector for Intermediate Results.",
@@ -1618,7 +1779,8 @@
       "authors": "Rana Faisal Munir, Oscar Romero, Alberto Abelló, Besim Bilalli, Maik Thiele, Wolfgang Lehner",
       "venue": "MEDI",
       "url": "https://doi.org/10.1007/978-3-319-45547-1_4",
-      "pages": "42-56"
+      "pages": "42-56",
+      "slug": "besim-bilalli"
     },
     {
       "title": "A Machine Learning Approach for Layout Inference in Spreadsheets.",
@@ -1628,7 +1790,8 @@
       "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
       "venue": "KDIR",
       "url": "https://doi.org/10.5220/0006052200770088",
-      "pages": "77-88"
+      "pages": "77-88",
+      "slug": "oscar-romero"
     },
     {
       "title": "Cell Classification for Layout Recognition in Spreadsheets.",
@@ -1638,7 +1801,8 @@
       "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
       "venue": "IC3K",
       "url": "https://doi.org/10.1007/978-3-319-99701-8_4",
-      "pages": "78-100"
+      "pages": "78-100",
+      "slug": "oscar-romero"
     },
     {
       "title": "QB2OLAP: Enabling OLAP on Statistical Linked Open Data.",
@@ -1648,7 +1812,8 @@
       "authors": "Jovan Varga, Lorena Etcheverry, Alejandro A. Vaisman, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
       "venue": "ICDE",
       "url": "https://doi.org/10.1109/ICDE.2016.7498341",
-      "pages": "1346-1349"
+      "pages": "1346-1349",
+      "slug": "oscar-romero"
     },
     {
       "title": "Incremental Consolidation of Data-Intensive Multi-Flows.",
@@ -1658,7 +1823,8 @@
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "IEEE Trans. Knowl. Data Eng.",
       "url": "https://doi.org/10.1109/TKDE.2016.2515609",
-      "pages": "1203-1216"
+      "pages": "1203-1216",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Dimensional enrichment of statistical linked open data.",
@@ -1668,7 +1834,8 @@
       "authors": "Jovan Varga, Alejandro A. Vaisman, Oscar Romero, Lorena Etcheverry, Torben Bach Pedersen, Christian Thomsen",
       "venue": "J. Web Semant.",
       "url": "https://doi.org/10.1016/j.websem.2016.07.003",
-      "pages": "22-51"
+      "pages": "22-51",
+      "slug": "oscar-romero"
     },
     {
       "title": "Requirements taxonomy for automatic detection of data mining techniques for non-expert users.",
@@ -1678,7 +1845,8 @@
       "authors": "Roberto Espinosa Oliva, José Jacobo Zubcoff, Jose-Norberto Mazón",
       "venue": "SCCC",
       "url": "https://doi.org/10.1109/SCCC.2016.7836033",
-      "pages": "1-9"
+      "pages": "1-9",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "H-WorD: Supporting Job Scheduling in Hadoop with Workload-Driven Data Redistribution.",
@@ -1688,7 +1856,8 @@
       "authors": "Petar Jovanovic, Oscar Romero, Toon Calders, Alberto Abelló",
       "venue": "ADBIS",
       "url": "https://doi.org/10.1007/978-3-319-44039-2_21",
-      "pages": "306-320"
+      "pages": "306-320",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "A Unified View of Data-Intensive Flows in Business Intelligence Systems: A Survey.",
@@ -1698,7 +1867,8 @@
       "authors": "Petar Jovanovic, Oscar Romero, Alberto Abelló",
       "venue": "Trans. Large Scale Data Knowl. Centered Syst.",
       "url": "https://doi.org/10.1007/978-3-662-54037-4_3",
-      "pages": "66-107"
+      "pages": "66-107",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "NOSQL Design for Analytical Workloads: Variability Matters.",
@@ -1708,7 +1878,8 @@
       "authors": "Victor Herrero, Alberto Abelló, Oscar Romero",
       "venue": "ER",
       "url": "https://doi.org/10.1007/978-3-319-46397-1_4",
-      "pages": "50-64"
+      "pages": "50-64",
+      "slug": "oscar-romero"
     },
     {
       "title": "Towards Information Profiling: Data Lake Content Metadata Management.",
@@ -1718,7 +1889,8 @@
       "authors": "Ayman Alserafi, Alberto Abelló, Oscar Romero, Toon Calders",
       "venue": "ICDM Workshops",
       "url": "https://doi.org/10.1109/ICDMW.2016.0033",
-      "pages": "178-185"
+      "pages": "178-185",
+      "slug": "oscar-romero"
     },
     {
       "title": "DSS from an RE Perspective: A systematic mapping.",
@@ -1728,7 +1900,8 @@
       "authors": "Stephany García, Oscar Romero, Ruth Raventós",
       "venue": "J. Syst. Softw.",
       "url": "https://doi.org/10.1016/j.jss.2016.03.046",
-      "pages": "488-507"
+      "pages": "488-507",
+      "slug": "oscar-romero"
     },
     {
       "title": "GRAD: On Graph Database Modeling.",
@@ -1738,7 +1911,8 @@
       "authors": "Amine Ghrab, Oscar Romero, Sabri Skhiri, Alejandro A. Vaisman, Esteban Zimányi",
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1602.00503",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "oscar-romero"
     },
     {
       "title": "Towards Exploratory OLAP on Linked Data.",
@@ -1748,7 +1922,8 @@
       "authors": "Stefano Rizzi, Enrico Gallinucci, Matteo Golfarelli, Alberto Abelló, Oscar Romero",
       "venue": "SEBD",
       "url": "db/conf/sebd/sebd2016.html#RizziGGAR16",
-      "pages": "86-93"
+      "pages": "86-93",
+      "slug": "oscar-romero"
     },
     {
       "title": "Towards Intelligent Data Analysis: The Metadata Challenge.",
@@ -1758,7 +1933,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Robert Wrembel",
       "venue": "IoTBD",
       "url": "https://doi.org/10.5220/0005876203310338",
-      "pages": "331-338"
+      "pages": "331-338",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Automated Data Pre-processing via Meta-learning.",
@@ -1768,7 +1944,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Robert Wrembel",
       "venue": "MEDI",
       "url": "https://doi.org/10.1007/978-3-319-45547-1_16",
-      "pages": "194-208"
+      "pages": "194-208",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Supporting Data Integration Tasks with Semi-Automatic Ontology Construction.",
@@ -1778,7 +1955,8 @@
       "authors": "Rizkallah Touma, Oscar Romero, Petar Jovanovic",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/2811222.2811228",
-      "pages": "89-98"
+      "pages": "89-98",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Quarry: Digging Up the Gems of Your Data Treasury.",
@@ -1788,7 +1966,8 @@
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Héctor Candón, Sergi Nadal",
       "venue": "EDBT",
       "url": "https://doi.org/10.5441/002/edbt.2015.55",
-      "pages": "549-552"
+      "pages": "549-552",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Quality and maturity model for open data portals.",
@@ -1798,7 +1977,8 @@
       "authors": "Edgar Oviedo, Jose-Norberto Mazón, José Jacobo Zubcoff",
       "venue": "CLEI",
       "url": "https://doi.org/10.1109/CLEI.2015.7360011",
-      "pages": "1-7"
+      "pages": "1-7",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A Framework for Building OLAP Cubes on Graphs.",
@@ -1808,7 +1988,8 @@
       "authors": "Amine Ghrab, Oscar Romero, Sabri Skhiri, Alejandro A. Vaisman, Esteban Zimányi",
       "venue": "ADBIS",
       "url": "https://doi.org/10.1007/978-3-319-23135-8_7",
-      "pages": "92-105"
+      "pages": "92-105",
+      "slug": "oscar-romero"
     },
     {
       "title": "Fusing Storage and Computing for the Domain of Business Intelligence and Analytics - Research Opportunities.",
@@ -1818,7 +1999,8 @@
       "authors": "Anna Queralt, Jonathan Martí, Henning Baars, André Brinkmann, Toni Cortes",
       "venue": "HICSS",
       "url": "https://doi.org/10.1109/HICSS.2015.565",
-      "pages": "4752-4761"
+      "pages": "4752-4761",
+      "slug": "anna-queralt"
     },
     {
       "title": "Tuning small analytics on Big Data: Data partitioning and secondary indexes in the Hadoop ecosystem.",
@@ -1828,7 +2010,8 @@
       "authors": "Oscar Romero, Victor Herrero, Alberto Abelló, Jaume Ferrarons",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2014.09.005",
-      "pages": "336-356"
+      "pages": "336-356",
+      "slug": "oscar-romero"
     },
     {
       "title": "An Approach for Alert Raising in Real-Time Data Warehouses.",
@@ -1838,7 +2021,8 @@
       "authors": "Maximiliano Ariel López, Sergi Nadal, Mahfoud Djedaini, Patrick Marcel, Verónika Peralta, Pedro Furtado",
       "venue": "EDA",
       "url": "http://editions-rnti.fr/?inprocid=1002132",
-      "pages": "145-160"
+      "pages": "145-160",
+      "slug": "sergi-nadal"
     },
     {
       "title": "AuRUS: explaining the validation of UML/OCL conceptual schemas.",
@@ -1848,7 +2032,8 @@
       "authors": "Guillem Rull, Carles Farré, Anna Queralt, Ernest Teniente, Toni Urpí",
       "venue": "Softw. Syst. Model.",
       "url": "https://doi.org/10.1007/s10270-013-0350-8",
-      "pages": "953-980"
+      "pages": "953-980",
+      "slug": "anna-queralt"
     },
     {
       "title": "Materializing Baseline Views for Deviation Detection Exploratory OLAP.",
@@ -1858,7 +2043,8 @@
       "authors": "Pedro Furtado, Sergi Nadal, Verónika Peralta, Mahfoud Djedaini, Nicolas Labroche, Patrick Marcel",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-319-22729-0_19",
-      "pages": "243-254"
+      "pages": "243-254",
+      "slug": "sergi-nadal"
     },
     {
       "title": "Big Data Benchmark Compendium.",
@@ -1868,7 +2054,8 @@
       "authors": "Todor Ivanov, Tilmann Rabl, Meikel Poess, Anna Queralt, John Poelman, Nicolás Poggi, Jeffrey Buell",
       "venue": "TPCTC",
       "url": "https://doi.org/10.1007/978-3-319-31409-9_9",
-      "pages": "135-155"
+      "pages": "135-155",
+      "slug": "anna-queralt"
     },
     {
       "title": "Using Semantic Web Technologies for Exploratory OLAP: A Survey.",
@@ -1878,7 +2065,8 @@
       "authors": "Alberto Abelló, Oscar Romero, Torben Bach Pedersen, Rafael Berlanga Llavori, Victoria Nebot, María José Aramburu Cabo, Alkis Simitsis",
       "venue": "IEEE Trans. Knowl. Data Eng.",
       "url": "https://doi.org/10.1109/TKDE.2014.2330822",
-      "pages": "571-588"
+      "pages": "571-588",
+      "slug": "oscar-romero"
     },
     {
       "title": "Linked Open Data mining for democratization of big data.",
@@ -1888,7 +2076,8 @@
       "authors": "Roberto Espinosa, Larisa Garriga, José Jacobo Zubcoff, Jose-Norberto Mazón",
       "venue": "IEEE BigData",
       "url": "https://doi.org/10.1109/BigData.2014.7004479",
-      "pages": "17-19"
+      "pages": "17-19",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "SM4AM: A Semantic Metamodel for Analytical Metadata.",
@@ -1898,7 +2087,8 @@
       "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/2666158.2666182",
-      "pages": "57-66"
+      "pages": "57-66",
+      "slug": "oscar-romero"
     },
     {
       "title": "Towards Next Generation BI Systems: The Analytical Metadata Challenge.",
@@ -1908,7 +2098,8 @@
       "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-319-10160-6_9",
-      "pages": "89-101"
+      "pages": "89-101",
+      "slug": "oscar-romero"
     },
     {
       "title": "On the Complexity of Requirements Engineering for Decision-Support Systems: The CID Case Study.",
@@ -1918,7 +2109,8 @@
       "authors": "Ruth Raventós, Stephany García, Oscar Romero, Alberto Abelló, Jaume Viñas",
       "venue": "eBISS",
       "url": "https://doi.org/10.1007/978-3-319-17551-5_1",
-      "pages": "1-38"
+      "pages": "1-38",
+      "slug": "oscar-romero"
     },
     {
       "title": "Ten Years of Rich Internet Applications: A Systematic Mapping Study, and Beyond.",
@@ -1928,7 +2120,8 @@
       "authors": "Sven Casteleyn, Irene Garrigós, Jose-Norberto Mazón",
       "venue": "ACM Trans. Web",
       "url": "https://doi.org/10.1145/2626369",
-      "pages": "18:1-18:46"
+      "pages": "18:1-18:46",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Bijoux: Data Generator for Evaluating ETL Process Quality.",
@@ -1938,7 +2131,8 @@
       "authors": "Emona Nakuçi, Vasileios Theodorou, Petar Jovanovic, Alberto Abelló",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/2666158.2666183",
-      "pages": "23-32"
+      "pages": "23-32",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Engine independence for logical analytic flows.",
@@ -1948,7 +2142,8 @@
       "authors": "Petar Jovanovic, Alkis Simitsis, Kevin Wilkinson",
       "venue": "ICDE",
       "url": "https://doi.org/10.1109/ICDE.2014.6816723",
-      "pages": "1060-1071"
+      "pages": "1060-1071",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "A requirement-driven approach to the design and evolution of data warehouses.",
@@ -1958,7 +2153,8 @@
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Daria Mayorova",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2014.01.004",
-      "pages": "94-119"
+      "pages": "94-119",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Knowledge Spring Process - Towards Discovering and Reusing Knowledge within Linked Open Data Foundations.",
@@ -1968,7 +2164,8 @@
       "authors": "Roberto Espinosa, Larisa Garriga, José Jacobo Zubcoff, Jose-Norberto Mazón",
       "venue": "DATA",
       "url": "https://doi.org/10.5220/0005111102910296",
-      "pages": "291-296"
+      "pages": "291-296",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "BabbleFlow: a translator for analytic data flow programs.",
@@ -1978,7 +2175,8 @@
       "authors": "Petar Jovanovic, Alkis Simitsis, Kevin Wilkinson",
       "venue": "SIGMOD Conference",
       "url": "https://doi.org/10.1145/2588555.2594534",
-      "pages": "713-716"
+      "pages": "713-716",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Development of an Open Data Portal for a University - Experience from the University of Alicante.",
@@ -1988,7 +2186,8 @@
       "authors": "Jose Vicente Carcel, Andrés Fuster, Irene Garrigós, Francisco Maciá Pérez, Jose-Norberto Mazón, Llorenç Vaquer, José Jacobo Zubcoff",
       "venue": "DATA",
       "url": "https://doi.org/10.5220/0005146602970304",
-      "pages": "297-304"
+      "pages": "297-304",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Specifying Artifact-Centric Business Process Models in UML.",
@@ -1998,7 +2197,8 @@
       "authors": "Montserrat Estañol, Anna Queralt, Maria-Ribera Sancho, Ernest Teniente",
       "venue": "BMSD",
       "url": "https://doi.org/10.1007/978-3-319-20052-1_4",
-      "pages": "62-81"
+      "pages": "62-81",
+      "slug": "anna-queralt"
     },
     {
       "title": "Automated reasoning on UML conceptual schemas with derived information and queries.",
@@ -2008,7 +2208,8 @@
       "authors": "Carles Farré, Anna Queralt, Guillem Rull, Ernest Teniente, Toni Urpí",
       "venue": "Inf. Softw. Technol.",
       "url": "https://doi.org/10.1016/j.infsof.2013.02.010",
-      "pages": "1529-1550"
+      "pages": "1529-1550",
+      "slug": "anna-queralt"
     },
     {
       "title": "Towards a data quality model for open data portals.",
@@ -2018,7 +2219,8 @@
       "authors": "Edgar Oviedo, Jose-Norberto Mazón, José Jacobo Zubcoff",
       "venue": "CLEI",
       "url": "https://doi.org/10.1109/CLEI.2013.6670665",
-      "pages": "1-8"
+      "pages": "1-8",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Weaving Aspect-Orientation into Web Modeling Languages.",
@@ -2028,7 +2230,8 @@
       "authors": "Irene Garrigós, Manuel Wimmer, Jose-Norberto Mazón",
       "venue": "ICWE Workshops",
       "url": "https://doi.org/10.1007/978-3-319-04244-2_12",
-      "pages": "117-132"
+      "pages": "117-132",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Business Intelligence and the Web - Guest editors' introduction.",
@@ -2038,7 +2241,8 @@
       "authors": "Malú Castellanos, Florian Daniel, Irene Garrigós, Jose-Norberto Mazón",
       "venue": "Inf. Syst. Frontiers",
       "url": "https://doi.org/10.1007/s10796-013-9435-8",
-      "pages": "307-309"
+      "pages": "307-309",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Open Access Semantic Aware Business Intelligence.",
@@ -2048,7 +2252,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "eBISS",
       "url": "https://doi.org/10.1007/978-3-319-05461-2_4",
-      "pages": "121-149"
+      "pages": "121-149",
+      "slug": "oscar-romero"
     },
     {
       "title": "Enabling Non-expert Users to Apply Data Mining for Bridging the Big Data Divide.",
@@ -2058,7 +2263,8 @@
       "authors": "Roberto Espinosa, Diego García-Saiz, Marta E. Zorrilla, José Jacobo Zubcoff, Jose-Norberto Mazón",
       "venue": "SIMPDA (Revised Selected Papers)",
       "url": "https://doi.org/10.1007/978-3-662-46436-6_4",
-      "pages": "65-86"
+      "pages": "65-86",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Towards DaaS 2.0: Enriching Data Models.",
@@ -2068,7 +2274,8 @@
       "authors": "Jonathan Martí, Daniel Gasull, Anna Queralt, Toni Cortes",
       "venue": "SERVICES",
       "url": "https://doi.org/10.1109/SERVICES.2013.59",
-      "pages": "349-355"
+      "pages": "349-355",
+      "slug": "anna-queralt"
     },
     {
       "title": "Fusion Cubes: Towards Self-Service Business Intelligence.",
@@ -2078,7 +2285,8 @@
       "authors": "Alberto Abelló, Jérôme Darmont, Lorena Etcheverry, Matteo Golfarelli, Jose-Norberto Mazón, Felix Naumann, Torben Bach Pedersen, Stefano Rizzi, Juan Trujillo, Panos Vassiliadis, Gottfried Vossen",
       "venue": "Int. J. Data Warehous. Min.",
       "url": "https://doi.org/10.4018/jdwm.2013040104",
-      "pages": "66-88"
+      "pages": "66-88",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Development of Secure XML Data Warehouses with QVT.",
@@ -2088,7 +2296,8 @@
       "authors": "Belén Vela, Jose-Norberto Mazón, Carlos Blanco, Eduardo Fernández-Medina, Juan Trujillo, Esperanza Marcos",
       "venue": "Inf. Softw. Technol.",
       "url": "https://doi.org/10.1016/j.infsof.2013.03.003",
-      "pages": "1651-1677"
+      "pages": "1651-1677",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Introduction to the JSS special issue of Web 2.0 engineering: New practices and emerging Challenges.",
@@ -2098,7 +2307,8 @@
       "authors": "Marco Brambilla, Cinzia Cappiello, Irene Garrigós, Jose-Norberto Mazón, Santiago Meliá",
       "venue": "J. Syst. Softw.",
       "url": "https://doi.org/10.1016/j.jss.2013.07.060",
-      "pages": "2967-2969"
+      "pages": "2967-2969",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Development of a Knowledge Base for Enabling Non-expert Users to Apply Data Mining Algorithms.",
@@ -2108,7 +2318,8 @@
       "authors": "Roberto Espinosa, Diego García-Saiz, Marta E. Zorrilla, José Jacobo Zubcoff, Jose-Norberto Mazón",
       "venue": "SIMPDA",
       "url": "https://ceur-ws.org/Vol-1027/paper4.pdf",
-      "pages": "46-61"
+      "pages": "46-61",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A BPMN-Based Design and Maintenance Framework for ETL Processes.",
@@ -2118,7 +2329,8 @@
       "authors": "Zineb El Akkaoui, Esteban Zimányi, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "Int. J. Data Warehous. Min.",
       "url": "https://doi.org/10.4018/jdwm.2013070103",
-      "pages": "46-72"
+      "pages": "46-72",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "xPAD: a platform for analytic data flows.",
@@ -2128,7 +2340,8 @@
       "authors": "Alkis Simitsis, Kevin Wilkinson, Petar Jovanovic",
       "venue": "SIGMOD Conference",
       "url": "https://doi.org/10.1145/2463676.2465247",
-      "pages": "1109-1112"
+      "pages": "1109-1112",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "OCL-Lite: Finite reasoning on UML/OCL conceptual schemas.",
@@ -2138,7 +2351,8 @@
       "authors": "Anna Queralt, Alessandro Artale, Diego Calvanese, Ernest Teniente",
       "venue": "Data Knowl. Eng.",
       "url": "https://doi.org/10.1016/j.datak.2011.09.004",
-      "pages": "1-22"
+      "pages": "1-22",
+      "slug": "anna-queralt"
     },
     {
       "title": "BPMN-Based Conceptual Modeling of ETL Processes.",
@@ -2148,7 +2362,8 @@
       "authors": "Zineb El Akkaoui, Jose-Norberto Mazón, Alejandro A. Vaisman, Esteban Zimányi",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-642-32584-7_1",
-      "pages": "1-14"
+      "pages": "1-14",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Open business intelligence: on the importance of data quality awareness in user-friendly data mining.",
@@ -2158,7 +2373,8 @@
       "authors": "Jose-Norberto Mazón, José Jacobo Zubcoff, Irene Garrigós, Roberto Espinosa, Rolando Rodríguez",
       "venue": "EDBT/ICDT Workshops",
       "url": "https://doi.org/10.1145/2320765.2320812",
-      "pages": "144-147"
+      "pages": "144-147",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Dealing with Dependencies among Functional and Non-functional Requirements for Impact Analysis in Web Engineering.",
@@ -2168,7 +2384,8 @@
       "authors": "José Alfonso Aguilar, Irene Garrigós, Jose-Norberto Mazón, Anibal Zaldívar",
       "venue": "ICCSA (4)",
       "url": "https://doi.org/10.1007/978-3-642-31128-4_9",
-      "pages": "116-131"
+      "pages": "116-131",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Extracting Models from Web API Documentation.",
@@ -2178,7 +2395,8 @@
       "authors": "Rolando Rodríguez, Roberto Espinosa, Devis Bianchini, Irene Garrigós, Jose-Norberto Mazón, José Jacobo Zubcoff",
       "venue": "ICWE Workshops",
       "url": "https://doi.org/10.1007/978-3-642-35623-0_14",
-      "pages": "134-145"
+      "pages": "134-145",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Report of the international workshop on business intelligence and the web: BEWEB 2011.",
@@ -2188,7 +2406,8 @@
       "authors": "Jose-Norberto Mazón, Irene Garrigós, Florian Daniel, Malú Castellanos",
       "venue": "SIGMOD Rec.",
       "url": "https://doi.org/10.1145/2380776.2380789",
-      "pages": "51-53"
+      "pages": "51-53",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "WebREd: A Model-Driven Tool for Web Requirements Specification and Optimization.",
@@ -2198,7 +2417,8 @@
       "authors": "José Alfonso Aguilar Calderon, Irene Garrigós, Sven Casteleyn, Jose-Norberto Mazón",
       "venue": "ICWE",
       "url": "https://doi.org/10.1007/978-3-642-31753-8_42",
-      "pages": "452-455"
+      "pages": "452-455",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Towards the Development of a Knowledge Base for Realizing User-Friendly Data Mining.",
@@ -2208,7 +2428,8 @@
       "authors": "Roberto Espinosa, Diego García-Saiz, José Jacobo Zubcoff, Jose-Norberto Mazón, Marta E. Zorrilla",
       "venue": "MTSR",
       "url": "https://doi.org/10.1007/978-3-642-35233-1_13",
-      "pages": "121-126"
+      "pages": "121-126",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Integrating ETL Processes from Information Requirements.",
@@ -2218,7 +2439,8 @@
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-642-32584-7_6",
-      "pages": "65-80"
+      "pages": "65-80",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "ORE: an iterative approach to the design and evolution of multi-dimensional schemas.",
@@ -2228,7 +2450,8 @@
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/2390045.2390047",
-      "pages": "1-8"
+      "pages": "1-8",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Requirement-Driven Creation and Deployment of Multidimensional and ETL Designs.",
@@ -2238,7 +2461,8 @@
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "ER Workshops",
       "url": "https://doi.org/10.1007/978-3-642-33999-8_47",
-      "pages": "391-395"
+      "pages": "391-395",
+      "slug": "petar-jovanovic"
     },
     {
       "title": "Ontology driven search of compound IDs.",
@@ -2248,7 +2472,8 @@
       "authors": "Alberto Abelló, Oscar Romero",
       "venue": "Knowl. Inf. Syst.",
       "url": "https://doi.org/10.1007/s10115-011-0418-0",
-      "pages": "191-216"
+      "pages": "191-216",
+      "slug": "oscar-romero"
     },
     {
       "title": "Artifact-Centric Business Process Models in UML.",
@@ -2258,7 +2483,8 @@
       "authors": "Montserrat Estañol, Anna Queralt, Maria-Ribera Sancho, Ernest Teniente",
       "venue": "Business Process Management Workshops",
       "url": "https://doi.org/10.1007/978-3-642-36285-9_34",
-      "pages": "292-303"
+      "pages": "292-303",
+      "slug": "anna-queralt"
     },
     {
       "title": "A Conceptual Modeling Personalization Framework for OLAP.",
@@ -2268,7 +2494,8 @@
       "authors": "Irene Garrigós, Jesús Pardillo, Jose-Norberto Mazón, José Jacobo Zubcoff, Juan Trujillo, Rafael Romero",
       "venue": "J. Database Manag.",
       "url": "https://doi.org/10.4018/jdm.2012100101",
-      "pages": "1-16"
+      "pages": "1-16",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "OCL-Lite: A Decidable (Yet Expressive) Fragment of OCL.",
@@ -2278,7 +2505,8 @@
       "authors": "Anna Queralt, Alessandro Artale, Diego Calvanese, Ernest Teniente",
       "venue": "Description Logics",
       "url": "https://ceur-ws.org/Vol-846/paper_55.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "anna-queralt"
     },
     {
       "title": "Monitoring strategic goals in data warehouses with awareness requirements.",
@@ -2288,7 +2516,8 @@
       "authors": "Vítor Estêvão Silva Souza, Jose-Norberto Mazón, Irene Garrigós, Juan Trujillo, John Mylopoulos",
       "venue": "SAC",
       "url": "https://doi.org/10.1145/2245276.2231944",
-      "pages": "1075-1082"
+      "pages": "1075-1082",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Introduction to the special issue of Business Intelligence and the Web.",
@@ -2298,7 +2527,8 @@
       "authors": "Jose-Norberto Mazón, Irene Garrigós, Florian Daniel, Juan Trujillo",
       "venue": "Decis. Support Syst.",
       "url": "https://doi.org/10.1016/j.dss.2011.11.007",
-      "pages": "851-852"
+      "pages": "851-852",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A personalization process for spatial data warehouse development.",
@@ -2308,7 +2538,8 @@
       "authors": "Octavio Glorio, Jose-Norberto Mazón, Irene Garrigós, Juan Trujillo",
       "venue": "Decis. Support Syst.",
       "url": "https://doi.org/10.1016/j.dss.2011.11.010",
-      "pages": "884-898"
+      "pages": "884-898",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Verification and Validation of UML Conceptual Schemas with OCL Constraints.",
@@ -2318,7 +2549,8 @@
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "ACM Trans. Softw. Eng. Methodol.",
       "url": "https://doi.org/10.1145/2089116.2089123",
-      "pages": "13:1-13:41"
+      "pages": "13:1-13:41",
+      "slug": "anna-queralt"
     },
     {
       "title": "A Goal-Oriented Approach for Optimizing Non-functional Requirements in Web Applications.",
@@ -2328,7 +2560,8 @@
       "authors": "José Alfonso Aguilar, Irene Garrigós, Jose-Norberto Mazón",
       "venue": "ER Workshops",
       "url": "https://doi.org/10.1007/978-3-642-24574-9_4",
-      "pages": "14-23"
+      "pages": "14-23",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Towards a Model-Driven Framework for Web Usage Warehouse Development.",
@@ -2338,7 +2571,8 @@
       "authors": "Paul Hernández, Octavio Glorio, Irene Garrigós, Jose-Norberto Mazón",
       "venue": "ER Workshops",
       "url": "https://doi.org/10.1007/978-3-642-24574-9_44",
-      "pages": "336-337"
+      "pages": "336-337",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Impact Analysis of Goal-Oriented Requirements in Web Engineering.",
@@ -2348,7 +2582,8 @@
       "authors": "José Alfonso Aguilar, Irene Garrigós, Jose-Norberto Mazón",
       "venue": "ICCSA (5)",
       "url": "https://doi.org/10.1007/978-3-642-21934-4_34",
-      "pages": "421-436"
+      "pages": "421-436",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A Set of Experiments to Consider Data Quality Criteria in Classification Techniques for Data Mining.",
@@ -2358,7 +2593,8 @@
       "authors": "Roberto Espinosa, José Jacobo Zubcoff, Jose-Norberto Mazón",
       "venue": "ICCSA (2)",
       "url": "https://doi.org/10.1007/978-3-642-21887-3_51",
-      "pages": "680-694"
+      "pages": "680-694",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Model-driven Development for Adapting Question Answering Systems to Restricted Domains.",
@@ -2368,7 +2604,8 @@
       "authors": "Katia Vila, Jose-Norberto Mazón, Antonio Ferrández",
       "venue": "J. Res. Pract. Inf. Technol.",
       "url": "http://ws.acs.org.au/jrpit/JRPITVolumes/JRPIT43/JRPIT43.2.141.pdf",
-      "pages": "141-158"
+      "pages": "141-158",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "GEM: Requirement-Driven Generation of ETL and Multidimensional Conceptual Designs.",
@@ -2378,7 +2615,8 @@
       "authors": "Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-642-23544-3_7",
-      "pages": "80-95"
+      "pages": "80-95",
+      "slug": "oscar-romero"
     },
     {
       "title": "Describing Analytical Sessions Using a Multidimensional Algebra.",
@@ -2388,7 +2626,8 @@
       "authors": "Oscar Romero, Patrick Marcel, Alberto Abelló, Verónika Peralta, Ladjel Bellatreche",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-642-23544-3_17",
-      "pages": "224-239"
+      "pages": "224-239",
+      "slug": "oscar-romero"
     },
     {
       "title": "Building cubes with MapReduce.",
@@ -2398,7 +2637,8 @@
       "authors": "Alberto Abelló, Jaume Ferrarons, Oscar Romero",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/2064676.2064680",
-      "pages": "17-24"
+      "pages": "17-24",
+      "slug": "oscar-romero"
     },
     {
       "title": "Service-Oriented Business Intelligence.",
@@ -2408,7 +2648,8 @@
       "authors": "Alberto Abelló, Oscar Romero",
       "venue": "eBISS",
       "url": "https://doi.org/10.1007/978-3-642-27358-2_8",
-      "pages": "156-185"
+      "pages": "156-185",
+      "slug": "oscar-romero"
     },
     {
       "title": "A Comprehensive Framework on Multidimensional Modeling.",
@@ -2418,7 +2659,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "ER Workshops",
       "url": "https://doi.org/10.1007/978-3-642-24574-9_14",
-      "pages": "108-117"
+      "pages": "108-117",
+      "slug": "oscar-romero"
     },
     {
       "title": "Data-Driven Multidimensional Design for OLAP.",
@@ -2428,7 +2670,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "SSDBM",
       "url": "https://doi.org/10.1007/978-3-642-22351-8_51",
-      "pages": "594-595"
+      "pages": "594-595",
+      "slug": "oscar-romero"
     },
     {
       "title": "Using Ontologies for the Design of Data Warehouses",
@@ -2438,7 +2681,8 @@
       "authors": "Jesús Pardillo, Jose-Norberto Mazón",
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1106.0304",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A model-driven framework for ETL process development.",
@@ -2448,7 +2692,8 @@
       "authors": "Zineb El Akkaoui, Esteban Zimányi, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/2064676.2064685",
-      "pages": "45-52"
+      "pages": "45-52",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A Model-Driven Approach for Enforcing Summarizability in Multidimensional Modeling.",
@@ -2458,7 +2703,8 @@
       "authors": "Jose-Norberto Mazón, Jens Lechtenbörger, Juan Trujillo",
       "venue": "ER Workshops",
       "url": "https://doi.org/10.1007/978-3-642-24574-9_10",
-      "pages": "65-74"
+      "pages": "65-74",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Model-driven data mining engineering: from solution-driven implementations to 'composable' conceptual data mining models.",
@@ -2468,7 +2714,8 @@
       "authors": "Alfredo Cuzzocrea, Jose-Norberto Mazón, Juan Trujillo, José Jacobo Zubcoff",
       "venue": "Int. J. Data Min. Model. Manag.",
       "url": "https://doi.org/10.1504/IJDMMM.2011.041808",
-      "pages": "217-251"
+      "pages": "217-251",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "An MDA Approach and QVT Transformations for the Integrated Development of Goal-Oriented Data Warehouses and Data Marts.",
@@ -2478,7 +2725,8 @@
       "authors": "Jesús Pardillo, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "J. Database Manag.",
       "url": "https://doi.org/10.4018/jdm.2011010103",
-      "pages": "43-68"
+      "pages": "43-68",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Model-driven adaptation of question answering systems for ambient intelligence by integrating restricted-domain knowledge.",
@@ -2488,7 +2736,8 @@
       "authors": "Katia Vila, Jose-Norberto Mazón, Antonio Ferrández",
       "venue": "ICCS",
       "url": "https://doi.org/10.1016/j.procs.2011.04.178",
-      "pages": "1650-1659"
+      "pages": "1650-1659",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Using QVT for adapting question analysis to restricted domain QA systems.",
@@ -2498,7 +2747,8 @@
       "authors": "Katia Vila, Jose-Norberto Mazón, Antonio Ferrández",
       "venue": "SEKE",
       "url": "db/conf/seke/seke2010.html#VilaMF10",
-      "pages": "335-338"
+      "pages": "335-338",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A framework for multidimensional design of data warehouses from ontologies.",
@@ -2508,7 +2758,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "Data Knowl. Eng.",
       "url": "https://doi.org/10.1016/j.datak.2010.07.007",
-      "pages": "1138-1157"
+      "pages": "1138-1157",
+      "slug": "oscar-romero"
     },
     {
       "title": "AuRUS: Automated Reasoning on UML/OCL Schemas.",
@@ -2518,7 +2769,8 @@
       "authors": "Anna Queralt, Guillem Rull, Ernest Teniente, Carles Farré, Toni Urpí",
       "venue": "ER",
       "url": "https://doi.org/10.1007/978-3-642-16373-9_32",
-      "pages": "438-444"
+      "pages": "438-444",
+      "slug": "anna-queralt"
     },
     {
       "title": "A Model-Driven Heuristic Approach for Detecting Multidimensional Facts in Relational Data Sources.",
@@ -2528,7 +2780,8 @@
       "authors": "Andrea Carmè, Jose-Norberto Mazón, Stefano Rizzi",
       "venue": "DaWak",
       "url": "https://doi.org/10.1007/978-3-642-15105-7_2",
-      "pages": "13-24"
+      "pages": "13-24",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Model-Driven Development of Multidimensional Models from Web Log Files.",
@@ -2538,7 +2791,8 @@
       "authors": "Paul Hernández, Irene Garrigós, Jose-Norberto Mazón",
       "venue": "ER Workshops",
       "url": "https://doi.org/10.1007/978-3-642-16385-2_22",
-      "pages": "170-179"
+      "pages": "170-179",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Modeling Web Logs to Enhance the Analysis of Web Usage Data.",
@@ -2548,7 +2802,8 @@
       "authors": "Paul Hernández, Irene Garrigós, Jose-Norberto Mazón",
       "venue": "DEXA Workshops",
       "url": "https://doi.org/10.1109/DEXA.2010.65",
-      "pages": "297-301"
+      "pages": "297-301",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Using ontologies to discover fact IDs.",
@@ -2558,7 +2813,8 @@
       "authors": "Alberto Abelló, Oscar Romero",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/1871940.1871944",
-      "pages": "3-10"
+      "pages": "3-10",
+      "slug": "oscar-romero"
     },
     {
       "title": "Automatic validation of requirements to support multidimensional design.",
@@ -2568,7 +2824,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "Data Knowl. Eng.",
       "url": "https://doi.org/10.1016/j.datak.2010.03.006",
-      "pages": "917-942"
+      "pages": "917-942",
+      "slug": "oscar-romero"
     },
     {
       "title": "Extending OCL for OLAP querying on conceptual multidimensional models of data warehouses.",
@@ -2578,7 +2835,8 @@
       "authors": "Jesús Pardillo, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "Inf. Sci.",
       "url": "https://doi.org/10.1016/j.ins.2009.11.006",
-      "pages": "584-601"
+      "pages": "584-601",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "An Eclipse-based prototype for detecting multidimensional facts in relational data sources.",
@@ -2588,7 +2846,8 @@
       "authors": "Andrea Carmè, Paul Hernández, Jose-Norberto Mazón",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2010.html#CarmeHM10",
-      "pages": "333-336"
+      "pages": "333-336",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Alineamiento de Objetivos de la Organización: una Necesidad para el Análisis de Requisitos en Almacenes de Datos.",
@@ -2598,7 +2857,8 @@
       "authors": "Ania Cravero Leal, Samuel Sepúlveda Cuevas, Jose-Norberto Mazón, Juan Carlos Trujillo Mondéjar",
       "venue": "CIbSE",
       "url": "db/conf/cibse/cibse2010.html#LealCMM10",
-      "pages": "37-50"
+      "pages": "37-50",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Using web-based personalization on spatial data warehouses.",
@@ -2608,7 +2868,8 @@
       "authors": "Octavio Glorio, Jose-Norberto Mazón, Irene Garrigós, Juan Trujillo",
       "venue": "EDBT/ICDT Workshops",
       "url": "https://doi.org/10.1145/1754239.1754249",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Specifying Aggregation Functions in Multidimensional Models with OCL.",
@@ -2618,7 +2879,8 @@
       "authors": "Jordi Cabot, Jose-Norberto Mazón, Jesús Pardillo, Juan Trujillo",
       "venue": "ER",
       "url": "https://doi.org/10.1007/978-3-642-16373-9_30",
-      "pages": "419-432"
+      "pages": "419-432",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A Model Driven Process for Spatial Data Sources and Spatial Data Warehouses Reconcilation.",
@@ -2628,7 +2890,8 @@
       "authors": "Octavio Glorio, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "ICCSA (1)",
       "url": "https://doi.org/10.1007/978-3-642-12156-2_35",
-      "pages": "461-475"
+      "pages": "461-475",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Guía de diseño basada en el Modelo de Motivación del Negocio BMM* para la mejora del alineamiento entre el Almacén de Datos y la Estrategia del Negocio.",
@@ -2638,7 +2901,8 @@
       "authors": "Ania Cravero, Juan Trujillo, Jose-Norberto Mazón",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2010.html#CraveroTM10",
-      "pages": "37-48"
+      "pages": "37-48",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A survey on summarizability issues in multidimensional modeling.",
@@ -2648,7 +2912,8 @@
       "authors": "Jose-Norberto Mazón, Jens Lechtenbörger, Juan Trujillo",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2010.html#MazonLT10",
-      "pages": "327-327"
+      "pages": "327-327",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Web Engineering Approaches for Requirement Analysis - A Systematic Literature Review.",
@@ -2658,7 +2923,8 @@
       "authors": "José Alfonso Aguilar, Irene Garrigós, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "WEBIST (1)",
       "url": "db/conf/webist/webist2010-1.html#AguilarGMT10",
-      "pages": "187-190"
+      "pages": "187-190",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "An i*-based Approach for Modeling and Testing Web Requirements.",
@@ -2668,7 +2934,8 @@
       "authors": "Esteban Robles Luna, Irene Garrigós, Jose-Norberto Mazón, Juan Trujillo, Gustavo Rossi",
       "venue": "J. Web Eng.",
       "url": "http://www.rintonpress.com/xjwe9/jwe-9-4/302-326.pdf",
-      "pages": "302-326"
+      "pages": "302-326",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "An MDA Approach for Goal-oriented Requirement Analysis in Web Engineering.",
@@ -2678,7 +2945,8 @@
       "authors": "José Alfonso Aguilar, Irene Garrigós, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "J. Univers. Comput. Sci.",
       "url": "https://doi.org/10.3217/jucs-016-17-2475",
-      "pages": "2475-2494"
+      "pages": "2475-2494",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A family of experiments to validate measures for UML activity diagrams of ETL processes in data warehouses.",
@@ -2688,7 +2956,8 @@
       "authors": "Lilia Muñoz, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "Inf. Softw. Technol.",
       "url": "https://doi.org/10.1016/j.infsof.2010.06.003",
-      "pages": "1188-1203"
+      "pages": "1188-1203",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Model-Driven Knowledge-Based Development of Expected Answer Type Taxonomies for Restricted Domain Question Answering.",
@@ -2698,7 +2967,8 @@
       "authors": "Katia Vila, Jose-Norberto Mazón, Antonio Ferrández, José Manuel Gómez Soriano",
       "venue": "MTSR",
       "url": "https://doi.org/10.1007/978-3-642-16552-8_11",
-      "pages": "107-118"
+      "pages": "107-118",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Discovering functional dependencies for multidimensional design.",
@@ -2708,7 +2978,8 @@
       "authors": "Oscar Romero, Diego Calvanese, Alberto Abelló, Mariano Rodriguez-Muro",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/1651291.1651293",
-      "pages": "1-8"
+      "pages": "1-8",
+      "slug": "oscar-romero"
     },
     {
       "title": "A Survey of Multidimensional Modeling Methodologies.",
@@ -2718,7 +2989,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "Int. J. Data Warehous. Min.",
       "url": "https://doi.org/10.4018/jdwm.2009040101",
-      "pages": "1-23"
+      "pages": "1-23",
+      "slug": "oscar-romero"
     },
     {
       "title": "Reasoning on UML Conceptual Schemas with Operations.",
@@ -2728,7 +3000,8 @@
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "CAiSE",
       "url": "https://doi.org/10.1007/978-3-642-02144-2_9",
-      "pages": "47-62"
+      "pages": "47-62",
+      "slug": "anna-queralt"
     },
     {
       "title": "Integrating sustainability in decision-making processes: A modelling strategy.",
@@ -2738,7 +3011,8 @@
       "authors": "Jordi Cabot, Steve M. Easterbrook, Jennifer Horkoff, Lysanne Lessard, Sotirios Liaskos, Jose-Norberto Mazón",
       "venue": "ICSE Companion",
       "url": "https://doi.org/10.1109/ICSE-COMPANION.2009.5070983",
-      "pages": "207-210"
+      "pages": "207-210",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Decidable Reasoning in UML Schemas with Constraints.",
@@ -2748,7 +3022,8 @@
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2009.html#QueraltT09",
-      "pages": "354-254"
+      "pages": "354-254",
+      "slug": "anna-queralt"
     },
     {
       "title": "Towards the Conceptual Specification of Statistical Functions with OCL.",
@@ -2758,7 +3033,8 @@
       "authors": "Jordi Cabot, Jose-Norberto Mazón, Jesús Pardillo, Juan Trujillo",
       "venue": "CAiSE Forum",
       "url": "https://ceur-ws.org/Vol-453/paper02.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "El Alineamiento de Objetivos de la Organización como Propuesta para el Análisis de Requisitos en Almacenes de Datos.",
@@ -2768,7 +3044,8 @@
       "authors": "Ania Cravero, Samuel Sepúlveda, Juan Trujillo, Jose-Norberto Mazón",
       "venue": "EIG",
       "url": "https://ceur-ws.org/Vol-558/Art_7.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A Conceptual Modeling Approach for OLAP Personalization.",
@@ -2778,7 +3055,8 @@
       "authors": "Irene Garrigós, Jesús Pardillo, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "ER",
       "url": "https://doi.org/10.1007/978-3-642-04840-1_30",
-      "pages": "401-414"
+      "pages": "401-414",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A Requirement Analysis Approach for Using i* in Web Engineering.",
@@ -2788,7 +3066,8 @@
       "authors": "Irene Garrigós, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "ICWE",
       "url": "https://doi.org/10.1007/978-3-642-02818-2_11",
-      "pages": "151-165"
+      "pages": "151-165",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "An MDA approach for the development of data warehouses.",
@@ -2798,7 +3077,8 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2009.html#MazonT09",
-      "pages": "208-208"
+      "pages": "208-208",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Un Conjunto de plugins de Eclipse para el Diseño Multidimensional de Almacenes de Datos Dirigido por Modelos.",
@@ -2808,7 +3088,8 @@
       "authors": "Octavio Glorio, Jesús Pardillo, Paul Hernández, Jose Quinto, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2009.html#GlorioPHQMT09",
-      "pages": "215-218"
+      "pages": "215-218",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Validación empírica de medidas para procesos ETL en almacenes de datos.",
@@ -2818,7 +3099,8 @@
       "authors": "Lilia Muñoz, Jesús Pardillo, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2009.html#MunozPMT09",
-      "pages": "387-398"
+      "pages": "387-398",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A survey on summarizability issues in multidimensional modeling.",
@@ -2828,7 +3110,8 @@
       "authors": "Jose-Norberto Mazón, Jens Lechtenbörger, Juan Trujillo",
       "venue": "Data Knowl. Eng.",
       "url": "https://doi.org/10.1016/j.datak.2009.07.010",
-      "pages": "1452-1469"
+      "pages": "1452-1469",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A hybrid model driven development framework for the multidimensional modeling of data warehouses!",
@@ -2838,7 +3121,8 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo",
       "venue": "SIGMOD Rec.",
       "url": "https://doi.org/10.1145/1815918.1815920",
-      "pages": "12-17"
+      "pages": "12-17",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Automatic generation of ETL processes from conceptual models.",
@@ -2848,7 +3132,8 @@
       "authors": "Lilia Muñoz, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/1651291.1651298",
-      "pages": "33-40"
+      "pages": "33-40",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "MDBE: Automatic Multidimensional Modeling.",
@@ -2858,7 +3143,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "ER",
       "url": "https://doi.org/10.1007/978-3-540-87877-3_48",
-      "pages": "534-535"
+      "pages": "534-535",
+      "slug": "oscar-romero"
     },
     {
       "title": "Towards Comprehensive Requirement Analysis for Data Warehouses: Considering Security Requirements.",
@@ -2868,7 +3154,8 @@
       "authors": "Emilio Soler, Veronika Stefanov, Jose-Norberto Mazón, Juan Trujillo, Eduardo Fernández-Medina, Mario Piattini",
       "venue": "ARES",
       "url": "https://doi.org/10.1109/ARES.2008.86",
-      "pages": "104-111"
+      "pages": "104-111",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "DaWaRA: An Eclipse Plugin for Usingi* on Data Warehouse Requirement Analysis.",
@@ -2878,7 +3165,8 @@
       "authors": "Octavio Glorio, Jesús Pardillo, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "RE",
       "url": "https://doi.org/10.1109/RE.2008.40",
-      "pages": "317-318"
+      "pages": "317-318",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Decidable Reasoning in UML Schemas with Constraints.",
@@ -2888,7 +3176,8 @@
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "CAiSE",
       "url": "https://doi.org/10.1007/978-3-540-69534-9_23",
-      "pages": "281-295"
+      "pages": "281-295",
+      "slug": "anna-queralt"
     },
     {
       "title": "A platform independent model for the electronic marketplace domain.",
@@ -2898,7 +3187,8 @@
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "Softw. Syst. Model.",
       "url": "https://doi.org/10.1007/s10270-007-0047-y",
-      "pages": "219-235"
+      "pages": "219-235",
+      "slug": "anna-queralt"
     },
     {
       "title": "Validation of UML Conceptual Schemas with Operations.",
@@ -2908,7 +3198,8 @@
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "CAiSE Forum",
       "url": "https://ceur-ws.org/Vol-344/paper26.pdf",
-      "pages": "101-104"
+      "pages": "101-104",
+      "slug": "anna-queralt"
     },
     {
       "title": "Applying the i* Framework to the Development of Data Warehouses.",
@@ -2918,7 +3209,8 @@
       "authors": "Jose-Norberto Mazón, Jesús Pardillo, Emilio Soler, Octavio Glorio, Juan Trujillo",
       "venue": "iStar",
       "url": "https://ceur-ws.org/Vol-322/paper19.pdf",
-      "pages": "79-82"
+      "pages": "79-82",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Towards the Automatic Generation of Analytical End-User Tools Metadata for Data Warehouses.",
@@ -2928,7 +3220,8 @@
       "authors": "Jesús Pardillo, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "BNCOD",
       "url": "https://doi.org/10.1007/978-3-540-70504-8_22",
-      "pages": "203-206"
+      "pages": "203-206",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Modelado de Requisitos de Seguridad para Almacenes de Datos.",
@@ -2938,7 +3231,8 @@
       "authors": "Emilio Soler, Veronika Stefanov, Jose-Norberto Mazón, Juan Trujillo, Eduardo Fernández-Medina, Mario Piattini",
       "venue": "CIbSE",
       "url": "db/conf/cibse/cibse2008.html#SolerSMTFP08",
-      "pages": "281-294"
+      "pages": "281-294",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Model-Driven Metadata for OLAP Cubes from the Conceptual Modelling of Data Warehouses.",
@@ -2948,7 +3242,8 @@
       "authors": "Jesús Pardillo, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-540-85836-2_2",
-      "pages": "13-22"
+      "pages": "13-22",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Solving summarizability problems in fact-dimension relationships for multidimensional models.",
@@ -2958,7 +3253,8 @@
       "authors": "Jose-Norberto Mazón, Jens Lechtenbörger, Juan Trujillo",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/1458432.1458443",
-      "pages": "57-64"
+      "pages": "57-64",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Bridging the semantic gap in OLAP models: platform-independent queries.",
@@ -2968,7 +3264,8 @@
       "authors": "Jesús Pardillo, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/1458432.1458448",
-      "pages": "89-96"
+      "pages": "89-96",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Towards A Model-Driven Engineering Approach of Data Mining.",
@@ -2978,7 +3275,8 @@
       "authors": "Jesús Pardillo, José Jacobo Zubcoff, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "IADIS European Conf. Data Mining",
       "url": "db/conf/iadis/dm2008.html#PardilloZMT08",
-      "pages": "144-147"
+      "pages": "144-147",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Generación de Metadatos OLAP Dirigida por Modelos sobre Almacenes de Datos.",
@@ -2988,7 +3286,8 @@
       "authors": "Juan Trujillo, Jesús Pardillo, Jose-Norberto Mazón",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2008.html#TrujilloPM08",
-      "pages": "123-134"
+      "pages": "123-134",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Una aproximación Basada en Diagramas de Actividades de UML para el Modelado Conceptual de Procesos ETL en Almacenes de Datos.",
@@ -2998,7 +3297,8 @@
       "authors": "Lilia Muñoz, Jose-Norberto Mazón, Jesús Pardillo, Juan Trujillo",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2008.html#MunozMPT08",
-      "pages": "217-228"
+      "pages": "217-228",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "MeCADi*: un Marco Orientado a Objetivos para el Modelado de la Calidad en Almacenes de Datos.",
@@ -3008,7 +3308,8 @@
       "authors": "Cristina Cachero, Jesús Pardillo, Jose-Norberto Mazón, Juan Trujillo",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2008.html#CacheroPMT08",
-      "pages": "229-240"
+      "pages": "229-240",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Impacto de las Multiplicidades en la Resolución de Problemas de Sumarizabilidad para OLAP.",
@@ -3018,7 +3319,8 @@
       "authors": "Jose-Norberto Mazón, Jens Lechtenbörger, Juan Trujillo",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2008.html#MazonLT08",
-      "pages": "421-426"
+      "pages": "421-426",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "An MDA approach for the development of data warehouses.",
@@ -3028,7 +3330,8 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo",
       "venue": "Decis. Support Syst.",
       "url": "https://doi.org/10.1016/j.dss.2006.12.003",
-      "pages": "41-58"
+      "pages": "41-58",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Modelling ETL Processes of Data Warehouses with UML Activity Diagrams.",
@@ -3038,7 +3341,8 @@
       "authors": "Lilia Muñoz, Jose-Norberto Mazón, Jesús Pardillo, Juan Trujillo",
       "venue": "OTM Workshops",
       "url": "https://doi.org/10.1007/978-3-540-88875-8_21",
-      "pages": "44-53"
+      "pages": "44-53",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Drawing Preconditions of Operation Contracts from Conceptual Schemas.",
@@ -3048,7 +3352,8 @@
       "authors": "Dolors Costal, Cristina Gómez, Anna Queralt, Ernest Teniente",
       "venue": "CAiSE",
       "url": "https://doi.org/10.1007/978-3-540-69534-9_22",
-      "pages": "266-280"
+      "pages": "266-280",
+      "slug": "anna-queralt"
     },
     {
       "title": "Improving the definition of general constraints in UML.",
@@ -3058,7 +3363,8 @@
       "authors": "Dolors Costal, Cristina Gómez, Anna Queralt, Ruth Raventós, Ernest Teniente",
       "venue": "Softw. Syst. Model.",
       "url": "https://doi.org/10.1007/s10270-007-0078-4",
-      "pages": "469-486"
+      "pages": "469-486",
+      "slug": "anna-queralt"
     },
     {
       "title": "Automating multidimensional design from ontologies.",
@@ -3068,7 +3374,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/1317331.1317333",
-      "pages": "1-8"
+      "pages": "1-8",
+      "slug": "oscar-romero"
     },
     {
       "title": "On the Need of a Reference Algebra for OLAP.",
@@ -3078,7 +3385,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/978-3-540-74553-2_10",
-      "pages": "99-110"
+      "pages": "99-110",
+      "slug": "oscar-romero"
     },
     {
       "title": "Una propuesta de un modelo conceptual de calidad de almacenes de datos.",
@@ -3088,7 +3396,8 @@
       "authors": "Manuel A. Serrano, Rafael Romero, Jose-Norberto Mazón, Juan Trujillo, Mario Piattini",
       "venue": "JISBD",
       "url": "http://www.sistedes.es/sistedes/pdf/2007/JISBD-07-serrano-propuesta.pdf",
-      "pages": "297-306"
+      "pages": "297-306",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A Proposal for a Conceptual Data Warehouse Quality Model.",
@@ -3098,7 +3407,8 @@
       "authors": "Manuel A. Serrano, Rafael Romero, Jose-Norberto Mazón, Juan Trujillo, Mario Piattini",
       "venue": "SEKE",
       "url": "db/conf/seke/seke2007.html#SerranoRMTP07",
-      "pages": "477-482"
+      "pages": "477-482",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "New Neighborhood Based Classification Rules for Metric Spaces and Their Use in Ensemble Classification.",
@@ -3108,7 +3418,8 @@
       "authors": "Jose-Norberto Mazón, Luisa Micó, Francisco Moreno-Seco",
       "venue": "IbPRIA (1)",
       "url": "https://doi.org/10.1007/978-3-540-72847-4_46",
-      "pages": "354-361"
+      "pages": "354-361",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Generating Multidimensional Schemas from the Semantic Web.",
@@ -3118,7 +3429,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "CAiSE Forum",
       "url": "https://ceur-ws.org/Vol-247/FORUM_18.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "oscar-romero"
     },
     {
       "title": "MDBE: Una Herramienta Automática para el Modelado Multidimensional.",
@@ -3128,7 +3440,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2007.html#RomeroA07",
-      "pages": "387-388"
+      "pages": "387-388",
+      "slug": "oscar-romero"
     },
     {
       "title": "A Model Driven Modernization Approach for Automatically Deriving Multidimensional Models in Data Warehouses.",
@@ -3138,7 +3451,8 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo",
       "venue": "ER",
       "url": "https://doi.org/10.1007/978-3-540-75563-0_6",
-      "pages": "56-71"
+      "pages": "56-71",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A Model-Driven Goal-Oriented Requirement Engineering Approach for Data Warehouses.",
@@ -3148,7 +3462,8 @@
       "authors": "Jose-Norberto Mazón, Jesús Pardillo, Juan Trujillo",
       "venue": "ER Workshops",
       "url": "https://doi.org/10.1007/978-3-540-76292-8_31",
-      "pages": "255-264"
+      "pages": "255-264",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Ingeniería inversa dirigida por modelos para el diseño de almacenes de datos.",
@@ -3158,7 +3473,8 @@
       "authors": "Jose-Norberto Mazón, Enrique Ortega, Juan Trujillo",
       "venue": "JISBD",
       "url": "http://www.sistedes.es/sistedes/pdf/2007/JISBD-07-mazon-ingenieria.pdf",
-      "pages": "63-72"
+      "pages": "63-72",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Reconciling requirement-driven data warehouses with data sources via multidimensional normal forms.",
@@ -3168,7 +3484,8 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo, Jens Lechtenbörger",
       "venue": "Data Knowl. Eng.",
       "url": "https://doi.org/10.1016/j.datak.2007.04.004",
-      "pages": "725-751"
+      "pages": "725-751",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Reasoning on UML Class Diagrams with OCL Constraints.",
@@ -3178,7 +3495,8 @@
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "ER",
       "url": "https://doi.org/10.1007/11901181_37",
-      "pages": "497-512"
+      "pages": "497-512",
+      "slug": "anna-queralt"
     },
     {
       "title": "Multidimensional Design by Examples.",
@@ -3188,7 +3506,8 @@
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/11823728_9",
-      "pages": "85-94"
+      "pages": "85-94",
+      "slug": "oscar-romero"
     },
     {
       "title": "Specifying the Semantics of Operation Contracts in Conceptual Modeling.",
@@ -3198,7 +3517,8 @@
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "J. Data Semant.",
       "url": "https://doi.org/10.1007/11890591_2",
-      "pages": "33-56"
+      "pages": "33-56",
+      "slug": "anna-queralt"
     },
     {
       "title": "Enriching Data Warehouse Dimension Hierarchies by Using Semantic Relations.",
@@ -3208,7 +3528,8 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo",
       "venue": "BNCOD",
       "url": "https://doi.org/10.1007/11788911_30",
-      "pages": "278-281"
+      "pages": "278-281",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Applying Transformations to Model Driven Data Warehouses.",
@@ -3218,7 +3539,8 @@
       "authors": "Jose-Norberto Mazón, Jesús Pardillo, Juan Trujillo",
       "venue": "DaWaK",
       "url": "https://doi.org/10.1007/11823728_2",
-      "pages": "13-22"
+      "pages": "13-22",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "A Set of QVT Relations to Assure the Correctness of Data Warehouses by Using Multidimensional Normal Forms.",
@@ -3228,7 +3550,8 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo, Jens Lechtenbörger",
       "venue": "ER",
       "url": "https://doi.org/10.1007/11901181_29",
-      "pages": "385-398"
+      "pages": "385-398",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Modelado multidimensional de almacenes de datos con MDA.",
@@ -3238,7 +3561,8 @@
       "authors": "Jose-Norberto Mazón, Jesús Pardillo, Santiago Meliá, Juan Trujillo",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2006.html#MazonPMT06",
-      "pages": "77-86"
+      "pages": "77-86",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Improving the Development of Data Warehouses by Enriching Dimension Hierarchies with WordNet.",
@@ -3248,7 +3572,8 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo, Manuel A. Serrano, Mario Piattini",
       "venue": "ODBIS",
       "url": "https://doi.org/10.1007/978-3-540-75474-9_6",
-      "pages": "85-101"
+      "pages": "85-101",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Un perfil UML para la definición de un lenguaje gráfico de transformaciones basado en QVT.",
@@ -3258,7 +3583,8 @@
       "authors": "Santiago Meliá, Jaime Gómez, José Luís Serrano, Jose-Norberto Mazón",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2006.html#MeliaGSM06",
-      "pages": "433-442"
+      "pages": "433-442",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Facilitating the Definition of General Constraints in UML.",
@@ -3268,7 +3594,8 @@
       "authors": "Dolors Costal, Cristina Gómez, Anna Queralt, Ruth Raventós, Ernest Teniente",
       "venue": "MoDELS",
       "url": "https://doi.org/10.1007/11880240_19",
-      "pages": "260-274"
+      "pages": "260-274",
+      "slug": "anna-queralt"
     },
     {
       "title": "Improving automatic SQL translation for ROLAP tools.",
@@ -3278,7 +3605,8 @@
       "authors": "Oscar Romero Moral, Alberto Abelló",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2005.html#MoralG05",
-      "pages": "123-130"
+      "pages": "123-130",
+      "slug": "oscar-romero"
     },
     {
       "title": "On the Semantics of Operation Contracts in Conceptual Modeling.",
@@ -3288,7 +3616,8 @@
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "CAiSE Short Paper Proceedings",
       "url": "https://ceur-ws.org/Vol-161/FORUM_25.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "anna-queralt"
     },
     {
       "title": "Applying MDA to the development of data warehouses.",
@@ -3298,7 +3627,8 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo, Manuel A. Serrano, Mario Piattini",
       "venue": "DOLAP",
       "url": "https://doi.org/10.1145/1097002.1097012",
-      "pages": "57-66"
+      "pages": "57-66",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Diagramas de casos de uso para el análisis de requisitos en almacenes de datos.",
@@ -3308,7 +3638,8 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo, Manuel A. Serrano, Mario Piattini",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2005.html#MazonTSP05",
-      "pages": "289-284"
+      "pages": "289-284",
+      "slug": "jose-norberto-mazon-1"
     },
     {
       "title": "Especificación de jerarquías de dimensión en un almacén de datos usando WordNet.",
@@ -3318,11 +3649,12 @@
       "authors": "Jose-Norberto Mazón, Juan Trujillo, Manuel A. Serrano, Mario Piattini",
       "venue": "JISBD",
       "url": "db/conf/jisbd/jisbd2005.html#MazonTSP05a",
-      "pages": "295-300"
+      "pages": "295-300",
+      "slug": "jose-norberto-mazon-1"
     }
   ],
   "metadata": {
-    "generatedAt": "2025-08-05T16:25:02.640Z",
+    "generatedAt": "2025-08-05T16:44:31.223Z",
     "totalAuthors": 14,
     "totalPublications": 332
   }

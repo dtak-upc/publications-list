@@ -8,7 +8,8 @@
       "authors": "Marc Maynou, Sergi Nadal",
       "venue": "EDBT",
       "url": "https://doi.org/10.48786/edbt.2025.101",
-      "pages": "1110-1113"
+      "pages": "1110-1113",
+      "slug": "marc-maynou"
     },
     {
       "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
@@ -18,7 +19,8 @@
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2412.06637",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "marc-maynou"
     },
     {
       "title": "Discovery of Semantic Non-Syntactic Joins.",
@@ -28,7 +30,8 @@
       "authors": "Marc Maynou, Sergi Nadal",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3653/short3.pdf",
-      "pages": "73-77"
+      "pages": "73-77",
+      "slug": "marc-maynou"
     },
     {
       "title": "Generating valid test data through data cloning.",
@@ -38,11 +41,12 @@
       "authors": "Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal",
       "venue": "Future Gener. Comput. Syst.",
       "url": "https://doi.org/10.1016/j.future.2023.02.020",
-      "pages": "179-191"
+      "pages": "179-191",
+      "slug": "marc-maynou"
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-08-05T16:24:56.375Z",
+    "lastUpdated": "2025-08-05T16:44:25.179Z",
     "personID": "347/1146",
     "minYear": 2000,
     "count": 4

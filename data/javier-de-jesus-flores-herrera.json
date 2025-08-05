@@ -8,7 +8,8 @@
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2412.06637",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "Incremental schema integration for data wrangling via knowledge graphs.",
@@ -18,7 +19,8 @@
       "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
       "venue": "Semantic Web",
       "url": "https://doi.org/10.3233/SW-233347",
-      "pages": "793-830"
+      "pages": "793-830",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "Measuring and Predicting the Quality of a Join for Data Discovery.",
@@ -28,7 +30,8 @@
       "authors": "Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2305.19629",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "D3M: Automated Data-Driven Decision Making.",
@@ -38,7 +41,8 @@
       "authors": "Carles Farré, Javier Flores, Sergi Nadal, Alejandra Volkova",
       "venue": "RCIS Workshops",
       "url": "https://ceur-ws.org/Vol-3144/RP-paper2.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "The Knowledge Graph Lifecycle in NTT DATA.",
@@ -48,7 +52,8 @@
       "authors": "Javier Flores, Emmanuel Jamin, Sergi Nadal, Oscar Romero",
       "venue": "ISWC (Posters/Demos/Industry)",
       "url": "https://ceur-ws.org/Vol-3254/paper402.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "Towards Scalable Data Discovery.",
@@ -58,7 +63,8 @@
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "EDBT",
       "url": "https://doi.org/10.5441/002/edbt.2021.47",
-      "pages": "433-438"
+      "pages": "433-438",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "Effective and Scalable Data Discovery with NextiaJD.",
@@ -68,7 +74,8 @@
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "EDBT",
       "url": "https://doi.org/10.5441/002/edbt.2021.85",
-      "pages": "690-693"
+      "pages": "690-693",
+      "slug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "Scalable Data Discovery Using Profiles.",
@@ -78,11 +85,12 @@
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "CoRR",
       "url": "https://arxiv.org/abs/2012.00890",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "javier-de-jesus-flores-herrera"
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-08-05T16:24:47.376Z",
+    "lastUpdated": "2025-08-05T16:44:16.541Z",
     "personID": "24/10851-2",
     "minYear": 2000,
     "count": 8

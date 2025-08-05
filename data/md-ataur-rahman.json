@@ -8,7 +8,8 @@
       "authors": "Md. Ataur Rahman, Sergi Nadal, Oscar Romero, Dimitris Sacharidis",
       "venue": "ICDE",
       "url": "https://doi.org/10.1109/ICDE60146.2024.00269",
-      "pages": "3490-3504"
+      "pages": "3490-3504",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "CNN Modeling for Recognizing Rice Leaf Diseases.",
@@ -18,7 +19,8 @@
       "authors": "Urmi Ghosh, Sakib Rokoni, Md. Ataur Rahman, Md. Sadekur Rahman, Md. Tarek Habib",
       "venue": "ICCCNT",
       "url": "https://doi.org/10.1109/ICCCNT61001.2024.10725764",
-      "pages": "1-6"
+      "pages": "1-6",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Miniaturized 3-Lead Electrocardiogram System Based on Einthoven Triangle for Wireless Cardiac Care Monitoring.",
@@ -28,7 +30,8 @@
       "authors": "Md. Ataur Rahman, Md. Rokunuzzaman Robel, Basanagouda Patil, Syed Haider Saleem, Sagar Sanjay Borkhatariya, Madhu Bhaskaran, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
       "url": "https://doi.org/10.1002/aisy.202300659",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "BN-DRISHTI: Bangla Document Recognition Through Instance-Level Segmentation of Handwritten Text Images.",
@@ -38,7 +41,8 @@
       "authors": "Sheikh Mohammad Jubaer, Nazifa Tabassum, Md. Ataur Rahman, Mohammad Khairul Islam",
       "venue": "ICDAR Workshops (2)",
       "url": "https://doi.org/10.1007/978-3-031-41501-2_14",
-      "pages": "195-212"
+      "pages": "195-212",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "BN-DRISHTI: Bangla Document Recognition through Instance-level Segmentation of Handwritten Text Images.",
@@ -48,7 +52,8 @@
       "authors": "Sheikh Mohammad Jubaer, Nazifa Tabassum, Md. Ataur Rahman, Mohammad Khairul Islam",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2306.09351",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Automatic driver distraction detection using deep convolutional neural networks.",
@@ -58,7 +63,8 @@
       "authors": "Md. Uzzol Hossain, Md. Ataur Rahman, Md. Manowarul Islam, Arnisha Akhter, Md. Ashraf Uddin, Bikash Kumar Paul",
       "venue": "Intell. Syst. Appl.",
       "url": "https://doi.org/10.1016/j.iswa.2022.200075",
-      "pages": "200075"
+      "pages": "200075",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "BN-HTRd: A Benchmark Dataset for Document Level Offline Bangla Handwritten Text Recognition (HTR) and Line Segmentation.",
@@ -68,7 +74,8 @@
       "authors": "Md. Ataur Rahman, Nazifa Tabassum, Mitu Paul, Riya Pal, Mohammad Khairul Islam",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2206.08977",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Amorphous Metal Oxide Bilayers to Avoid Sneak-Path Currents for High-Density Resistive Memory Arrays.",
@@ -78,7 +85,8 @@
       "authors": "Shruti Nirantar, Md. Ataur Rahman, Edwin Mayes, Madhu Bhaskaran, Sumeet Walia, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
       "url": "https://doi.org/10.1002/aisy.202000222",
-      "pages": "2000222"
+      "pages": "2000222",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Artificial Somatosensors: Feedback Receptors for Electronic Skins.",
@@ -88,7 +96,8 @@
       "authors": "Md. Ataur Rahman, Sumeet Walia, Sumaiya Naznee, Mohammad Taha, Shruti Nirantar, Fahmida Rahman, Madhu Bhaskaran, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
       "url": "https://doi.org/10.1002/aisy.202070106",
-      "pages": "2070106"
+      "pages": "2070106",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Artificial Somatosensors: Feedback Receptors for Electronic Skins.",
@@ -98,7 +107,8 @@
       "authors": "Md. Ataur Rahman, Sumeet Walia, Sumaiya Naznee, Mohammad Taha, Shruti Nirantar, Fahmida Rahman, Madhu Bhaskaran, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
       "url": "https://doi.org/10.1002/aisy.202000094",
-      "pages": "2000094"
+      "pages": "2000094",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "Comparison of Classical Machine Learning Approaches on Bangla Textual Emotion Analysis.",
@@ -108,7 +118,8 @@
       "authors": "Md. Ataur Rahman, Md. Hanif Seddiqui",
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1907.07826",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "N-gram Statistical Stemmer for Bangla Corpus.",
@@ -118,7 +129,8 @@
       "authors": "Rabeya Sadia, Md. Ataur Rahman, Md. Hanif Seddiqui",
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1912.11612",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "md-ataur-rahman"
     },
     {
       "title": "LSV-UdS at HASOC 2019: The Problem of Defining Hate.",
@@ -128,11 +140,12 @@
       "authors": "Dana Ruiter, Md. Ataur Rahman, Dietrich Klakow",
       "venue": "FIRE (Working Notes)",
       "url": "https://ceur-ws.org/Vol-2517/T3-11.pdf",
-      "pages": "263-270"
+      "pages": "263-270",
+      "slug": "md-ataur-rahman"
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-08-05T16:24:57.639Z",
+    "lastUpdated": "2025-08-05T16:44:26.399Z",
     "personID": "245/2778",
     "minYear": 2000,
     "count": 13

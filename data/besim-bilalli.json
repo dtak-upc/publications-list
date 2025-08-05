@@ -8,7 +8,8 @@
       "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "Expert Syst. Appl.",
       "url": "https://doi.org/10.1016/j.eswa.2024.126191",
-      "pages": "126191"
+      "pages": "126191",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Towards fair machine learning using many-objective feature selection.",
@@ -18,7 +19,8 @@
       "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "Appl. Soft Comput.",
       "url": "https://doi.org/10.1016/j.asoc.2025.113411",
-      "pages": "113411"
+      "pages": "113411",
+      "slug": "besim-bilalli"
     },
     {
       "title": "On the use of trajectory data for tackling data scarcity.",
@@ -28,7 +30,8 @@
       "authors": "Gerard Pons, Besim Bilalli, Alberto Abelló, Santiago Blanco Sánchez",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2025.102523",
-      "pages": "102523"
+      "pages": "102523",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Challenges to Enforce Data Quality in Data Spaces.",
@@ -38,7 +41,8 @@
       "authors": "Claudia P. Ayala, Besim Bilalli, Cristina Gómez, Jose-Norberto Mazón, Oscar Romero",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3931/panel1.pdf",
-      "pages": "85-87"
+      "pages": "85-87",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Towards Continuous Experiment-Driven MLOps.",
@@ -48,7 +52,8 @@
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CAIN",
       "url": "https://doi.org/10.1109/CAIN66642.2025.00018",
-      "pages": "89-94"
+      "pages": "89-94",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Towards Continuous Experiment-driven MLOps.",
@@ -58,7 +63,8 @@
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2503.03455",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
@@ -68,7 +74,8 @@
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2505.02737",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Capturing Analytical Intents from Text.",
@@ -78,7 +85,8 @@
       "authors": "Gerard Pons, Miona Dimic, Besim Bilalli",
       "venue": "ADBIS (Short Papers)",
       "url": "https://doi.org/10.1007/978-3-031-70421-5_8",
-      "pages": "81-94"
+      "pages": "81-94",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
@@ -88,7 +96,8 @@
       "authors": "Gerard Pons Recasens, Besim Bilalli, Anna Queralt",
       "venue": "ISWC (1)",
       "url": "https://doi.org/10.1007/978-3-031-77844-5_9",
-      "pages": "162-179"
+      "pages": "162-179",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
@@ -98,7 +107,8 @@
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2411.01023",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Finding Relevant Information in Big Datasets with ML.",
@@ -108,7 +118,8 @@
       "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "EDBT",
       "url": "https://doi.org/10.48786/edbt.2024.85",
-      "pages": "846-849"
+      "pages": "846-849",
+      "slug": "besim-bilalli"
     },
     {
       "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
@@ -118,7 +129,8 @@
       "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3653/short5.pdf",
-      "pages": "83-87"
+      "pages": "83-87",
+      "slug": "besim-bilalli"
     },
     {
       "title": "There is no Data Science without Data Governance: a Proposal Based on Knowledge Graphs.",
@@ -128,7 +140,8 @@
       "authors": "Besim Bilalli, Petar Jovanovic, Sergi Nadal, Anna Queralt, Oscar Romero",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3653/panel1.pdf",
-      "pages": "88-90"
+      "pages": "88-90",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Reproducible experiments for generating pre-processing pipelines for AutoETL.",
@@ -138,7 +151,8 @@
       "authors": "Joseph Giovanelli, Besim Bilalli, Alberto Abelló, Fernando Silva-Coira, Guillermo de Bernardo",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2023.102314",
-      "pages": "102314"
+      "pages": "102314",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Wrapper Methods for Multi-Objective Feature Selection.",
@@ -148,7 +162,8 @@
       "authors": "Uchechukwu Njoku, Besim Bilalli, Alberto Abelló, Gianluca Bontempi",
       "venue": "EDBT",
       "url": "https://doi.org/10.48786/edbt.2023.58",
-      "pages": "697-709"
+      "pages": "697-709",
+      "slug": "besim-bilalli"
     },
     {
       "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
@@ -158,7 +173,8 @@
       "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2311.18746",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Operationalizing and automating Data Governance.",
@@ -168,7 +184,8 @@
       "authors": "Sergi Nadal, Petar Jovanovic, Besim Bilalli, Oscar Romero",
       "venue": "J. Big Data",
       "url": "https://doi.org/10.1186/s40537-022-00673-5",
-      "pages": "117"
+      "pages": "117",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Data pre-processing pipeline generation for AutoETL.",
@@ -178,7 +195,8 @@
       "authors": "Joseph Giovanelli, Besim Bilalli, Alberto Abelló",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2021.101957",
-      "pages": "101957"
+      "pages": "101957",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Learning fishing information from AIS data.",
@@ -188,7 +206,8 @@
       "authors": "Gerard Pons Recasens, Besim Bilalli, Alberto Abelló, Santiago Blanco Sánchez",
       "venue": "HANIMOB@SIGSPATIAL",
       "url": "https://doi.org/10.1145/3557921.3565543",
-      "pages": "9-18"
+      "pages": "9-18",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Impact of Filter Feature Selection on Classification: An Empirical Study.",
@@ -198,7 +217,8 @@
       "authors": "Uchechukwu Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3130/paper8.pdf",
-      "pages": "71-80"
+      "pages": "71-80",
+      "slug": "besim-bilalli"
     },
     {
       "title": "DOGO4ML: Development, Operation and Data Governance for ML-based Software Systems.",
@@ -208,7 +228,8 @@
       "authors": "Claudia P. Ayala, Besim Bilalli, Cristina Gómez, Silverio Martínez-Fernández",
       "venue": "RCIS Workshops",
       "url": "https://ceur-ws.org/Vol-3144/RP-paper3.pdf",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "A framework for assessing the peer review duration of journals: case study in computer science.",
@@ -218,7 +239,8 @@
       "authors": "Besim Bilalli, Rana Faisal Munir, Alberto Abelló",
       "venue": "Scientometrics",
       "url": "https://doi.org/10.1007/s11192-020-03742-9",
-      "pages": "545-563"
+      "pages": "545-563",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Quarry: A User-centered Big Data Integration Platform.",
@@ -228,7 +250,8 @@
       "authors": "Petar Jovanovic, Sergi Nadal, Oscar Romero, Alberto Abelló, Besim Bilalli",
       "venue": "Inf. Syst. Frontiers",
       "url": "https://doi.org/10.1007/s10796-020-10001-y",
-      "pages": "9-33"
+      "pages": "9-33",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Effective data pre-processing for AutoML.",
@@ -238,7 +261,8 @@
       "authors": "Joseph Giovanelli, Besim Bilalli, Alberto Abelló",
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-2840/paper1.pdf",
-      "pages": "1-10"
+      "pages": "1-10",
+      "slug": "besim-bilalli"
     },
     {
       "title": "PRESISTANT: Learning based assistant for data pre-processing.",
@@ -248,7 +272,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Robert Wrembel",
       "venue": "Data Knowl. Eng.",
       "url": "https://doi.org/10.1016/j.datak.2019.101727",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Intelligent assistance for data pre-processing.",
@@ -258,7 +283,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Robert Wrembel",
       "venue": "Comput. Stand. Interfaces",
       "url": "https://doi.org/10.1016/j.csi.2017.05.004",
-      "pages": "101-109"
+      "pages": "101-109",
+      "slug": "besim-bilalli"
     },
     {
       "title": "PRESISTANT: Learning based assistant for data pre-processing.",
@@ -268,7 +294,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Robert Wrembel",
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1803.01024",
-      "pages": "Unknown"
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
     },
     {
       "title": "PRESISTANT: Data Pre-processing Assistant.",
@@ -278,7 +305,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Rana Faisal Munir, Robert Wrembel",
       "venue": "CAiSE Forum",
       "url": "https://doi.org/10.1007/978-3-319-92901-9_6",
-      "pages": "57-65"
+      "pages": "57-65",
+      "slug": "besim-bilalli"
     },
     {
       "title": "On the predictive power of meta-features in OpenML.",
@@ -288,7 +316,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet",
       "venue": "Int. J. Appl. Math. Comput. Sci.",
       "url": "https://doi.org/10.1515/amcs-2017-0048",
-      "pages": "697-712"
+      "pages": "697-712",
+      "slug": "besim-bilalli"
     },
     {
       "title": "ResilientStore: A Heuristic-Based Data Format Selector for Intermediate Results.",
@@ -298,7 +327,8 @@
       "authors": "Rana Faisal Munir, Oscar Romero, Alberto Abelló, Besim Bilalli, Maik Thiele, Wolfgang Lehner",
       "venue": "MEDI",
       "url": "https://doi.org/10.1007/978-3-319-45547-1_4",
-      "pages": "42-56"
+      "pages": "42-56",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Towards Intelligent Data Analysis: The Metadata Challenge.",
@@ -308,7 +338,8 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Robert Wrembel",
       "venue": "IoTBD",
       "url": "https://doi.org/10.5220/0005876203310338",
-      "pages": "331-338"
+      "pages": "331-338",
+      "slug": "besim-bilalli"
     },
     {
       "title": "Automated Data Pre-processing via Meta-learning.",
@@ -318,11 +349,12 @@
       "authors": "Besim Bilalli, Alberto Abelló, Tomàs Aluja-Banet, Robert Wrembel",
       "venue": "MEDI",
       "url": "https://doi.org/10.1007/978-3-319-45547-1_16",
-      "pages": "194-208"
+      "pages": "194-208",
+      "slug": "besim-bilalli"
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-08-05T16:24:46.100Z",
+    "lastUpdated": "2025-08-05T16:44:15.310Z",
     "personID": "185/2351",
     "minYear": 2000,
     "count": 32
