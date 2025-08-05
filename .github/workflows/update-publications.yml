@@ -264,7 +264,19 @@ jobs:
                     fs.writeFileSync(filename, JSON.stringify(fileData, null, 2));
                     console.log(`   ✓ Saved ${filename} (${data.publications.length} publications)`);
                 }
-              
+                // Save merged file
+                const allData = {
+                    publications: allPublications,
+                    metadata: {
+                        generatedAt: new Date().toISOString(),
+                        totalAuthors: Object.keys(individualFiles).length,
+                        totalPublications: allPublications.length
+                    }
+                };
+                fs.writeFileSync('data/all-publications.json', JSON.stringify(allData, null, 2));
+                console.log(`   ✓ Saved data/all-publications.json (${allPublications.length} publications total)`);
+
+                            
                 console.log('\n🎉 All files saved successfully!');
                 
             } catch (error) {
