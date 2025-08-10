@@ -23,17 +23,6 @@
       "slug": "besim-bilalli"
     },
     {
-      "title": "Towards fair machine learning using many-objective feature selection.",
-      "year": 2025,
-      "month": 0,
-      "day": 16,
-      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
-      "venue": "Appl. Soft Comput.",
-      "url": "https://doi.org/10.1016/j.asoc.2025.113411",
-      "pages": "113411",
-      "slug": "besim-bilalli"
-    },
-    {
       "title": "On the use of trajectory data for tackling data scarcity.",
       "year": 2025,
       "month": 0,
@@ -67,6 +56,17 @@
       "slug": "sergi-nadal"
     },
     {
+      "title": "Towards fair machine learning using many-objective feature selection.",
+      "year": 2025,
+      "month": 0,
+      "day": 9,
+      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
+      "venue": "Appl. Soft Comput.",
+      "url": "https://doi.org/10.1016/j.asoc.2025.113411",
+      "pages": "113411",
+      "slug": "besim-bilalli"
+    },
+    {
       "title": "Challenges to Enforce Data Quality in Data Spaces.",
       "year": 2025,
       "month": 0,
@@ -81,7 +81,7 @@
       "title": "Towards Continuous Experiment-Driven MLOps.",
       "year": 2025,
       "month": 0,
-      "day": 4,
+      "day": 5,
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CAIN",
       "url": "https://doi.org/10.1109/CAIN66642.2025.00018",
@@ -3654,7 +3654,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2025-08-05T16:44:31.223Z",
+    "generatedAt": "2025-08-10T03:32:27.394Z",
     "totalAuthors": 14,
     "totalPublications": 332
   }

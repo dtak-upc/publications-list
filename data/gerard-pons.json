@@ -15,7 +15,7 @@
       "title": "Towards Continuous Experiment-Driven MLOps.",
       "year": 2025,
       "month": 0,
-      "day": 4,
+      "day": 5,
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CAIN",
       "url": "https://doi.org/10.1109/CAIN66642.2025.00018",
@@ -90,7 +90,7 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-08-05T16:44:23.924Z",
+    "lastUpdated": "2025-08-10T03:32:19.774Z",
     "personID": "12/9794-1",
     "minYear": 2000,
     "count": 8
