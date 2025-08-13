@@ -1,0 +1,21 @@
+{
+  "name": "publications-list",
+  "version": "1.0.0",
+  "description": "DBLP Publications Fetcher for Research Group",
+  "main": "scripts/fetch-publications.js",
+  "scripts": {
+    "fetch": "node scripts/fetch-publications.js"
+  },
+  "dependencies": {
+    "xmldom": "^0.6.0",
+    "node-fetch": "^2.6.7"
+  },
+  "keywords": [
+    "dblp",
+    "publications",
+    "research",
+    "academic"
+  ],
+  "author": "Research Group",
+  "license": "MIT"
+}
