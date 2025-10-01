@@ -463,17 +463,6 @@
       "slug": "jose-norberto-mazon-1"
     },
     {
-      "title": "Fusion Cubes: Towards Self-Service Business Intelligence.",
-      "year": 2013,
-      "month": 0,
-      "day": 23,
-      "authors": "Alberto Abelló, Jérôme Darmont, Lorena Etcheverry, Matteo Golfarelli, Jose-Norberto Mazón, Felix Naumann, Torben Bach Pedersen, Stefano Rizzi, Juan Trujillo, Panos Vassiliadis, Gottfried Vossen",
-      "venue": "Int. J. Data Warehous. Min.",
-      "url": "https://doi.org/10.4018/jdwm.2013040104",
-      "pages": "66-88",
-      "slug": "jose-norberto-mazon-1"
-    },
-    {
       "title": "Development of Secure XML Data Warehouses with QVT.",
       "year": 2013,
       "month": 0,
@@ -515,6 +504,17 @@
       "venue": "Int. J. Data Warehous. Min.",
       "url": "https://doi.org/10.4018/jdwm.2013070103",
       "pages": "46-72",
+      "slug": "jose-norberto-mazon-1"
+    },
+    {
+      "title": "Fusion Cubes: Towards Self-Service Business Intelligence.",
+      "year": 2013,
+      "month": 0,
+      "day": 6,
+      "authors": "Alberto Abelló, Jérôme Darmont, Lorena Etcheverry, Matteo Golfarelli, Jose-Norberto Mazón, Felix Naumann, Torben Bach Pedersen, Stefano Rizzi, Juan Trujillo, Panos Vassiliadis, Gottfried Vossen",
+      "venue": "Int. J. Data Warehous. Min.",
+      "url": "https://doi.org/10.4018/jdwm.2013040104",
+      "pages": "66-88",
       "slug": "jose-norberto-mazon-1"
     },
     {
@@ -1410,7 +1410,7 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-09-01T03:26:41.399Z",
+    "lastUpdated": "2025-10-01T03:20:12.973Z",
     "personID": "40/3898",
     "minYear": 2000,
     "count": 128

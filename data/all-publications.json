@@ -105,6 +105,20 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "Exploring Content-Based Catalogs for Enhanced Discovery Services in Data Spaces.",
+      "year": 2025,
+      "month": 0,
+      "day": 6,
+      "authors": "Adriana Morejón, Alberto Berenguer, Lucia de Espona, David Tomás, Jose-Norberto Mazón",
+      "venue": "DOLAP",
+      "url": "https://ceur-ws.org/Vol-3931/short7.pdf",
+      "pages": "79-84",
+      "slugs": [
+        "jose-norberto-mazon-1"
+      ],
+      "primarySlug": "jose-norberto-mazon-1"
+    },
+    {
       "title": "Towards Continuous Experiment-Driven MLOps.",
       "year": 2025,
       "month": 0,
@@ -137,18 +151,18 @@
       "primarySlug": "gerard-pons"
     },
     {
-      "title": "Exploring Content-Based Catalogs for Enhanced Discovery Services in Data Spaces.",
+      "title": "How and Why False Denial Constraints are Discovered.",
       "year": 2025,
-      "month": 0,
-      "day": 6,
-      "authors": "Adriana Morejón, Alberto Berenguer, Lucia de Espona, David Tomás, Jose-Norberto Mazón",
-      "venue": "DOLAP",
-      "url": "https://ceur-ws.org/Vol-3931/short7.pdf",
-      "pages": "79-84",
+      "month": null,
+      "day": 25,
+      "authors": "Albert Martin, Eduardo C. De Almeida, Oscar Romero, Anna Queralt",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol18/p3477-martin.pdf",
+      "pages": "3477-3489",
       "slugs": [
-        "jose-norberto-mazon-1"
+        "anna-queralt"
       ],
-      "primarySlug": "jose-norberto-mazon-1"
+      "primarySlug": "anna-queralt"
     },
     {
       "title": "Augmenting Tourism Websites With Voice Commands for Increasing Accessibility in Smart Tourism Destinations.",
@@ -242,6 +256,20 @@
       "primarySlug": "marc-maynou"
     },
     {
+      "title": "Evaluating the Impact of Content Deletion on Tabular Data Similarity and Retrieval Using Contextual Word Embeddings.",
+      "year": 2024,
+      "month": 0,
+      "day": 15,
+      "authors": "Alberto Berenguer, David Tomás, Jose-Norberto Mazón",
+      "venue": "ECIR (2)",
+      "url": "https://doi.org/10.1007/978-3-031-56060-6_28",
+      "pages": "433-447",
+      "slugs": [
+        "jose-norberto-mazon-1"
+      ],
+      "primarySlug": "jose-norberto-mazon-1"
+    },
+    {
       "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
       "year": 2024,
       "month": 0,
@@ -271,6 +299,34 @@
         "uchechukwu-njoku"
       ],
       "primarySlug": "uchechukwu-njoku"
+    },
+    {
+      "title": "Unveiling Touristic Pulse: Harnessing Social Sensing for Dynamic Insights.",
+      "year": 2024,
+      "month": 0,
+      "day": 6,
+      "authors": "José Giner-Pérez de Lucía, Julio Fernández-Pedauye, Marco A. Celdrán-Bernabeu, Jose-Norberto Mazón, José M. Cecilia",
+      "venue": "ISCC",
+      "url": "https://doi.org/10.1109/ISCC61673.2024.10733596",
+      "pages": "1-6",
+      "slugs": [
+        "jose-norberto-mazon-1"
+      ],
+      "primarySlug": "jose-norberto-mazon-1"
+    },
+    {
+      "title": "CNN Modeling for Recognizing Rice Leaf Diseases.",
+      "year": 2024,
+      "month": 0,
+      "day": 4,
+      "authors": "Urmi Ghosh, Sakib Rokoni, Md. Ataur Rahman, Md. Sadekur Rahman, Md. Tarek Habib",
+      "venue": "ICCCNT",
+      "url": "https://doi.org/10.1109/ICCCNT61001.2024.10725764",
+      "pages": "1-6",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
     },
     {
       "title": "HealthMesh: An Architectural Framework for Federated Healthcare Data Management.",
@@ -441,34 +497,6 @@
       "primarySlug": "oscar-romero"
     },
     {
-      "title": "Unveiling Touristic Pulse: Harnessing Social Sensing for Dynamic Insights.",
-      "year": 2024,
-      "month": 0,
-      "day": 6,
-      "authors": "José Giner-Pérez de Lucía, Julio Fernández-Pedauye, Marco A. Celdrán-Bernabeu, Jose-Norberto Mazón, José M. Cecilia",
-      "venue": "ISCC",
-      "url": "https://doi.org/10.1109/ISCC61673.2024.10733596",
-      "pages": "1-6",
-      "slugs": [
-        "jose-norberto-mazon-1"
-      ],
-      "primarySlug": "jose-norberto-mazon-1"
-    },
-    {
-      "title": "CNN Modeling for Recognizing Rice Leaf Diseases.",
-      "year": 2024,
-      "month": 0,
-      "day": 4,
-      "authors": "Urmi Ghosh, Sakib Rokoni, Md. Ataur Rahman, Md. Sadekur Rahman, Md. Tarek Habib",
-      "venue": "ICCCNT",
-      "url": "https://doi.org/10.1109/ICCCNT61001.2024.10725764",
-      "pages": "1-6",
-      "slugs": [
-        "md-ataur-rahman"
-      ],
-      "primarySlug": "md-ataur-rahman"
-    },
-    {
       "title": "Miniaturized 3-Lead Electrocardiogram System Based on Einthoven Triangle for Wireless Cardiac Care Monitoring.",
       "year": 2024,
       "month": null,
@@ -491,20 +519,6 @@
       "venue": "IEEE Access",
       "url": "https://doi.org/10.1109/ACCESS.2024.3480326",
       "pages": "153154-153170",
-      "slugs": [
-        "jose-norberto-mazon-1"
-      ],
-      "primarySlug": "jose-norberto-mazon-1"
-    },
-    {
-      "title": "Evaluating the Impact of Content Deletion on Tabular Data Similarity and Retrieval Using Contextual Word Embeddings.",
-      "year": 2024,
-      "month": 0,
-      "day": 15,
-      "authors": "Alberto Berenguer, David Tomás, Jose-Norberto Mazón",
-      "venue": "ECIR (2)",
-      "url": "https://doi.org/10.1007/978-3-031-56060-6_28",
-      "pages": "433-447",
       "slugs": [
         "jose-norberto-mazon-1"
       ],
@@ -553,6 +567,62 @@
       "primarySlug": "jose-norberto-mazon-1"
     },
     {
+      "title": "BN-DRISHTI: Bangla Document Recognition Through Instance-Level Segmentation of Handwritten Text Images.",
+      "year": 2023,
+      "month": 0,
+      "day": 31,
+      "authors": "Sheikh Mohammad Jubaer, Nazifa Tabassum, Md. Ataur Rahman, Mohammad Khairul Islam",
+      "venue": "ICDAR Workshops (2)",
+      "url": "https://doi.org/10.1007/978-3-031-41501-2_14",
+      "pages": "195-212",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "Improving open data web API documentation through interactivity and natural language generation.",
+      "year": 2023,
+      "month": 0,
+      "day": 28,
+      "authors": "César González-Mora, Cristina Barros, Irene Garrigós, José Jacobo Zubcoff, Elena Lloret, Jose-Norberto Mazón",
+      "venue": "Comput. Stand. Interfaces",
+      "url": "https://doi.org/10.1016/j.csi.2022.103657",
+      "pages": "103657",
+      "slugs": [
+        "jose-norberto-mazon-1"
+      ],
+      "primarySlug": "jose-norberto-mazon-1"
+    },
+    {
+      "title": "Towards a Model-Driven Development of Environmental-Aware Web Augmenters Based on Open Data.",
+      "year": 2023,
+      "month": 0,
+      "day": 20,
+      "authors": "Paula González-Martínez, César González-Mora, Irene Garrigós, Jose-Norberto Mazón, José M. Cecilia",
+      "venue": "ICWE",
+      "url": "https://doi.org/10.1007/978-3-031-34444-2_29",
+      "pages": "367-370",
+      "slugs": [
+        "jose-norberto-mazon-1"
+      ],
+      "primarySlug": "jose-norberto-mazon-1"
+    },
+    {
+      "title": "Tabular Open Government Data Search for Data Spaces based on Word Embeddings.",
+      "year": 2023,
+      "month": 0,
+      "day": 16,
+      "authors": "Alberto Berenguer, David Tomás, Jose-Norberto Mazón",
+      "venue": "DOLAP",
+      "url": "https://ceur-ws.org/Vol-3369/paper6.pdf",
+      "pages": "61-70",
+      "slugs": [
+        "jose-norberto-mazon-1"
+      ],
+      "primarySlug": "jose-norberto-mazon-1"
+    },
+    {
       "title": "Wrapper Methods for Multi-Objective Feature Selection.",
       "year": 2023,
       "month": 0,
@@ -582,6 +652,20 @@
         "oscar-romero"
       ],
       "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Enhancing smartness in second-home tourism destinations through social sensing for predicting occupancy levels.",
+      "year": 2023,
+      "month": 0,
+      "day": 6,
+      "authors": "Constancio Amurrio Garcìa, Marco A. Celdrán-Bernabeu, Jose-Norberto Mazón, Juan-Carlos Cano, José M. Cecilia",
+      "venue": "IE",
+      "url": "https://doi.org/10.1109/IE57519.2023.10179103",
+      "pages": "1-8",
+      "slugs": [
+        "jose-norberto-mazon-1"
+      ],
+      "primarySlug": "jose-norberto-mazon-1"
     },
     {
       "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
@@ -669,76 +753,6 @@
         "anna-queralt"
       ],
       "primarySlug": "anna-queralt"
-    },
-    {
-      "title": "BN-DRISHTI: Bangla Document Recognition Through Instance-Level Segmentation of Handwritten Text Images.",
-      "year": 2023,
-      "month": 0,
-      "day": 31,
-      "authors": "Sheikh Mohammad Jubaer, Nazifa Tabassum, Md. Ataur Rahman, Mohammad Khairul Islam",
-      "venue": "ICDAR Workshops (2)",
-      "url": "https://doi.org/10.1007/978-3-031-41501-2_14",
-      "pages": "195-212",
-      "slugs": [
-        "md-ataur-rahman"
-      ],
-      "primarySlug": "md-ataur-rahman"
-    },
-    {
-      "title": "Improving open data web API documentation through interactivity and natural language generation.",
-      "year": 2023,
-      "month": 0,
-      "day": 28,
-      "authors": "César González-Mora, Cristina Barros, Irene Garrigós, José Jacobo Zubcoff, Elena Lloret, Jose-Norberto Mazón",
-      "venue": "Comput. Stand. Interfaces",
-      "url": "https://doi.org/10.1016/j.csi.2022.103657",
-      "pages": "103657",
-      "slugs": [
-        "jose-norberto-mazon-1"
-      ],
-      "primarySlug": "jose-norberto-mazon-1"
-    },
-    {
-      "title": "Towards a Model-Driven Development of Environmental-Aware Web Augmenters Based on Open Data.",
-      "year": 2023,
-      "month": 0,
-      "day": 20,
-      "authors": "Paula González-Martínez, César González-Mora, Irene Garrigós, Jose-Norberto Mazón, José M. Cecilia",
-      "venue": "ICWE",
-      "url": "https://doi.org/10.1007/978-3-031-34444-2_29",
-      "pages": "367-370",
-      "slugs": [
-        "jose-norberto-mazon-1"
-      ],
-      "primarySlug": "jose-norberto-mazon-1"
-    },
-    {
-      "title": "Tabular Open Government Data Search for Data Spaces based on Word Embeddings.",
-      "year": 2023,
-      "month": 0,
-      "day": 16,
-      "authors": "Alberto Berenguer, David Tomás, Jose-Norberto Mazón",
-      "venue": "DOLAP",
-      "url": "https://ceur-ws.org/Vol-3369/paper6.pdf",
-      "pages": "61-70",
-      "slugs": [
-        "jose-norberto-mazon-1"
-      ],
-      "primarySlug": "jose-norberto-mazon-1"
-    },
-    {
-      "title": "Enhancing smartness in second-home tourism destinations through social sensing for predicting occupancy levels.",
-      "year": 2023,
-      "month": 0,
-      "day": 6,
-      "authors": "Constancio Amurrio Garcìa, Marco A. Celdrán-Bernabeu, Jose-Norberto Mazón, Juan-Carlos Cano, José M. Cecilia",
-      "venue": "IE",
-      "url": "https://doi.org/10.1109/IE57519.2023.10179103",
-      "pages": "1-8",
-      "slugs": [
-        "jose-norberto-mazon-1"
-      ],
-      "primarySlug": "jose-norberto-mazon-1"
     },
     {
       "title": "Contextual word embeddings for tabular data search and integration.",
@@ -975,6 +989,20 @@
       "primarySlug": "sergi-nadal"
     },
     {
+      "title": "High-level ETL for semantic data warehouses.",
+      "year": 2022,
+      "month": 0,
+      "day": 6,
+      "authors": "Rudra Pratap Deb Nath, Oscar Romero, Torben Bach Pedersen, Katja Hose",
+      "venue": "Semantic Web",
+      "url": "https://doi.org/10.3233/SW-210429",
+      "pages": "85-132",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
       "title": "Enabling Dynamic and Intelligent Workflows for HPC, Data Analytics, and AI Convergence.",
       "year": 2022,
       "month": 0,
@@ -987,20 +1015,6 @@
         "anna-queralt"
       ],
       "primarySlug": "anna-queralt"
-    },
-    {
-      "title": "High-level ETL for semantic data warehouses.",
-      "year": 2022,
-      "month": 0,
-      "day": 3,
-      "authors": "Rudra Pratap Deb Nath, Oscar Romero, Torben Bach Pedersen, Katja Hose",
-      "venue": "Semantic Web",
-      "url": "https://doi.org/10.3233/SW-210429",
-      "pages": "85-132",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
     },
     {
       "title": "Revisiting active object stores: Bringing data locality to the limit with NVM.",
@@ -1360,20 +1374,6 @@
       "primarySlug": "petar-jovanovic"
     },
     {
-      "title": "Databases and Information Systems in the AI Era: Contributions from ADBIS, TPDL and EDA 2020 Workshops and Doctoral Consortium.",
-      "year": 2020,
-      "month": 0,
-      "day": 19,
-      "authors": "Ladjel Bellatreche, Fadila Bentayeb, Mária Bieliková, Omar Boussaid, Barbara Catania, Paolo Ceravolo, Elena Demidova, Mírian Halfeld Ferrari, María Teresa Gómez-López, Carmem S. Hara, Slavica Kordic, Ivan Lukovic, Andrea Mannocci, Paolo Manghi, Francesco Osborne, Christos Papatheodorou, Sonja Ristic, Dimitris Sacharidis, Oscar Romero, Angelo A. Salatino, Guilaine Talens, Maurice van Keulen, Thanasis Vergoulis, Maja Zumer",
-      "venue": "ADBIS/TPDL/EDA Workshops",
-      "url": "https://doi.org/10.1007/978-3-030-55814-7_1",
-      "pages": "3-20",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
-    },
-    {
       "title": "Data Engineering for Data Science: Two Sides of the Same Coin.",
       "year": 2020,
       "month": 0,
@@ -1502,6 +1502,34 @@
       "primarySlug": "sergi-nadal"
     },
     {
+      "title": "Databases and Information Systems in the AI Era: Contributions from ADBIS, TPDL and EDA 2020 Workshops and Doctoral Consortium.",
+      "year": 2020,
+      "month": 0,
+      "day": 6,
+      "authors": "Ladjel Bellatreche, Fadila Bentayeb, Mária Bieliková, Omar Boussaid, Barbara Catania, Paolo Ceravolo, Elena Demidova, Mírian Halfeld Ferrari, María Teresa Gómez-López, Carmem S. Hara, Slavica Kordic, Ivan Lukovic, Andrea Mannocci, Paolo Manghi, Francesco Osborne, Christos Papatheodorou, Sonja Ristic, Dimitris Sacharidis, Oscar Romero, Angelo A. Salatino, Guilaine Talens, Maurice van Keulen, Thanasis Vergoulis, Maja Zumer",
+      "venue": "ADBIS/TPDL/EDA Workshops",
+      "url": "https://doi.org/10.1007/978-3-030-55814-7_1",
+      "pages": "3-20",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "SETLBI: An Integrated Platform for Semantic Business Intelligence.",
+      "year": 2020,
+      "month": 0,
+      "day": 6,
+      "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero, Amrit Bhattacharjee",
+      "venue": "WWW (Companion Volume)",
+      "url": "https://doi.org/10.1145/3366424.3383533",
+      "pages": "167-171",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
       "title": "Artificial Somatosensors: Feedback Receptors for Electronic Skins.",
       "year": 2020,
       "month": 0,
@@ -1514,20 +1542,6 @@
         "md-ataur-rahman"
       ],
       "primarySlug": "md-ataur-rahman"
-    },
-    {
-      "title": "SETLBI: An Integrated Platform for Semantic Business Intelligence.",
-      "year": 2020,
-      "month": 0,
-      "day": 3,
-      "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero, Amrit Bhattacharjee",
-      "venue": "WWW (Companion Volume)",
-      "url": "https://doi.org/10.1145/3366424.3383533",
-      "pages": "167-171",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
     },
     {
       "title": "Applying Natural Language Processing Techniques to Generate Open Data Web APIs Documentation.",
@@ -1983,20 +1997,6 @@
       "primarySlug": "petar-jovanovic"
     },
     {
-      "title": "Analytical metadata modeling for next generation BI systems.",
-      "year": 2018,
-      "month": 0,
-      "day": 19,
-      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "J. Syst. Softw.",
-      "url": "https://doi.org/10.1016/j.jss.2018.06.039",
-      "pages": "240-254",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
-    },
-    {
       "title": "PRESISTANT: Learning based assistant for data pre-processing.",
       "year": 2018,
       "month": 0,
@@ -2082,6 +2082,20 @@
       "primarySlug": "sergi-nadal"
     },
     {
+      "title": "Analytical metadata modeling for next generation BI systems.",
+      "year": 2018,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "J. Syst. Softw.",
+      "url": "https://doi.org/10.1016/j.jss.2018.06.039",
+      "pages": "240-254",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
       "title": "mF2C: towards a coordinated management of the IoT-fog-cloud continuum.",
       "year": 2018,
       "month": 0,
@@ -2132,20 +2146,6 @@
       "venue": "ADBIS (Short Papers and Workshops)",
       "url": "https://doi.org/10.1007/978-3-319-67162-8_13",
       "pages": "111-122",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
-    },
-    {
-      "title": "SM4MQ: A Semantic Model for Multidimensional Queries.",
-      "year": 2017,
-      "month": 0,
-      "day": 26,
-      "authors": "Jovan Varga, Ekaterina Dobrokhotova, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "ESWC (1)",
-      "url": "https://doi.org/10.1007/978-3-319-58068-5_28",
-      "pages": "449-464",
       "slugs": [
         "oscar-romero"
       ],
@@ -2309,10 +2309,24 @@
       "primarySlug": "jose-norberto-mazon-1"
     },
     {
+      "title": "SM4MQ: A Semantic Model for Multidimensional Queries.",
+      "year": 2017,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Ekaterina Dobrokhotova, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "ESWC (1)",
+      "url": "https://doi.org/10.1007/978-3-319-58068-5_28",
+      "pages": "449-464",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
       "title": "SETL: A programmable semantic extract-transform-load framework for semantic data warehouses.",
       "year": 2017,
       "month": 0,
-      "day": 3,
+      "day": 6,
       "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2017.01.005",
@@ -2366,20 +2380,6 @@
       "primarySlug": "oscar-romero"
     },
     {
-      "title": "QB2OLAP: Enabling OLAP on Statistical Linked Open Data.",
-      "year": 2016,
-      "month": 0,
-      "day": 30,
-      "authors": "Jovan Varga, Lorena Etcheverry, Alejandro A. Vaisman, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "ICDE",
-      "url": "https://doi.org/10.1109/ICDE.2016.7498341",
-      "pages": "1346-1349",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
-    },
-    {
       "title": "Incremental Consolidation of Data-Intensive Multi-Flows.",
       "year": 2016,
       "month": 0,
@@ -2393,20 +2393,6 @@
         "oscar-romero"
       ],
       "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Dimensional enrichment of statistical linked open data.",
-      "year": 2016,
-      "month": 0,
-      "day": 29,
-      "authors": "Jovan Varga, Alejandro A. Vaisman, Oscar Romero, Lorena Etcheverry, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "J. Web Semant.",
-      "url": "https://doi.org/10.1016/j.websem.2016.07.003",
-      "pages": "22-51",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
     },
     {
       "title": "Requirements taxonomy for automatic detection of data mining techniques for non-expert users.",
@@ -2551,6 +2537,34 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "QB2OLAP: Enabling OLAP on Statistical Linked Open Data.",
+      "year": 2016,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Lorena Etcheverry, Alejandro A. Vaisman, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "ICDE",
+      "url": "https://doi.org/10.1109/ICDE.2016.7498341",
+      "pages": "1346-1349",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Dimensional enrichment of statistical linked open data.",
+      "year": 2016,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Alejandro A. Vaisman, Oscar Romero, Lorena Etcheverry, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "J. Web Semant.",
+      "url": "https://doi.org/10.1016/j.websem.2016.07.003",
+      "pages": "22-51",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
       "title": "Supporting Data Integration Tasks with Semi-Automatic Ontology Construction.",
       "year": 2015,
       "month": 0,
@@ -2680,6 +2694,20 @@
       "primarySlug": "sergi-nadal"
     },
     {
+      "title": "Using Semantic Web Technologies for Exploratory OLAP: A Survey.",
+      "year": 2015,
+      "month": 0,
+      "day": 6,
+      "authors": "Alberto Abelló, Oscar Romero, Torben Bach Pedersen, Rafael Berlanga Llavori, Victoria Nebot, María José Aramburu Cabo, Alkis Simitsis",
+      "venue": "IEEE Trans. Knowl. Data Eng.",
+      "url": "https://doi.org/10.1109/TKDE.2014.2330822",
+      "pages": "571-588",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
       "title": "Big Data Benchmark Compendium.",
       "year": 2015,
       "month": 0,
@@ -2694,20 +2722,6 @@
       "primarySlug": "anna-queralt"
     },
     {
-      "title": "Using Semantic Web Technologies for Exploratory OLAP: A Survey.",
-      "year": 2015,
-      "month": 0,
-      "day": 2,
-      "authors": "Alberto Abelló, Oscar Romero, Torben Bach Pedersen, Rafael Berlanga Llavori, Victoria Nebot, María José Aramburu Cabo, Alkis Simitsis",
-      "venue": "IEEE Trans. Knowl. Data Eng.",
-      "url": "https://doi.org/10.1109/TKDE.2014.2330822",
-      "pages": "571-588",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
-    },
-    {
       "title": "Linked Open Data mining for democratization of big data.",
       "year": 2014,
       "month": 0,
@@ -2720,34 +2734,6 @@
         "jose-norberto-mazon-1"
       ],
       "primarySlug": "jose-norberto-mazon-1"
-    },
-    {
-      "title": "SM4AM: A Semantic Metamodel for Analytical Metadata.",
-      "year": 2014,
-      "month": 0,
-      "day": 29,
-      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "DOLAP",
-      "url": "https://doi.org/10.1145/2666158.2666182",
-      "pages": "57-66",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
-    },
-    {
-      "title": "Towards Next Generation BI Systems: The Analytical Metadata Challenge.",
-      "year": 2014,
-      "month": 0,
-      "day": 26,
-      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "DaWaK",
-      "url": "https://doi.org/10.1007/978-3-319-10160-6_9",
-      "pages": "89-101",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
     },
     {
       "title": "On the Complexity of Requirements Engineering for Decision-Support Systems: The CID Case Study.",
@@ -2847,6 +2833,34 @@
         "petar-jovanovic"
       ],
       "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Towards Next Generation BI Systems: The Analytical Metadata Challenge.",
+      "year": 2014,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-319-10160-6_9",
+      "pages": "89-101",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "SM4AM: A Semantic Metamodel for Analytical Metadata.",
+      "year": 2014,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "DOLAP",
+      "url": "https://doi.org/10.1145/2666158.2666182",
+      "pages": "57-66",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
     },
     {
       "title": "Development of an Open Data Portal for a University - Experience from the University of Alicante.",
@@ -2975,20 +2989,6 @@
       "primarySlug": "anna-queralt"
     },
     {
-      "title": "Fusion Cubes: Towards Self-Service Business Intelligence.",
-      "year": 2013,
-      "month": 0,
-      "day": 23,
-      "authors": "Alberto Abelló, Jérôme Darmont, Lorena Etcheverry, Matteo Golfarelli, Jose-Norberto Mazón, Felix Naumann, Torben Bach Pedersen, Stefano Rizzi, Juan Trujillo, Panos Vassiliadis, Gottfried Vossen",
-      "venue": "Int. J. Data Warehous. Min.",
-      "url": "https://doi.org/10.4018/jdwm.2013040104",
-      "pages": "66-88",
-      "slugs": [
-        "jose-norberto-mazon-1"
-      ],
-      "primarySlug": "jose-norberto-mazon-1"
-    },
-    {
       "title": "Development of Secure XML Data Warehouses with QVT.",
       "year": 2013,
       "month": 0,
@@ -3057,6 +3057,20 @@
         "petar-jovanovic"
       ],
       "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Fusion Cubes: Towards Self-Service Business Intelligence.",
+      "year": 2013,
+      "month": 0,
+      "day": 6,
+      "authors": "Alberto Abelló, Jérôme Darmont, Lorena Etcheverry, Matteo Golfarelli, Jose-Norberto Mazón, Felix Naumann, Torben Bach Pedersen, Stefano Rizzi, Juan Trujillo, Panos Vassiliadis, Gottfried Vossen",
+      "venue": "Int. J. Data Warehous. Min.",
+      "url": "https://doi.org/10.4018/jdwm.2013040104",
+      "pages": "66-88",
+      "slugs": [
+        "jose-norberto-mazon-1"
+      ],
+      "primarySlug": "jose-norberto-mazon-1"
     },
     {
       "title": "OCL-Lite: Finite reasoning on UML/OCL conceptual schemas.",
@@ -4729,8 +4743,8 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2025-09-01T03:26:42.419Z",
+    "generatedAt": "2025-10-01T03:20:13.993Z",
     "totalAuthors": 14,
-    "totalPublications": 332
+    "totalPublications": 333
   }
 }

@@ -12,6 +12,17 @@
       "slug": "anna-queralt"
     },
     {
+      "title": "How and Why False Denial Constraints are Discovered.",
+      "year": 2025,
+      "month": null,
+      "day": 25,
+      "authors": "Albert Martin, Eduardo C. De Almeida, Oscar Romero, Anna Queralt",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol18/p3477-martin.pdf",
+      "pages": "3477-3489",
+      "slug": "anna-queralt"
+    },
+    {
       "title": "Towards Continuous Experiment-driven MLOps.",
       "year": 2025,
       "month": null,
@@ -45,17 +56,6 @@
       "slug": "anna-queralt"
     },
     {
-      "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
-      "year": 2024,
-      "month": 0,
-      "day": 15,
-      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2412.06637",
-      "pages": "Unknown",
-      "slug": "anna-queralt"
-    },
-    {
       "title": "Performance Analysis of Distributed GPU-Accelerated Task-Based Workflows.",
       "year": 2024,
       "month": 0,
@@ -86,6 +86,17 @@
       "venue": "Proc. VLDB Endow.",
       "url": "https://www.vldb.org/pvldb/vol17/p4241-carvalho.pdf",
       "pages": "4241-4244",
+      "slug": "anna-queralt"
+    },
+    {
+      "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
+      "year": 2024,
+      "month": 0,
+      "day": 15,
+      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2412.06637",
+      "pages": "Unknown",
       "slug": "anna-queralt"
     },
     {
@@ -541,9 +552,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-09-01T03:26:33.952Z",
+    "lastUpdated": "2025-10-01T03:19:59.807Z",
     "personID": "82/6372",
     "minYear": 2000,
-    "count": 49
+    "count": 50
   }
 }

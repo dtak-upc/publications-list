@@ -191,7 +191,7 @@
       "title": "High-level ETL for semantic data warehouses.",
       "year": 2022,
       "month": 0,
-      "day": 3,
+      "day": 6,
       "authors": "Rudra Pratap Deb Nath, Oscar Romero, Torben Bach Pedersen, Katja Hose",
       "venue": "Semantic Web",
       "url": "https://doi.org/10.3233/SW-210429",
@@ -265,17 +265,6 @@
       "slug": "oscar-romero"
     },
     {
-      "title": "Databases and Information Systems in the AI Era: Contributions from ADBIS, TPDL and EDA 2020 Workshops and Doctoral Consortium.",
-      "year": 2020,
-      "month": 0,
-      "day": 19,
-      "authors": "Ladjel Bellatreche, Fadila Bentayeb, Mária Bieliková, Omar Boussaid, Barbara Catania, Paolo Ceravolo, Elena Demidova, Mírian Halfeld Ferrari, María Teresa Gómez-López, Carmem S. Hara, Slavica Kordic, Ivan Lukovic, Andrea Mannocci, Paolo Manghi, Francesco Osborne, Christos Papatheodorou, Sonja Ristic, Dimitris Sacharidis, Oscar Romero, Angelo A. Salatino, Guilaine Talens, Maurice van Keulen, Thanasis Vergoulis, Maja Zumer",
-      "venue": "ADBIS/TPDL/EDA Workshops",
-      "url": "https://doi.org/10.1007/978-3-030-55814-7_1",
-      "pages": "3-20",
-      "slug": "oscar-romero"
-    },
-    {
       "title": "Data Engineering for Data Science: Two Sides of the Same Coin.",
       "year": 2020,
       "month": 0,
@@ -331,10 +320,21 @@
       "slug": "oscar-romero"
     },
     {
+      "title": "Databases and Information Systems in the AI Era: Contributions from ADBIS, TPDL and EDA 2020 Workshops and Doctoral Consortium.",
+      "year": 2020,
+      "month": 0,
+      "day": 6,
+      "authors": "Ladjel Bellatreche, Fadila Bentayeb, Mária Bieliková, Omar Boussaid, Barbara Catania, Paolo Ceravolo, Elena Demidova, Mírian Halfeld Ferrari, María Teresa Gómez-López, Carmem S. Hara, Slavica Kordic, Ivan Lukovic, Andrea Mannocci, Paolo Manghi, Francesco Osborne, Christos Papatheodorou, Sonja Ristic, Dimitris Sacharidis, Oscar Romero, Angelo A. Salatino, Guilaine Talens, Maurice van Keulen, Thanasis Vergoulis, Maja Zumer",
+      "venue": "ADBIS/TPDL/EDA Workshops",
+      "url": "https://doi.org/10.1007/978-3-030-55814-7_1",
+      "pages": "3-20",
+      "slug": "oscar-romero"
+    },
+    {
       "title": "SETLBI: An Integrated Platform for Semantic Business Intelligence.",
       "year": 2020,
       "month": 0,
-      "day": 3,
+      "day": 6,
       "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero, Amrit Bhattacharjee",
       "venue": "WWW (Companion Volume)",
       "url": "https://doi.org/10.1145/3366424.3383533",
@@ -518,17 +518,6 @@
       "slug": "oscar-romero"
     },
     {
-      "title": "Analytical metadata modeling for next generation BI systems.",
-      "year": 2018,
-      "month": 0,
-      "day": 19,
-      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "J. Syst. Softw.",
-      "url": "https://doi.org/10.1016/j.jss.2018.06.039",
-      "pages": "240-254",
-      "slug": "oscar-romero"
-    },
-    {
       "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
       "year": 2018,
       "month": 0,
@@ -537,6 +526,17 @@
       "venue": "CoRR",
       "url": "http://arxiv.org/abs/1801.05161",
       "pages": "Unknown",
+      "slug": "oscar-romero"
+    },
+    {
+      "title": "Analytical metadata modeling for next generation BI systems.",
+      "year": 2018,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "J. Syst. Softw.",
+      "url": "https://doi.org/10.1016/j.jss.2018.06.039",
+      "pages": "240-254",
       "slug": "oscar-romero"
     },
     {
@@ -559,17 +559,6 @@
       "venue": "ADBIS (Short Papers and Workshops)",
       "url": "https://doi.org/10.1007/978-3-319-67162-8_13",
       "pages": "111-122",
-      "slug": "oscar-romero"
-    },
-    {
-      "title": "SM4MQ: A Semantic Model for Multidimensional Queries.",
-      "year": 2017,
-      "month": 0,
-      "day": 26,
-      "authors": "Jovan Varga, Ekaterina Dobrokhotova, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "ESWC (1)",
-      "url": "https://doi.org/10.1007/978-3-319-58068-5_28",
-      "pages": "449-464",
       "slug": "oscar-romero"
     },
     {
@@ -628,10 +617,21 @@
       "slug": "oscar-romero"
     },
     {
+      "title": "SM4MQ: A Semantic Model for Multidimensional Queries.",
+      "year": 2017,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Ekaterina Dobrokhotova, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "ESWC (1)",
+      "url": "https://doi.org/10.1007/978-3-319-58068-5_28",
+      "pages": "449-464",
+      "slug": "oscar-romero"
+    },
+    {
       "title": "SETL: A programmable semantic extract-transform-load framework for semantic data warehouses.",
       "year": 2017,
       "month": 0,
-      "day": 3,
+      "day": 6,
       "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2017.01.005",
@@ -661,17 +661,6 @@
       "slug": "oscar-romero"
     },
     {
-      "title": "QB2OLAP: Enabling OLAP on Statistical Linked Open Data.",
-      "year": 2016,
-      "month": 0,
-      "day": 30,
-      "authors": "Jovan Varga, Lorena Etcheverry, Alejandro A. Vaisman, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "ICDE",
-      "url": "https://doi.org/10.1109/ICDE.2016.7498341",
-      "pages": "1346-1349",
-      "slug": "oscar-romero"
-    },
-    {
       "title": "ResilientStore: A Heuristic-Based Data Format Selector for Intermediate Results.",
       "year": 2016,
       "month": 0,
@@ -691,17 +680,6 @@
       "venue": "IEEE Trans. Knowl. Data Eng.",
       "url": "https://doi.org/10.1109/TKDE.2016.2515609",
       "pages": "1203-1216",
-      "slug": "oscar-romero"
-    },
-    {
-      "title": "Dimensional enrichment of statistical linked open data.",
-      "year": 2016,
-      "month": 0,
-      "day": 29,
-      "authors": "Jovan Varga, Alejandro A. Vaisman, Oscar Romero, Lorena Etcheverry, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "J. Web Semant.",
-      "url": "https://doi.org/10.1016/j.websem.2016.07.003",
-      "pages": "22-51",
       "slug": "oscar-romero"
     },
     {
@@ -782,6 +760,28 @@
       "slug": "oscar-romero"
     },
     {
+      "title": "QB2OLAP: Enabling OLAP on Statistical Linked Open Data.",
+      "year": 2016,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Lorena Etcheverry, Alejandro A. Vaisman, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "ICDE",
+      "url": "https://doi.org/10.1109/ICDE.2016.7498341",
+      "pages": "1346-1349",
+      "slug": "oscar-romero"
+    },
+    {
+      "title": "Dimensional enrichment of statistical linked open data.",
+      "year": 2016,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Alejandro A. Vaisman, Oscar Romero, Lorena Etcheverry, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "J. Web Semant.",
+      "url": "https://doi.org/10.1016/j.websem.2016.07.003",
+      "pages": "22-51",
+      "slug": "oscar-romero"
+    },
+    {
       "title": "Supporting Data Integration Tasks with Semi-Automatic Ontology Construction.",
       "year": 2015,
       "month": 0,
@@ -829,33 +829,11 @@
       "title": "Using Semantic Web Technologies for Exploratory OLAP: A Survey.",
       "year": 2015,
       "month": 0,
-      "day": 2,
+      "day": 6,
       "authors": "Alberto Abelló, Oscar Romero, Torben Bach Pedersen, Rafael Berlanga Llavori, Victoria Nebot, María José Aramburu Cabo, Alkis Simitsis",
       "venue": "IEEE Trans. Knowl. Data Eng.",
       "url": "https://doi.org/10.1109/TKDE.2014.2330822",
       "pages": "571-588",
-      "slug": "oscar-romero"
-    },
-    {
-      "title": "SM4AM: A Semantic Metamodel for Analytical Metadata.",
-      "year": 2014,
-      "month": 0,
-      "day": 29,
-      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "DOLAP",
-      "url": "https://doi.org/10.1145/2666158.2666182",
-      "pages": "57-66",
-      "slug": "oscar-romero"
-    },
-    {
-      "title": "Towards Next Generation BI Systems: The Analytical Metadata Challenge.",
-      "year": 2014,
-      "month": 0,
-      "day": 26,
-      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
-      "venue": "DaWaK",
-      "url": "https://doi.org/10.1007/978-3-319-10160-6_9",
-      "pages": "89-101",
       "slug": "oscar-romero"
     },
     {
@@ -878,6 +856,28 @@
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2014.01.004",
       "pages": "94-119",
+      "slug": "oscar-romero"
+    },
+    {
+      "title": "Towards Next Generation BI Systems: The Analytical Metadata Challenge.",
+      "year": 2014,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-319-10160-6_9",
+      "pages": "89-101",
+      "slug": "oscar-romero"
+    },
+    {
+      "title": "SM4AM: A Semantic Metamodel for Analytical Metadata.",
+      "year": 2014,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "DOLAP",
+      "url": "https://doi.org/10.1145/2666158.2666182",
+      "pages": "57-66",
       "slug": "oscar-romero"
     },
     {
@@ -1135,7 +1135,7 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-09-01T03:26:31.530Z",
+    "lastUpdated": "2025-10-01T03:19:56.376Z",
     "personID": "r/OscarRomero",
     "minYear": 2000,
     "count": 103
