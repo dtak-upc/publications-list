@@ -23,6 +23,17 @@
       "slug": "oscar-romero"
     },
     {
+      "title": "How and Why False Denial Constraints are Discovered.",
+      "year": 2025,
+      "month": null,
+      "day": 6,
+      "authors": "Albert Martin, Eduardo C. De Almeida, Oscar Romero, Anna Queralt",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol18/p3477-martin.pdf",
+      "pages": "3477-3489",
+      "slug": "oscar-romero"
+    },
+    {
       "title": "Workload Placement on Heterogeneous CPU-GPU Systems.",
       "year": 2024,
       "month": null,
@@ -31,6 +42,28 @@
       "venue": "Proc. VLDB Endow.",
       "url": "https://www.vldb.org/pvldb/vol17/p4241-carvalho.pdf",
       "pages": "4241-4244",
+      "slug": "oscar-romero"
+    },
+    {
+      "title": "Incremental schema integration for data wrangling via knowledge graphs.",
+      "year": 2024,
+      "month": 0,
+      "day": 3,
+      "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
+      "venue": "Semantic Web",
+      "url": "https://doi.org/10.3233/SW-233347",
+      "pages": "793-830",
+      "slug": "oscar-romero"
+    },
+    {
+      "title": "moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows.",
+      "year": 2024,
+      "month": null,
+      "day": 1,
+      "authors": "Paolo Ceravolo, Tiziana Catarci, Marco Console, Philippe Cudré-Mauroux, Sven Groppe, Katja Hose, Jaroslav Pokorný, Oscar Romero, Robert Wrembel",
+      "venue": "SIGWEB Newsl.",
+      "url": "https://doi.org/10.1145/3643603.3643607",
+      "pages": "4:1-4:16",
       "slug": "oscar-romero"
     },
     {
@@ -78,17 +111,6 @@
       "slug": "oscar-romero"
     },
     {
-      "title": "Incremental schema integration for data wrangling via knowledge graphs.",
-      "year": 2024,
-      "month": 0,
-      "day": 3,
-      "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
-      "venue": "Semantic Web",
-      "url": "https://doi.org/10.3233/SW-233347",
-      "pages": "793-830",
-      "slug": "oscar-romero"
-    },
-    {
       "title": "There is no Data Science without Data Governance: a Proposal Based on Knowledge Graphs.",
       "year": 2024,
       "month": 0,
@@ -97,17 +119,6 @@
       "venue": "DOLAP",
       "url": "https://ceur-ws.org/Vol-3653/panel1.pdf",
       "pages": "88-90",
-      "slug": "oscar-romero"
-    },
-    {
-      "title": "moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows.",
-      "year": 2024,
-      "month": null,
-      "day": 1,
-      "authors": "Paolo Ceravolo, Tiziana Catarci, Marco Console, Philippe Cudré-Mauroux, Sven Groppe, Katja Hose, Jaroslav Pokorný, Oscar Romero, Robert Wrembel",
-      "venue": "SIGWEB Newsl.",
-      "url": "https://doi.org/10.1145/3643603.3643607",
-      "pages": "4:1-4:16",
       "slug": "oscar-romero"
     },
     {
@@ -1135,9 +1146,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-10-01T03:19:56.376Z",
+    "lastUpdated": "2025-11-01T03:19:55.696Z",
     "personID": "r/OscarRomero",
     "minYear": 2000,
-    "count": 103
+    "count": 104
   }
 }

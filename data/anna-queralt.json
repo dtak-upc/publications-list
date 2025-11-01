@@ -15,7 +15,7 @@
       "title": "How and Why False Denial Constraints are Discovered.",
       "year": 2025,
       "month": null,
-      "day": 25,
+      "day": 6,
       "authors": "Albert Martin, Eduardo C. De Almeida, Oscar Romero, Anna Queralt",
       "venue": "Proc. VLDB Endow.",
       "url": "https://www.vldb.org/pvldb/vol18/p3477-martin.pdf",
@@ -552,7 +552,7 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-10-01T03:19:59.807Z",
+    "lastUpdated": "2025-11-01T03:19:59.015Z",
     "personID": "82/6372",
     "minYear": 2000,
     "count": 50

@@ -151,15 +151,31 @@
       "primarySlug": "gerard-pons"
     },
     {
+      "title": "Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach.",
+      "year": 2025,
+      "month": 0,
+      "day": 15,
+      "authors": "Yeasmin Ara Akter, Alberto Abelló, Petar Jovanovic, Tomer Sagi, Katja Hose",
+      "venue": "ADBIS",
+      "url": "https://doi.org/10.1007/978-3-032-05281-0_10",
+      "pages": "147-163",
+      "slugs": [
+        "petar-jovanovic",
+        "yeasmin-ara"
+      ],
+      "primarySlug": "yeasmin-ara"
+    },
+    {
       "title": "How and Why False Denial Constraints are Discovered.",
       "year": 2025,
       "month": null,
-      "day": 25,
+      "day": 6,
       "authors": "Albert Martin, Eduardo C. De Almeida, Oscar Romero, Anna Queralt",
       "venue": "Proc. VLDB Endow.",
       "url": "https://www.vldb.org/pvldb/vol18/p3477-martin.pdf",
       "pages": "3477-3489",
       "slugs": [
+        "oscar-romero",
         "anna-queralt"
       ],
       "primarySlug": "anna-queralt"
@@ -207,19 +223,18 @@
       "primarySlug": "petar-jovanovic"
     },
     {
-      "title": "Capturing Analytical Intents from Text.",
+      "title": "Augmenting Retail Data With Open Data for Smarter Tourism Destinations.",
       "year": 2024,
       "month": 0,
-      "day": 22,
-      "authors": "Gerard Pons, Miona Dimic, Besim Bilalli",
-      "venue": "ADBIS (Short Papers)",
-      "url": "https://doi.org/10.1007/978-3-031-70421-5_8",
-      "pages": "81-94",
+      "day": 30,
+      "authors": "Olimpia Alcaraz, Alberto Berenguer, David Tomás, Marco A. Celdrán-Bernabeu, Jose-Norberto Mazón",
+      "venue": "IEEE Access",
+      "url": "https://doi.org/10.1109/ACCESS.2024.3480326",
+      "pages": "153154-153170",
       "slugs": [
-        "besim-bilalli",
-        "gerard-pons"
+        "jose-norberto-mazon-1"
       ],
-      "primarySlug": "gerard-pons"
+      "primarySlug": "jose-norberto-mazon-1"
     },
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
@@ -268,6 +283,21 @@
         "jose-norberto-mazon-1"
       ],
       "primarySlug": "jose-norberto-mazon-1"
+    },
+    {
+      "title": "Capturing Analytical Intents from Text.",
+      "year": 2024,
+      "month": 0,
+      "day": 14,
+      "authors": "Gerard Pons, Miona Dimic, Besim Bilalli",
+      "venue": "ADBIS (Short Papers)",
+      "url": "https://doi.org/10.1007/978-3-031-70421-5_8",
+      "pages": "81-94",
+      "slugs": [
+        "besim-bilalli",
+        "gerard-pons"
+      ],
+      "primarySlug": "gerard-pons"
     },
     {
       "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
@@ -439,6 +469,20 @@
       "primarySlug": "anna-queralt"
     },
     {
+      "title": "moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows.",
+      "year": 2024,
+      "month": null,
+      "day": 1,
+      "authors": "Paolo Ceravolo, Tiziana Catarci, Marco Console, Philippe Cudré-Mauroux, Sven Groppe, Katja Hose, Jaroslav Pokorný, Oscar Romero, Robert Wrembel",
+      "venue": "SIGWEB Newsl.",
+      "url": "https://doi.org/10.1145/3643603.3643607",
+      "pages": "4:1-4:16",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
       "title": "Performance Analysis of Distributed GPU-Accelerated Task-Based Workflows.",
       "year": 2024,
       "month": 0,
@@ -483,20 +527,6 @@
       "primarySlug": "marc-maynou"
     },
     {
-      "title": "moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows.",
-      "year": 2024,
-      "month": null,
-      "day": 1,
-      "authors": "Paolo Ceravolo, Tiziana Catarci, Marco Console, Philippe Cudré-Mauroux, Sven Groppe, Katja Hose, Jaroslav Pokorný, Oscar Romero, Robert Wrembel",
-      "venue": "SIGWEB Newsl.",
-      "url": "https://doi.org/10.1145/3643603.3643607",
-      "pages": "4:1-4:16",
-      "slugs": [
-        "oscar-romero"
-      ],
-      "primarySlug": "oscar-romero"
-    },
-    {
       "title": "Miniaturized 3-Lead Electrocardiogram System Based on Einthoven Triangle for Wireless Cardiac Care Monitoring.",
       "year": 2024,
       "month": null,
@@ -509,20 +539,6 @@
         "md-ataur-rahman"
       ],
       "primarySlug": "md-ataur-rahman"
-    },
-    {
-      "title": "Augmenting Retail Data With Open Data for Smarter Tourism Destinations.",
-      "year": 2024,
-      "month": 0,
-      "day": 30,
-      "authors": "Olimpia Alcaraz, Alberto Berenguer, David Tomás, Marco A. Celdrán-Bernabeu, Jose-Norberto Mazón",
-      "venue": "IEEE Access",
-      "url": "https://doi.org/10.1109/ACCESS.2024.3480326",
-      "pages": "153154-153170",
-      "slugs": [
-        "jose-norberto-mazon-1"
-      ],
-      "primarySlug": "jose-norberto-mazon-1"
     },
     {
       "title": "Word embeddings for retrieving tabular data from research publications.",
@@ -565,6 +581,49 @@
         "jose-norberto-mazon-1"
       ],
       "primarySlug": "jose-norberto-mazon-1"
+    },
+    {
+      "title": "Web API evolution patterns: A usage-driven approach.",
+      "year": 2023,
+      "month": null,
+      "day": 13,
+      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
+      "venue": "J. Syst. Softw.",
+      "url": "https://doi.org/10.1016/j.jss.2023.111609",
+      "pages": "111609",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Generating valid test data through data cloning.",
+      "year": 2023,
+      "month": null,
+      "day": 6,
+      "authors": "Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal",
+      "venue": "Future Gener. Comput. Syst.",
+      "url": "https://doi.org/10.1016/j.future.2023.02.020",
+      "pages": "179-191",
+      "slugs": [
+        "sergi-nadal",
+        "marc-maynou"
+      ],
+      "primarySlug": "marc-maynou"
+    },
+    {
+      "title": "Automated database design for document stores with multicriteria optimization.",
+      "year": 2023,
+      "month": null,
+      "day": 12,
+      "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló, Esteban Zimányi",
+      "venue": "Knowl. Inf. Syst.",
+      "url": "https://doi.org/10.1007/s10115-023-01828-3",
+      "pages": "3045-3078",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
     },
     {
       "title": "BN-DRISHTI: Bangla Document Recognition Through Instance-Level Segmentation of Handwritten Text Images.",
@@ -621,6 +680,21 @@
         "jose-norberto-mazon-1"
       ],
       "primarySlug": "jose-norberto-mazon-1"
+    },
+    {
+      "title": "Graph-Driven Federated Data Management.",
+      "year": 2023,
+      "month": 0,
+      "day": 15,
+      "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
+      "venue": "IEEE Trans. Knowl. Data Eng.",
+      "url": "https://doi.org/10.1109/TKDE.2021.3077044",
+      "pages": "509-520",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
     },
     {
       "title": "Wrapper Methods for Multi-Objective Feature Selection.",
@@ -681,64 +755,6 @@
         "uchechukwu-njoku"
       ],
       "primarySlug": "uchechukwu-njoku"
-    },
-    {
-      "title": "Web API evolution patterns: A usage-driven approach.",
-      "year": 2023,
-      "month": null,
-      "day": 13,
-      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
-      "venue": "J. Syst. Softw.",
-      "url": "https://doi.org/10.1016/j.jss.2023.111609",
-      "pages": "111609",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Generating valid test data through data cloning.",
-      "year": 2023,
-      "month": null,
-      "day": 6,
-      "authors": "Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal",
-      "venue": "Future Gener. Comput. Syst.",
-      "url": "https://doi.org/10.1016/j.future.2023.02.020",
-      "pages": "179-191",
-      "slugs": [
-        "sergi-nadal",
-        "marc-maynou"
-      ],
-      "primarySlug": "marc-maynou"
-    },
-    {
-      "title": "Automated database design for document stores with multicriteria optimization.",
-      "year": 2023,
-      "month": null,
-      "day": 12,
-      "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló, Esteban Zimányi",
-      "venue": "Knowl. Inf. Syst.",
-      "url": "https://doi.org/10.1007/s10115-023-01828-3",
-      "pages": "3045-3078",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Graph-Driven Federated Data Management.",
-      "year": 2023,
-      "month": 0,
-      "day": 15,
-      "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
-      "venue": "IEEE Trans. Knowl. Data Eng.",
-      "url": "https://doi.org/10.1109/TKDE.2021.3077044",
-      "pages": "509-520",
-      "slugs": [
-        "sergi-nadal",
-        "oscar-romero"
-      ],
-      "primarySlug": "sergi-nadal"
     },
     {
       "title": "Enhancing iteration performance on distributed task-based workflows.",
@@ -4743,8 +4759,8 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2025-10-01T03:20:13.993Z",
+    "generatedAt": "2025-11-01T03:20:09.391Z",
     "totalAuthors": 14,
-    "totalPublications": 333
+    "totalPublications": 334
   }
 }

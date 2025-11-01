@@ -78,17 +78,6 @@
       "slug": "besim-bilalli"
     },
     {
-      "title": "Capturing Analytical Intents from Text.",
-      "year": 2024,
-      "month": 0,
-      "day": 22,
-      "authors": "Gerard Pons, Miona Dimic, Besim Bilalli",
-      "venue": "ADBIS (Short Papers)",
-      "url": "https://doi.org/10.1007/978-3-031-70421-5_8",
-      "pages": "81-94",
-      "slug": "besim-bilalli"
-    },
-    {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
       "year": 2024,
       "month": 0,
@@ -97,6 +86,17 @@
       "venue": "ISWC (1)",
       "url": "https://doi.org/10.1007/978-3-031-77844-5_9",
       "pages": "162-179",
+      "slug": "besim-bilalli"
+    },
+    {
+      "title": "Capturing Analytical Intents from Text.",
+      "year": 2024,
+      "month": 0,
+      "day": 14,
+      "authors": "Gerard Pons, Miona Dimic, Besim Bilalli",
+      "venue": "ADBIS (Short Papers)",
+      "url": "https://doi.org/10.1007/978-3-031-70421-5_8",
+      "pages": "81-94",
       "slug": "besim-bilalli"
     },
     {
@@ -354,7 +354,7 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-10-01T03:19:47.441Z",
+    "lastUpdated": "2025-11-01T03:19:49.345Z",
     "personID": "185/2351",
     "minYear": 2000,
     "count": 32

@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach.",
+      "year": 2025,
+      "month": 0,
+      "day": 15,
+      "authors": "Yeasmin Ara Akter, Alberto Abelló, Petar Jovanovic, Tomer Sagi, Katja Hose",
+      "venue": "ADBIS",
+      "url": "https://doi.org/10.1007/978-3-032-05281-0_10",
+      "pages": "147-163",
+      "slug": "petar-jovanovic"
+    },
+    {
       "title": "Web API Change-Proneness Prediction.",
       "year": 2024,
       "month": 0,
@@ -321,9 +332,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-10-01T03:19:51.840Z",
+    "lastUpdated": "2025-11-01T03:19:52.572Z",
     "personID": "34/1397-1",
     "minYear": 2000,
-    "count": 29
+    "count": 30
   }
 }

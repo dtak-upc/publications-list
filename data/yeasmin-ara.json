@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach.",
+      "year": 2025,
+      "month": 0,
+      "day": 15,
+      "authors": "Yeasmin Ara Akter, Alberto Abelló, Petar Jovanovic, Tomer Sagi, Katja Hose",
+      "venue": "ADBIS",
+      "url": "https://doi.org/10.1007/978-3-032-05281-0_10",
+      "pages": "147-163",
+      "slug": "yeasmin-ara"
+    },
+    {
       "title": "Visual Expression Analysis from Face Images Using Morphological Processing.",
       "year": 2021,
       "month": 0,
@@ -13,9 +24,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-10-01T03:20:10.720Z",
+    "lastUpdated": "2025-11-01T03:20:06.763Z",
     "personID": "340/6499",
     "minYear": 2000,
-    "count": 1
+    "count": 2
   }
 }
