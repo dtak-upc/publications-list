@@ -1,54 +1,9 @@
 {
-  "publications": [
-    {
-      "title": "Supporting Data Discovery Tasks at Scale with FREYJA.",
-      "year": 2025,
-      "month": 0,
-      "day": 10,
-      "authors": "Marc Maynou, Sergi Nadal",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.48786/edbt.2025.101",
-      "pages": "1110-1113",
-      "slug": "marc-maynou"
-    },
-    {
-      "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
-      "year": 2024,
-      "month": 0,
-      "day": 15,
-      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2412.06637",
-      "pages": "Unknown",
-      "slug": "marc-maynou"
-    },
-    {
-      "title": "Discovery of Semantic Non-Syntactic Joins.",
-      "year": 2024,
-      "month": 0,
-      "day": 2,
-      "authors": "Marc Maynou, Sergi Nadal",
-      "venue": "DOLAP",
-      "url": "https://ceur-ws.org/Vol-3653/short3.pdf",
-      "pages": "73-77",
-      "slug": "marc-maynou"
-    },
-    {
-      "title": "Generating valid test data through data cloning.",
-      "year": 2023,
-      "month": null,
-      "day": 6,
-      "authors": "Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal",
-      "venue": "Future Gener. Comput. Syst.",
-      "url": "https://doi.org/10.1016/j.future.2023.02.020",
-      "pages": "179-191",
-      "slug": "marc-maynou"
-    }
-  ],
+  "publications": [],
   "metadata": {
-    "lastUpdated": "2025-11-01T03:20:02.134Z",
+    "lastUpdated": "2025-12-01T03:31:46.198Z",
     "personID": "347/1146",
-    "minYear": 2000,
-    "count": 4
+    "count": 0,
+    "error": "HTTP 503: Service Unavailable"
   }
 }

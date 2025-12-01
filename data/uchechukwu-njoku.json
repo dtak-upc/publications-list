@@ -1,87 +1,9 @@
 {
-  "publications": [
-    {
-      "title": "On many-objective feature selection and the need for interpretability.",
-      "year": 2025,
-      "month": 0,
-      "day": 25,
-      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
-      "venue": "Expert Syst. Appl.",
-      "url": "https://doi.org/10.1016/j.eswa.2024.126191",
-      "pages": "126191",
-      "slug": "uchechukwu-njoku"
-    },
-    {
-      "title": "Towards fair machine learning using many-objective feature selection.",
-      "year": 2025,
-      "month": 0,
-      "day": 9,
-      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
-      "venue": "Appl. Soft Comput.",
-      "url": "https://doi.org/10.1016/j.asoc.2025.113411",
-      "pages": "113411",
-      "slug": "uchechukwu-njoku"
-    },
-    {
-      "title": "Finding Relevant Information in Big Datasets with ML.",
-      "year": 2024,
-      "month": 0,
-      "day": 10,
-      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.48786/edbt.2024.85",
-      "pages": "846-849",
-      "slug": "uchechukwu-njoku"
-    },
-    {
-      "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
-      "year": 2024,
-      "month": 0,
-      "day": 2,
-      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
-      "venue": "DOLAP",
-      "url": "https://ceur-ws.org/Vol-3653/short5.pdf",
-      "pages": "83-87",
-      "slug": "uchechukwu-njoku"
-    },
-    {
-      "title": "Wrapper Methods for Multi-Objective Feature Selection.",
-      "year": 2023,
-      "month": 0,
-      "day": 10,
-      "authors": "Uchechukwu Njoku, Besim Bilalli, Alberto Abelló, Gianluca Bontempi",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.48786/edbt.2023.58",
-      "pages": "697-709",
-      "slug": "uchechukwu-njoku"
-    },
-    {
-      "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
-      "year": 2023,
-      "month": 0,
-      "day": 5,
-      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2311.18746",
-      "pages": "Unknown",
-      "slug": "uchechukwu-njoku"
-    },
-    {
-      "title": "Impact of Filter Feature Selection on Classification: An Empirical Study.",
-      "year": 2022,
-      "month": 0,
-      "day": 10,
-      "authors": "Uchechukwu Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
-      "venue": "DOLAP",
-      "url": "https://ceur-ws.org/Vol-3130/paper8.pdf",
-      "pages": "71-80",
-      "slug": "uchechukwu-njoku"
-    }
-  ],
+  "publications": [],
   "metadata": {
-    "lastUpdated": "2025-11-01T03:20:05.292Z",
+    "lastUpdated": "2025-12-01T03:31:46.804Z",
     "personID": "319/0064",
-    "minYear": 2000,
-    "count": 7
+    "count": 0,
+    "error": "HTTP 503: Service Unavailable"
   }
 }
