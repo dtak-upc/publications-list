@@ -1,9 +1,21 @@
 {
-  "publications": [],
+  "publications": [
+    {
+      "title": "HealthMesh: An Architectural Framework for Federated Healthcare Data Management.",
+      "year": 2024,
+      "month": 0,
+      "day": 3,
+      "authors": "Aniol Bisquert, Achraf Hmimou, Josep Lluis Berral, Alberto Gutierrez-Torre, Oscar Romero",
+      "venue": "DOLAP",
+      "url": "https://ceur-ws.org/Vol-3653/paper5.pdf",
+      "pages": "45-54",
+      "slug": "achraf-hmimou"
+    }
+  ],
   "metadata": {
-    "lastUpdated": "2025-12-01T03:31:42.334Z",
+    "lastUpdated": "2026-01-01T03:31:50.885Z",
     "personID": "371/7479",
-    "count": 0,
-    "error": "HTTP 503: Service Unavailable"
+    "minYear": 2000,
+    "count": 1
   }
 }
