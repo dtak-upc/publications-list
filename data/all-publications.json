@@ -85,6 +85,34 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "Improving Continual Learning of Knowledge Graph Embeddings via Informed Initialization.",
+      "year": 2025,
+      "month": null,
+      "day": 9,
+      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2511.11118",
+      "pages": "Unknown",
+      "slugs": [
+        "besim-bilalli"
+      ],
+      "primarySlug": "besim-bilalli"
+    },
+    {
+      "title": "Enhancing data discovery with contextual pre-filtering.",
+      "year": 2025,
+      "month": null,
+      "day": 1,
+      "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
+      "venue": "J. Big Data",
+      "url": "https://doi.org/10.1186/s40537-025-01312-5",
+      "pages": "262",
+      "slugs": [
+        "javier-de-jesus-flores-herrera"
+      ],
+      "primarySlug": "javier-de-jesus-flores-herrera"
+    },
+    {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
       "year": 2024,
       "month": 0,
@@ -562,8 +590,8 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-01-01T03:31:55.358Z",
+    "generatedAt": "2026-02-01T03:55:28.685Z",
     "totalAuthors": 14,
-    "totalPublications": 40
+    "totalPublications": 42
   }
 }

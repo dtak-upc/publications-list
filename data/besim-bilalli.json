@@ -78,6 +78,17 @@
       "slug": "besim-bilalli"
     },
     {
+      "title": "Improving Continual Learning of Knowledge Graph Embeddings via Informed Initialization.",
+      "year": 2025,
+      "month": null,
+      "day": 9,
+      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2511.11118",
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
+    },
+    {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
       "year": 2024,
       "month": 0,
@@ -354,9 +365,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-01-01T03:31:52.023Z",
+    "lastUpdated": "2026-02-01T03:55:24.780Z",
     "personID": "185/2351",
     "minYear": 2000,
-    "count": 32
+    "count": 33
   }
 }

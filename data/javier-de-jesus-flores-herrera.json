@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "Enhancing data discovery with contextual pre-filtering.",
+      "year": 2025,
+      "month": null,
+      "day": 1,
+      "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
+      "venue": "J. Big Data",
+      "url": "https://doi.org/10.1186/s40537-025-01312-5",
+      "pages": "262",
+      "slug": "javier-de-jesus-flores-herrera"
+    },
+    {
       "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
       "year": 2024,
       "month": 0,
@@ -90,9 +101,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-01-01T03:31:53.188Z",
+    "lastUpdated": "2026-02-01T03:55:25.995Z",
     "personID": "24/10851-2",
     "minYear": 2000,
-    "count": 8
+    "count": 9
   }
 }
