@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "Freyja: Efficient Join Discovery in Data Lakes.",
+      "year": 2026,
+      "month": null,
+      "day": 28,
+      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
+      "venue": "IEEE Trans. Knowl. Data Eng.",
+      "url": "https://doi.org/10.1109/TKDE.2026.3656786",
+      "pages": "2277-2288",
+      "slug": "javier-de-jesus-flores-herrera"
+    },
+    {
       "title": "Enhancing data discovery with contextual pre-filtering.",
       "year": 2025,
       "month": null,
@@ -101,9 +112,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-03-01T03:49:40.639Z",
+    "lastUpdated": "2026-04-01T04:00:43.578Z",
     "personID": "24/10851-2",
     "minYear": 2000,
-    "count": 9
+    "count": 10
   }
 }
