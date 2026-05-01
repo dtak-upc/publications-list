@@ -12,6 +12,17 @@
       "slug": "sergi-nadal"
     },
     {
+      "title": "Text Data Integration.",
+      "year": 2026,
+      "month": null,
+      "day": 16,
+      "authors": "Md. Ataur Rahman, Dimitris Sacharidis, Óscar Romero, Sergi Nadal",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2603.27055",
+      "pages": "Unknown",
+      "slug": "sergi-nadal"
+    },
+    {
       "title": "Supporting Data Discovery Tasks at Scale with FREYJA.",
       "year": 2025,
       "month": 0,
@@ -431,9 +442,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-04-01T04:00:48.359Z",
+    "lastUpdated": "2026-05-01T04:20:58.260Z",
     "personID": "160/1064",
     "minYear": 2000,
-    "count": 39
+    "count": 40
   }
 }
