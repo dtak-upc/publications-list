@@ -1,6 +1,28 @@
 {
   "publications": [
     {
+      "title": "Capturing and anticipating user intents in data analytics via knowledge graphs.",
+      "year": 2026,
+      "month": 0,
+      "day": 20,
+      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "Knowl. Based Syst.",
+      "url": "https://doi.org/10.1016/j.knosys.2026.115835",
+      "pages": "115835",
+      "slug": "besim-bilalli"
+    },
+    {
+      "title": "Revisiting Catastrophic Forgetting in Continual Knowledge Graph Embedding.",
+      "year": 2026,
+      "month": null,
+      "day": 18,
+      "authors": "Gerard Pons, Carlos Escolano, Besim Bilalli, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2604.19401",
+      "pages": "Unknown",
+      "slug": "besim-bilalli"
+    },
+    {
       "title": "On many-objective feature selection and the need for interpretability.",
       "year": 2025,
       "month": 0,
@@ -365,9 +387,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-05-01T04:20:54.481Z",
+    "lastUpdated": "2026-06-01T04:29:07.708Z",
     "personID": "185/2351",
     "minYear": 2000,
-    "count": 33
+    "count": 35
   }
 }
