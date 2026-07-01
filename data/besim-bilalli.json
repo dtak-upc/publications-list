@@ -1,14 +1,36 @@
 {
   "publications": [
     {
+      "title": "Improving continual knowledge graph embedding via informed initialization.",
+      "year": 2026,
+      "month": 0,
+      "day": 25,
+      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "Neurocomputing",
+      "url": "https://doi.org/10.1016/j.neucom.2026.134045",
+      "pages": "134045",
+      "slug": "besim-bilalli"
+    },
+    {
       "title": "Capturing and anticipating user intents in data analytics via knowledge graphs.",
       "year": 2026,
       "month": 0,
-      "day": 20,
+      "day": 25,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "Knowl. Based Syst.",
       "url": "https://doi.org/10.1016/j.knosys.2026.115835",
       "pages": "115835",
+      "slug": "besim-bilalli"
+    },
+    {
+      "title": "A Framework for Continual Knowledge Graph Embedding.",
+      "year": 2026,
+      "month": 0,
+      "day": 22,
+      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "WWW (Companion Volume)",
+      "url": "https://doi.org/10.1145/3774905.3793120",
+      "pages": "136-139",
       "slug": "besim-bilalli"
     },
     {
@@ -20,6 +42,17 @@
       "venue": "CoRR",
       "url": "https://doi.org/10.48550/arXiv.2604.19401",
       "pages": "Unknown",
+      "slug": "besim-bilalli"
+    },
+    {
+      "title": "Towards fair machine learning using many-objective feature selection.",
+      "year": 2025,
+      "month": 0,
+      "day": 25,
+      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
+      "venue": "Appl. Soft Comput.",
+      "url": "https://doi.org/10.1016/j.asoc.2025.113411",
+      "pages": "113411",
       "slug": "besim-bilalli"
     },
     {
@@ -42,17 +75,6 @@
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2025.102523",
       "pages": "102523",
-      "slug": "besim-bilalli"
-    },
-    {
-      "title": "Towards fair machine learning using many-objective feature selection.",
-      "year": 2025,
-      "month": 0,
-      "day": 9,
-      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
-      "venue": "Appl. Soft Comput.",
-      "url": "https://doi.org/10.1016/j.asoc.2025.113411",
-      "pages": "113411",
       "slug": "besim-bilalli"
     },
     {
@@ -133,17 +155,6 @@
       "slug": "besim-bilalli"
     },
     {
-      "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
-      "year": 2024,
-      "month": 0,
-      "day": 11,
-      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2411.01023",
-      "pages": "Unknown",
-      "slug": "besim-bilalli"
-    },
-    {
       "title": "Finding Relevant Information in Big Datasets with ML.",
       "year": 2024,
       "month": 0,
@@ -185,6 +196,17 @@
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2023.102314",
       "pages": "102314",
+      "slug": "besim-bilalli"
+    },
+    {
+      "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
+      "year": 2024,
+      "month": 0,
+      "day": 11,
+      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2411.01023",
+      "pages": "Unknown",
       "slug": "besim-bilalli"
     },
     {
@@ -387,9 +409,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-06-01T04:29:07.708Z",
+    "lastUpdated": "2026-07-01T04:28:37.564Z",
     "personID": "185/2351",
     "minYear": 2000,
-    "count": 35
+    "count": 37
   }
 }

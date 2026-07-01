@@ -1,6 +1,17 @@
 {
   "publications": [
     {
+      "title": "Implicit to Explicit: A Pipeline for Inter-Policy Conflict Detection in Data Ecosystems Governance.",
+      "year": 2026,
+      "month": 0,
+      "day": 27,
+      "authors": "Achraf Hmimou, Petar Jovanovic, Oscar Romero",
+      "venue": "ICDEW",
+      "url": "https://doi.org/10.1109/ICDEW71238.2026.00025",
+      "pages": "197-203",
+      "slug": "petar-jovanovic"
+    },
+    {
       "title": "Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach.",
       "year": 2025,
       "month": 0,
@@ -332,9 +343,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-06-01T04:29:10.228Z",
+    "lastUpdated": "2026-07-01T04:28:40.090Z",
     "personID": "34/1397-1",
     "minYear": 2000,
-    "count": 30
+    "count": 31
   }
 }

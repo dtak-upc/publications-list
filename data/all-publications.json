@@ -1,14 +1,57 @@
 {
   "publications": [
     {
+      "title": "Implicit to Explicit: A Pipeline for Inter-Policy Conflict Detection in Data Ecosystems Governance.",
+      "year": 2026,
+      "month": 0,
+      "day": 27,
+      "authors": "Achraf Hmimou, Petar Jovanovic, Oscar Romero",
+      "venue": "ICDEW",
+      "url": "https://doi.org/10.1109/ICDEW71238.2026.00025",
+      "pages": "197-203",
+      "slugs": [
+        "achraf-hmimou",
+        "petar-jovanovic"
+      ],
+      "primarySlug": "achraf-hmimou"
+    },
+    {
+      "title": "Improving continual knowledge graph embedding via informed initialization.",
+      "year": 2026,
+      "month": 0,
+      "day": 25,
+      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "Neurocomputing",
+      "url": "https://doi.org/10.1016/j.neucom.2026.134045",
+      "pages": "134045",
+      "slugs": [
+        "besim-bilalli"
+      ],
+      "primarySlug": "besim-bilalli"
+    },
+    {
       "title": "Capturing and anticipating user intents in data analytics via knowledge graphs.",
       "year": 2026,
       "month": 0,
-      "day": 20,
+      "day": 25,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "Knowl. Based Syst.",
       "url": "https://doi.org/10.1016/j.knosys.2026.115835",
       "pages": "115835",
+      "slugs": [
+        "besim-bilalli"
+      ],
+      "primarySlug": "besim-bilalli"
+    },
+    {
+      "title": "A Framework for Continual Knowledge Graph Embedding.",
+      "year": 2026,
+      "month": 0,
+      "day": 22,
+      "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
+      "venue": "WWW (Companion Volume)",
+      "url": "https://doi.org/10.1145/3774905.3793120",
+      "pages": "136-139",
       "slugs": [
         "besim-bilalli"
       ],
@@ -32,7 +75,7 @@
       "title": "Freyja: Efficient Join Discovery in Data Lakes.",
       "year": 2026,
       "month": null,
-      "day": 28,
+      "day": 25,
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "IEEE Trans. Knowl. Data Eng.",
       "url": "https://doi.org/10.1109/TKDE.2026.3656786",
@@ -42,6 +85,20 @@
         "sergi-nadal"
       ],
       "primarySlug": "javier-de-jesus-flores-herrera"
+    },
+    {
+      "title": "CAPS: Cost-Aware ML Pipeline Selection.",
+      "year": 2026,
+      "month": null,
+      "day": 9,
+      "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alberto Abelló, Sergi Nadal, Alkis Simitsis",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol19/p1427-kontaxakis.pdf",
+      "pages": "1427-1440",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
     },
     {
       "title": "Text Data Integration.",
@@ -58,6 +115,20 @@
       "primarySlug": "sergi-nadal"
     },
     {
+      "title": "Towards fair machine learning using many-objective feature selection.",
+      "year": 2025,
+      "month": 0,
+      "day": 25,
+      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
+      "venue": "Appl. Soft Comput.",
+      "url": "https://doi.org/10.1016/j.asoc.2025.113411",
+      "pages": "113411",
+      "slugs": [
+        "besim-bilalli"
+      ],
+      "primarySlug": "besim-bilalli"
+    },
+    {
       "title": "On many-objective feature selection and the need for interpretability.",
       "year": 2025,
       "month": 0,
@@ -70,20 +141,6 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
-    },
-    {
-      "title": "Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach.",
-      "year": 2025,
-      "month": 0,
-      "day": 15,
-      "authors": "Yeasmin Ara Akter, Alberto Abelló, Petar Jovanovic, Tomer Sagi, Katja Hose",
-      "venue": "ADBIS",
-      "url": "https://doi.org/10.1007/978-3-032-05281-0_10",
-      "pages": "147-163",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
     },
     {
       "title": "On the use of trajectory data for tackling data scarcity.",
@@ -100,18 +157,32 @@
       "primarySlug": "besim-bilalli"
     },
     {
-      "title": "Towards fair machine learning using many-objective feature selection.",
+      "title": "Supporting Data Discovery Tasks at Scale with FREYJA.",
       "year": 2025,
       "month": 0,
-      "day": 9,
-      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
-      "venue": "Appl. Soft Comput.",
-      "url": "https://doi.org/10.1016/j.asoc.2025.113411",
-      "pages": "113411",
+      "day": 10,
+      "authors": "Marc Maynou, Sergi Nadal",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.48786/edbt.2025.101",
+      "pages": "1110-1113",
       "slugs": [
-        "besim-bilalli"
+        "sergi-nadal"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Hyppo: Efficient Discovery and Execution of Data Science Pipelines in Collaborative Environments.",
+      "year": 2025,
+      "month": 0,
+      "day": 10,
+      "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alkis Simitsis, Alberto Abelló, Sergi Nadal",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.48786/edbt.2025.107",
+      "pages": "1134-1137",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
     },
     {
       "title": "Challenges to Enforce Data Quality in Data Spaces.",
@@ -185,42 +256,14 @@
       "primarySlug": "javier-de-jesus-flores-herrera"
     },
     {
-      "title": "Supporting Data Discovery Tasks at Scale with FREYJA.",
+      "title": "Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach.",
       "year": 2025,
       "month": 0,
-      "day": 10,
-      "authors": "Marc Maynou, Sergi Nadal",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.48786/edbt.2025.101",
-      "pages": "1110-1113",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Hyppo: Efficient Discovery and Execution of Data Science Pipelines in Collaborative Environments.",
-      "year": 2025,
-      "month": 0,
-      "day": 10,
-      "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alkis Simitsis, Alberto Abelló, Sergi Nadal",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.48786/edbt.2025.107",
-      "pages": "1134-1137",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Web API Change-Proneness Prediction.",
-      "year": 2024,
-      "month": 0,
-      "day": 30,
-      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
-      "venue": "SANER",
-      "url": "https://doi.org/10.1109/SANER60148.2024.00050",
-      "pages": "429-434",
+      "day": 15,
+      "authors": "Yeasmin Ara Akter, Alberto Abelló, Petar Jovanovic, Tomer Sagi, Katja Hose",
+      "venue": "ADBIS",
+      "url": "https://doi.org/10.1007/978-3-032-05281-0_10",
+      "pages": "147-163",
       "slugs": [
         "petar-jovanovic"
       ],
@@ -239,6 +282,21 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
+    },
+    {
+      "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
+      "year": 2024,
+      "month": 0,
+      "day": 15,
+      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2412.06637",
+      "pages": "Unknown",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal"
+      ],
+      "primarySlug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "Capturing Analytical Intents from Text.",
@@ -297,6 +355,21 @@
       "primarySlug": "achraf-hmimou"
     },
     {
+      "title": "Incremental schema integration for data wrangling via knowledge graphs.",
+      "year": 2024,
+      "month": 0,
+      "day": 3,
+      "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
+      "venue": "Semantic Web",
+      "url": "https://doi.org/10.3233/SW-233347",
+      "pages": "793-830",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal"
+      ],
+      "primarySlug": "javier-de-jesus-flores-herrera"
+    },
+    {
       "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
       "year": 2024,
       "month": 0,
@@ -341,19 +414,18 @@
       "primarySlug": "besim-bilalli"
     },
     {
-      "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
+      "title": "Web API Change-Proneness Prediction.",
       "year": 2024,
       "month": 0,
-      "day": 15,
-      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2412.06637",
-      "pages": "Unknown",
+      "day": 30,
+      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
+      "venue": "SANER",
+      "url": "https://doi.org/10.1109/SANER60148.2024.00050",
+      "pages": "429-434",
       "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
+        "petar-jovanovic"
       ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
+      "primarySlug": "petar-jovanovic"
     },
     {
       "title": "Mitigating Data Sparsity in Integrated Data through Text Conceptualization.",
@@ -384,21 +456,6 @@
       "primarySlug": "sergi-nadal"
     },
     {
-      "title": "Incremental schema integration for data wrangling via knowledge graphs.",
-      "year": 2024,
-      "month": 0,
-      "day": 3,
-      "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
-      "venue": "Semantic Web",
-      "url": "https://doi.org/10.3233/SW-233347",
-      "pages": "793-830",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
-    },
-    {
       "title": "Discovery of Semantic Non-Syntactic Joins.",
       "year": 2024,
       "month": 0,
@@ -411,49 +468,6 @@
         "sergi-nadal"
       ],
       "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Wrapper Methods for Multi-Objective Feature Selection.",
-      "year": 2023,
-      "month": 0,
-      "day": 10,
-      "authors": "Uchechukwu Njoku, Besim Bilalli, Alberto Abelló, Gianluca Bontempi",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.48786/edbt.2023.58",
-      "pages": "697-709",
-      "slugs": [
-        "besim-bilalli"
-      ],
-      "primarySlug": "besim-bilalli"
-    },
-    {
-      "title": "Measuring and Predicting the Quality of a Join for Data Discovery.",
-      "year": 2023,
-      "month": 0,
-      "day": 7,
-      "authors": "Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2305.19629",
-      "pages": "Unknown",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
-      "year": 2023,
-      "month": 0,
-      "day": 5,
-      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2311.18746",
-      "pages": "Unknown",
-      "slugs": [
-        "besim-bilalli"
-      ],
-      "primarySlug": "besim-bilalli"
     },
     {
       "title": "Web API evolution patterns: A usage-driven approach.",
@@ -510,6 +524,49 @@
         "sergi-nadal"
       ],
       "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Wrapper Methods for Multi-Objective Feature Selection.",
+      "year": 2023,
+      "month": 0,
+      "day": 10,
+      "authors": "Uchechukwu Njoku, Besim Bilalli, Alberto Abelló, Gianluca Bontempi",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.48786/edbt.2023.58",
+      "pages": "697-709",
+      "slugs": [
+        "besim-bilalli"
+      ],
+      "primarySlug": "besim-bilalli"
+    },
+    {
+      "title": "Measuring and Predicting the Quality of a Join for Data Discovery.",
+      "year": 2023,
+      "month": 0,
+      "day": 7,
+      "authors": "Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2305.19629",
+      "pages": "Unknown",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
+      "year": 2023,
+      "month": 0,
+      "day": 5,
+      "authors": "Uchechukwu F. Njoku, Alberto Abelló, Besim Bilalli, Gianluca Bontempi",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2311.18746",
+      "pages": "Unknown",
+      "slugs": [
+        "besim-bilalli"
+      ],
+      "primarySlug": "besim-bilalli"
     },
     {
       "title": "Operationalizing and automating Data Governance.",
@@ -1350,8 +1407,8 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-06-01T04:29:21.051Z",
+    "generatedAt": "2026-07-01T04:28:50.351Z",
     "totalAuthors": 14,
-    "totalPublications": 95
+    "totalPublications": 99
   }
 }

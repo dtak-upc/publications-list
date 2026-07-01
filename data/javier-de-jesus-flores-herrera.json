@@ -4,7 +4,7 @@
       "title": "Freyja: Efficient Join Discovery in Data Lakes.",
       "year": 2026,
       "month": null,
-      "day": 28,
+      "day": 25,
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "IEEE Trans. Knowl. Data Eng.",
       "url": "https://doi.org/10.1109/TKDE.2026.3656786",
@@ -112,7 +112,7 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-06-01T04:29:08.933Z",
+    "lastUpdated": "2026-07-01T04:28:38.817Z",
     "personID": "24/10851-2",
     "minYear": 2000,
     "count": 10

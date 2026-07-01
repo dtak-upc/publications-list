@@ -1,10 +1,21 @@
 {
   "publications": [
     {
+      "title": "CAPS: Cost-Aware ML Pipeline Selection.",
+      "year": 2026,
+      "month": null,
+      "day": 9,
+      "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alberto Abelló, Sergi Nadal, Alkis Simitsis",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol19/p1427-kontaxakis.pdf",
+      "pages": "1427-1440",
+      "slug": "sergi-nadal"
+    },
+    {
       "title": "Freyja: Efficient Join Discovery in Data Lakes.",
       "year": 2026,
       "month": null,
-      "day": 28,
+      "day": 25,
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "IEEE Trans. Knowl. Data Eng.",
       "url": "https://doi.org/10.1109/TKDE.2026.3656786",
@@ -442,9 +453,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-06-01T04:29:11.515Z",
+    "lastUpdated": "2026-07-01T04:28:41.437Z",
     "personID": "160/1064",
     "minYear": 2000,
-    "count": 40
+    "count": 41
   }
 }
