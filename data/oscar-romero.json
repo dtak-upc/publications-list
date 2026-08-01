@@ -1,9 +1,9 @@
 {
   "publications": [],
   "metadata": {
-    "lastUpdated": "2026-07-01T04:28:42.598Z",
+    "lastUpdated": "2026-08-01T04:05:58.924Z",
     "personID": "r/OscarRomero",
     "count": 0,
-    "error": "HTTP 429: Too Many Requests"
+    "error": "HTTP 503: Service Unavailable"
   }
 }

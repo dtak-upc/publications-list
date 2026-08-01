@@ -10,8 +10,21 @@
       "url": "https://doi.org/10.1109/ICDEW71238.2026.00025",
       "pages": "197-203",
       "slugs": [
-        "achraf-hmimou",
-        "petar-jovanovic"
+        "achraf-hmimou"
+      ],
+      "primarySlug": "achraf-hmimou"
+    },
+    {
+      "title": "Operationalizing and Automating Data Validation in Data Spaces.",
+      "year": 2026,
+      "month": null,
+      "day": 18,
+      "authors": "Achraf Hmimou, Petar Jovanovic, Sergi Nadal, Oscar Romero, Anna Queralt",
+      "venue": "Data Sci. Eng.",
+      "url": "https://doi.org/10.1007/s41019-025-00317-7",
+      "pages": "303-323",
+      "slugs": [
+        "achraf-hmimou"
       ],
       "primarySlug": "achraf-hmimou"
     },
@@ -72,49 +85,6 @@
       "primarySlug": "besim-bilalli"
     },
     {
-      "title": "Freyja: Efficient Join Discovery in Data Lakes.",
-      "year": 2026,
-      "month": null,
-      "day": 25,
-      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
-      "venue": "IEEE Trans. Knowl. Data Eng.",
-      "url": "https://doi.org/10.1109/TKDE.2026.3656786",
-      "pages": "2277-2288",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
-    },
-    {
-      "title": "CAPS: Cost-Aware ML Pipeline Selection.",
-      "year": 2026,
-      "month": null,
-      "day": 9,
-      "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alberto Abelló, Sergi Nadal, Alkis Simitsis",
-      "venue": "Proc. VLDB Endow.",
-      "url": "https://www.vldb.org/pvldb/vol19/p1427-kontaxakis.pdf",
-      "pages": "1427-1440",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Text Data Integration.",
-      "year": 2026,
-      "month": null,
-      "day": 16,
-      "authors": "Md. Ataur Rahman, Dimitris Sacharidis, Óscar Romero, Sergi Nadal",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2603.27055",
-      "pages": "Unknown",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
       "title": "Towards fair machine learning using many-objective feature selection.",
       "year": 2025,
       "month": 0,
@@ -155,34 +125,6 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
-    },
-    {
-      "title": "Supporting Data Discovery Tasks at Scale with FREYJA.",
-      "year": 2025,
-      "month": 0,
-      "day": 10,
-      "authors": "Marc Maynou, Sergi Nadal",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.48786/edbt.2025.101",
-      "pages": "1110-1113",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Hyppo: Efficient Discovery and Execution of Data Science Pipelines in Collaborative Environments.",
-      "year": 2025,
-      "month": 0,
-      "day": 10,
-      "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alkis Simitsis, Alberto Abelló, Sergi Nadal",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.48786/edbt.2025.107",
-      "pages": "1134-1137",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
     },
     {
       "title": "Challenges to Enforce Data Quality in Data Spaces.",
@@ -241,35 +183,6 @@
       "primarySlug": "besim-bilalli"
     },
     {
-      "title": "Enhancing data discovery with contextual pre-filtering.",
-      "year": 2025,
-      "month": null,
-      "day": 1,
-      "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
-      "venue": "J. Big Data",
-      "url": "https://doi.org/10.1186/s40537-025-01312-5",
-      "pages": "262",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
-    },
-    {
-      "title": "Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach.",
-      "year": 2025,
-      "month": 0,
-      "day": 15,
-      "authors": "Yeasmin Ara Akter, Alberto Abelló, Petar Jovanovic, Tomer Sagi, Katja Hose",
-      "venue": "ADBIS",
-      "url": "https://doi.org/10.1007/978-3-032-05281-0_10",
-      "pages": "147-163",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
       "year": 2024,
       "month": 0,
@@ -282,21 +195,6 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
-    },
-    {
-      "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
-      "year": 2024,
-      "month": 0,
-      "day": 15,
-      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2412.06637",
-      "pages": "Unknown",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "Capturing Analytical Intents from Text.",
@@ -355,21 +253,6 @@
       "primarySlug": "achraf-hmimou"
     },
     {
-      "title": "Incremental schema integration for data wrangling via knowledge graphs.",
-      "year": 2024,
-      "month": 0,
-      "day": 3,
-      "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
-      "venue": "Semantic Web",
-      "url": "https://doi.org/10.3233/SW-233347",
-      "pages": "793-830",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
-    },
-    {
       "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
       "year": 2024,
       "month": 0,
@@ -393,9 +276,7 @@
       "url": "https://ceur-ws.org/Vol-3653/panel1.pdf",
       "pages": "88-90",
       "slugs": [
-        "besim-bilalli",
-        "petar-jovanovic",
-        "sergi-nadal"
+        "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
     },
@@ -414,118 +295,6 @@
       "primarySlug": "besim-bilalli"
     },
     {
-      "title": "Web API Change-Proneness Prediction.",
-      "year": 2024,
-      "month": 0,
-      "day": 30,
-      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
-      "venue": "SANER",
-      "url": "https://doi.org/10.1109/SANER60148.2024.00050",
-      "pages": "429-434",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Mitigating Data Sparsity in Integrated Data through Text Conceptualization.",
-      "year": 2024,
-      "month": 0,
-      "day": 14,
-      "authors": "Md. Ataur Rahman, Sergi Nadal, Oscar Romero, Dimitris Sacharidis",
-      "venue": "ICDE",
-      "url": "https://doi.org/10.1109/ICDE60146.2024.00269",
-      "pages": "3490-3504",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "HYPPO: Using Equivalences to Optimize Pipelines in Exploratory Machine Learning.",
-      "year": 2024,
-      "month": 0,
-      "day": 6,
-      "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alkis Simitsis, Alberto Abelló, Sergi Nadal",
-      "venue": "ICDE",
-      "url": "https://doi.org/10.1109/ICDE60146.2024.00024",
-      "pages": "221-234",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Discovery of Semantic Non-Syntactic Joins.",
-      "year": 2024,
-      "month": 0,
-      "day": 2,
-      "authors": "Marc Maynou, Sergi Nadal",
-      "venue": "DOLAP",
-      "url": "https://ceur-ws.org/Vol-3653/short3.pdf",
-      "pages": "73-77",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Web API evolution patterns: A usage-driven approach.",
-      "year": 2023,
-      "month": null,
-      "day": 13,
-      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
-      "venue": "J. Syst. Softw.",
-      "url": "https://doi.org/10.1016/j.jss.2023.111609",
-      "pages": "111609",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Generating valid test data through data cloning.",
-      "year": 2023,
-      "month": null,
-      "day": 6,
-      "authors": "Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal",
-      "venue": "Future Gener. Comput. Syst.",
-      "url": "https://doi.org/10.1016/j.future.2023.02.020",
-      "pages": "179-191",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Automated database design for document stores with multicriteria optimization.",
-      "year": 2023,
-      "month": null,
-      "day": 12,
-      "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló, Esteban Zimányi",
-      "venue": "Knowl. Inf. Syst.",
-      "url": "https://doi.org/10.1007/s10115-023-01828-3",
-      "pages": "3045-3078",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Graph-Driven Federated Data Management.",
-      "year": 2023,
-      "month": 0,
-      "day": 15,
-      "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
-      "venue": "IEEE Trans. Knowl. Data Eng.",
-      "url": "https://doi.org/10.1109/TKDE.2021.3077044",
-      "pages": "509-520",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
       "title": "Wrapper Methods for Multi-Objective Feature Selection.",
       "year": 2023,
       "month": 0,
@@ -538,21 +307,6 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
-    },
-    {
-      "title": "Measuring and Predicting the Quality of a Join for Data Discovery.",
-      "year": 2023,
-      "month": 0,
-      "day": 7,
-      "authors": "Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2305.19629",
-      "pages": "Unknown",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
     },
     {
       "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
@@ -578,11 +332,9 @@
       "url": "https://doi.org/10.1186/s40537-022-00673-5",
       "pages": "117",
       "slugs": [
-        "besim-bilalli",
-        "petar-jovanovic",
-        "sergi-nadal"
+        "besim-bilalli"
       ],
-      "primarySlug": "sergi-nadal"
+      "primarySlug": "besim-bilalli"
     },
     {
       "title": "Data pre-processing pipeline generation for AutoETL.",
@@ -597,20 +349,6 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
-    },
-    {
-      "title": "Graph-Driven Federated Data Management (Extended Abstract).",
-      "year": 2022,
-      "month": 0,
-      "day": 21,
-      "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
-      "venue": "ICDE",
-      "url": "https://doi.org/10.1109/ICDE53745.2022.00130",
-      "pages": "1507-1508",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
     },
     {
       "title": "Learning fishing information from AIS data.",
@@ -655,64 +393,6 @@
       "primarySlug": "besim-bilalli"
     },
     {
-      "title": "D3M: Automated Data-Driven Decision Making.",
-      "year": 2022,
-      "month": 0,
-      "day": 10,
-      "authors": "Carles Farré, Javier Flores, Sergi Nadal, Alejandra Volkova",
-      "venue": "RCIS Workshops",
-      "url": "https://ceur-ws.org/Vol-3144/RP-paper2.pdf",
-      "pages": "Unknown",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
-    },
-    {
-      "title": "The Knowledge Graph Lifecycle in NTT DATA.",
-      "year": 2022,
-      "month": 0,
-      "day": 10,
-      "authors": "Javier Flores, Emmanuel Jamin, Sergi Nadal, Oscar Romero",
-      "venue": "ISWC (Posters/Demos/Industry)",
-      "url": "https://ceur-ws.org/Vol-3254/paper402.pdf",
-      "pages": "Unknown",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
-    },
-    {
-      "title": "A Data Quality Framework for Graph-Based Virtual Data Integration Systems.",
-      "year": 2022,
-      "month": 0,
-      "day": 10,
-      "authors": "Yalei Li, Sergi Nadal, Oscar Romero",
-      "venue": "ADBIS",
-      "url": "https://doi.org/10.1007/978-3-031-15740-0_9",
-      "pages": "104-117",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Big DataBase Management System.",
-      "year": 2022,
-      "month": 0,
-      "day": 10,
-      "authors": "Alberto Abelló, Sergi Nadal",
-      "venue": "EDBT/ICDT Workshops",
-      "url": "https://ceur-ws.org/Vol-3135/dataplat_keynote1.pdf",
-      "pages": "Unknown",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
       "title": "A framework for assessing the peer review duration of journals: case study in computer science.",
       "year": 2021,
       "month": 0,
@@ -736,55 +416,9 @@
       "url": "https://doi.org/10.1007/s10796-020-10001-y",
       "pages": "9-33",
       "slugs": [
-        "besim-bilalli",
-        "petar-jovanovic",
-        "sergi-nadal"
+        "besim-bilalli"
       ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Towards Scalable Data Discovery.",
-      "year": 2021,
-      "month": 0,
-      "day": 26,
-      "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.5441/002/edbt.2021.47",
-      "pages": "433-438",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
-    },
-    {
-      "title": "Effective and Scalable Data Discovery with NextiaJD.",
-      "year": 2021,
-      "month": 0,
-      "day": 26,
-      "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.5441/002/edbt.2021.85",
-      "pages": "690-693",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
-    },
-    {
-      "title": "Improving Web API Usage Logging.",
-      "year": 2021,
-      "month": 0,
-      "day": 24,
-      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
-      "venue": "CoRR",
-      "url": "https://arxiv.org/abs/2103.10811",
-      "pages": "Unknown",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
+      "primarySlug": "besim-bilalli"
     },
     {
       "title": "Effective data pre-processing for AutoML.",
@@ -801,91 +435,6 @@
       "primarySlug": "besim-bilalli"
     },
     {
-      "title": "DocDesign 2.0: Automated Database Design for Document Stores with Multi-criteria Optimization.",
-      "year": 2021,
-      "month": 0,
-      "day": 7,
-      "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.5441/002/edbt.2021.81",
-      "pages": "674-677",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "PatternLens: Inferring evolutive patterns from web API usage logs.",
-      "year": 2021,
-      "month": 0,
-      "day": 2,
-      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
-      "venue": "CAiSE Forum",
-      "url": "https://doi.org/10.1007/978-3-030-79108-7_17",
-      "pages": "146-153",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "A Data-Driven Approach to Measure the Usability of Web APIs.",
-      "year": 2020,
-      "month": 0,
-      "day": 21,
-      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
-      "venue": "SEAA",
-      "url": "https://doi.org/10.1109/SEAA51224.2020.00021",
-      "pages": "64-71",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Scalable Data Discovery Using Profiles.",
-      "year": 2020,
-      "month": 0,
-      "day": 7,
-      "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
-      "venue": "CoRR",
-      "url": "https://arxiv.org/abs/2012.00890",
-      "pages": "Unknown",
-      "slugs": [
-        "javier-de-jesus-flores-herrera",
-        "sergi-nadal"
-      ],
-      "primarySlug": "javier-de-jesus-flores-herrera"
-    },
-    {
-      "title": "On the Performance Impact of Using JSON, Beyond Impedance Mismatch.",
-      "year": 2020,
-      "month": 0,
-      "day": 7,
-      "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló",
-      "venue": "ADBIS (Short Papers)",
-      "url": "https://doi.org/10.1007/978-3-030-54623-6_7",
-      "pages": "73-83",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Classification of Changes in API Evolution.",
-      "year": 2019,
-      "month": 0,
-      "day": 21,
-      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
-      "venue": "EDOC",
-      "url": "https://doi.org/10.1109/EDOC.2019.00037",
-      "pages": "243-249",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
       "title": "PRESISTANT: Learning based assistant for data pre-processing.",
       "year": 2019,
       "month": 0,
@@ -898,77 +447,6 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
-    },
-    {
-      "title": "An integration-oriented ontology to govern evolution in Big Data ecosystems.",
-      "year": 2019,
-      "month": 0,
-      "day": 19,
-      "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
-      "venue": "Inf. Syst.",
-      "url": "https://doi.org/10.1016/j.is.2018.01.006",
-      "pages": "3-19",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "ODIN: A Dataspace Management System.",
-      "year": 2019,
-      "month": 0,
-      "day": 10,
-      "authors": "Sergi Nadal, Kashif Rabbani, Oscar Romero, Shumet Tadesse",
-      "venue": "ISWC (Satellites)",
-      "url": "https://ceur-ws.org/Vol-2456/paper48.pdf",
-      "pages": "185-188",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Mapreduce performance model for Hadoop 2.x.",
-      "year": 2019,
-      "month": 0,
-      "day": 4,
-      "authors": "Daria Glushkova, Petar Jovanovic, Alberto Abelló",
-      "venue": "Inf. Syst.",
-      "url": "https://doi.org/10.1016/j.is.2017.11.006",
-      "pages": "32-43",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Intermediate Results Materialization Selection and Format for Data-Intensive Flows.",
-      "year": 2018,
-      "month": 0,
-      "day": 30,
-      "authors": "Rana Faisal Munir, Sergi Nadal, Oscar Romero, Alberto Abelló, Petar Jovanovic, Maik Thiele, Wolfgang Lehner",
-      "venue": "Fundam. Informaticae",
-      "url": "https://doi.org/10.3233/FI-2018-1734",
-      "pages": "111-138",
-      "slugs": [
-        "petar-jovanovic",
-        "sergi-nadal"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "MDM: Governing Evolution in Big Data Ecosystems.",
-      "year": 2018,
-      "month": 0,
-      "day": 29,
-      "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.5441/002/edbt.2018.84",
-      "pages": "682-685",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
     },
     {
       "title": "Intelligent assistance for data pre-processing.",
@@ -985,34 +463,6 @@
       "primarySlug": "besim-bilalli"
     },
     {
-      "title": "FAME: Supporting Continuous Requirements Elicitation by Combining User Feedback and Monitoring.",
-      "year": 2018,
-      "month": 0,
-      "day": 25,
-      "authors": "Marc Oriol, Melanie J. C. Stade, Farnaz Fotrousi, Sergi Nadal, Jovan Varga, Norbert Seyff, Alberto Abelló, Xavier Franch, Jordi Marco, Oleg Schmidt",
-      "venue": "RE",
-      "url": "https://doi.org/10.1109/RE.2018.00030",
-      "pages": "217-227",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Towards Automated Data Integration in Software Analytics.",
-      "year": 2018,
-      "month": 0,
-      "day": 19,
-      "authors": "Silverio Martínez-Fernández, Petar Jovanovic, Xavier Franch, Andreas Jedlitschka",
-      "venue": "BIRTE",
-      "url": "https://doi.org/10.1145/3242153.3242159",
-      "pages": "6:1-6:5",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
       "title": "PRESISTANT: Learning based assistant for data pre-processing.",
       "year": 2018,
       "month": 0,
@@ -1027,20 +477,6 @@
       "primarySlug": "besim-bilalli"
     },
     {
-      "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
-      "year": 2018,
-      "month": 0,
-      "day": 13,
-      "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
-      "venue": "CoRR",
-      "url": "http://arxiv.org/abs/1801.05161",
-      "pages": "Unknown",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
       "title": "PRESISTANT: Data Pre-processing Assistant.",
       "year": 2018,
       "month": 0,
@@ -1053,90 +489,6 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
-    },
-    {
-      "title": "A Situational Approach for the Definition and Tailoring of a Data-Driven Software Evolution Method.",
-      "year": 2018,
-      "month": 0,
-      "day": 7,
-      "authors": "Xavier Franch, Jolita Ralyté, Anna Perini, Alberto Abelló, David Ameller, Jesús Gorroñogoitia, Sergi Nadal, Marc Oriol, Norbert Seyff, Alberto Siena, Angelo Susi",
-      "venue": "CAiSE",
-      "url": "https://doi.org/10.1007/978-3-319-91563-0_37",
-      "pages": "603-618",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Data generator for evaluating ETL process quality.",
-      "year": 2017,
-      "month": 0,
-      "day": 25,
-      "authors": "Vasileios Theodorou, Petar Jovanovic, Alberto Abelló, Emona Nakuçi",
-      "venue": "Inf. Syst.",
-      "url": "https://doi.org/10.1016/j.is.2016.04.005",
-      "pages": "80-100",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "A software reference architecture for semantic-aware Big Data systems.",
-      "year": 2017,
-      "month": 0,
-      "day": 16,
-      "authors": "Sergi Nadal, Victor Herrero, Oscar Romero, Alberto Abelló, Xavier Franch, Stijn Vansummeren, Danilo Valerio",
-      "venue": "Inf. Softw. Technol.",
-      "url": "https://doi.org/10.1016/j.infsof.2017.06.001",
-      "pages": "75-92",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "MapReduce Performance Models for Hadoop 2.x.",
-      "year": 2017,
-      "month": 0,
-      "day": 10,
-      "authors": "Daria Glushkova, Petar Jovanovic, Alberto Abelló",
-      "venue": "EDBT/ICDT Workshops",
-      "url": "https://ceur-ws.org/Vol-1810/DOLAP_paper_28.pdf",
-      "pages": "Unknown",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
-      "year": 2017,
-      "month": 0,
-      "day": 10,
-      "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
-      "venue": "EDBT/ICDT Workshops",
-      "url": "https://ceur-ws.org/Vol-1810/DOLAP_paper_09.pdf",
-      "pages": "Unknown",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Big Data Management Challenges in SUPERSEDE.",
-      "year": 2017,
-      "month": 0,
-      "day": 10,
-      "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Jovan Varga",
-      "venue": "EDBT/ICDT Workshops",
-      "url": "https://ceur-ws.org/Vol-1810/EuroPro_paper_06.pdf",
-      "pages": "Unknown",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
     },
     {
       "title": "On the predictive power of meta-features in OpenML.",
@@ -1167,48 +519,6 @@
       "primarySlug": "besim-bilalli"
     },
     {
-      "title": "Incremental Consolidation of Data-Intensive Multi-Flows.",
-      "year": 2016,
-      "month": 0,
-      "day": 29,
-      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
-      "venue": "IEEE Trans. Knowl. Data Eng.",
-      "url": "https://doi.org/10.1109/TKDE.2016.2515609",
-      "pages": "1203-1216",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "H-WorD: Supporting Job Scheduling in Hadoop with Workload-Driven Data Redistribution.",
-      "year": 2016,
-      "month": 0,
-      "day": 26,
-      "authors": "Petar Jovanovic, Oscar Romero, Toon Calders, Alberto Abelló",
-      "venue": "ADBIS",
-      "url": "https://doi.org/10.1007/978-3-319-44039-2_21",
-      "pages": "306-320",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "A Unified View of Data-Intensive Flows in Business Intelligence Systems: A Survey.",
-      "year": 2016,
-      "month": 0,
-      "day": 26,
-      "authors": "Petar Jovanovic, Oscar Romero, Alberto Abelló",
-      "venue": "Trans. Large Scale Data Knowl. Centered Syst.",
-      "url": "https://doi.org/10.1007/978-3-662-54037-4_3",
-      "pages": "66-107",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
       "title": "Towards Intelligent Data Analysis: The Metadata Challenge.",
       "year": 2016,
       "month": 0,
@@ -1235,180 +545,11 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
-    },
-    {
-      "title": "Supporting Data Integration Tasks with Semi-Automatic Ontology Construction.",
-      "year": 2015,
-      "month": 0,
-      "day": 29,
-      "authors": "Rizkallah Touma, Oscar Romero, Petar Jovanovic",
-      "venue": "DOLAP",
-      "url": "https://doi.org/10.1145/2811222.2811228",
-      "pages": "89-98",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Quarry: Digging Up the Gems of Your Data Treasury.",
-      "year": 2015,
-      "month": 0,
-      "day": 29,
-      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Héctor Candón, Sergi Nadal",
-      "venue": "EDBT",
-      "url": "https://doi.org/10.5441/002/edbt.2015.55",
-      "pages": "549-552",
-      "slugs": [
-        "petar-jovanovic",
-        "sergi-nadal"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "An Approach for Alert Raising in Real-Time Data Warehouses.",
-      "year": 2015,
-      "month": 0,
-      "day": 20,
-      "authors": "Maximiliano Ariel López, Sergi Nadal, Mahfoud Djedaini, Patrick Marcel, Verónika Peralta, Pedro Furtado",
-      "venue": "EDA",
-      "url": "http://editions-rnti.fr/?inprocid=1002132",
-      "pages": "145-160",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Materializing Baseline Views for Deviation Detection Exploratory OLAP.",
-      "year": 2015,
-      "month": 0,
-      "day": 7,
-      "authors": "Pedro Furtado, Sergi Nadal, Verónika Peralta, Mahfoud Djedaini, Nicolas Labroche, Patrick Marcel",
-      "venue": "DaWaK",
-      "url": "https://doi.org/10.1007/978-3-319-22729-0_19",
-      "pages": "243-254",
-      "slugs": [
-        "sergi-nadal"
-      ],
-      "primarySlug": "sergi-nadal"
-    },
-    {
-      "title": "Bijoux: Data Generator for Evaluating ETL Process Quality.",
-      "year": 2014,
-      "month": 0,
-      "day": 25,
-      "authors": "Emona Nakuçi, Vasileios Theodorou, Petar Jovanovic, Alberto Abelló",
-      "venue": "DOLAP",
-      "url": "https://doi.org/10.1145/2666158.2666183",
-      "pages": "23-32",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Engine independence for logical analytic flows.",
-      "year": 2014,
-      "month": 0,
-      "day": 24,
-      "authors": "Petar Jovanovic, Alkis Simitsis, Kevin Wilkinson",
-      "venue": "ICDE",
-      "url": "https://doi.org/10.1109/ICDE.2014.6816723",
-      "pages": "1060-1071",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "A requirement-driven approach to the design and evolution of data warehouses.",
-      "year": 2014,
-      "month": 0,
-      "day": 23,
-      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Daria Mayorova",
-      "venue": "Inf. Syst.",
-      "url": "https://doi.org/10.1016/j.is.2014.01.004",
-      "pages": "94-119",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "BabbleFlow: a translator for analytic data flow programs.",
-      "year": 2014,
-      "month": 0,
-      "day": 6,
-      "authors": "Petar Jovanovic, Alkis Simitsis, Kevin Wilkinson",
-      "venue": "SIGMOD Conference",
-      "url": "https://doi.org/10.1145/2588555.2594534",
-      "pages": "713-716",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "xPAD: a platform for analytic data flows.",
-      "year": 2013,
-      "month": 0,
-      "day": 6,
-      "authors": "Alkis Simitsis, Kevin Wilkinson, Petar Jovanovic",
-      "venue": "SIGMOD Conference",
-      "url": "https://doi.org/10.1145/2463676.2465247",
-      "pages": "1109-1112",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Integrating ETL Processes from Information Requirements.",
-      "year": 2012,
-      "month": 0,
-      "day": 23,
-      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
-      "venue": "DaWaK",
-      "url": "https://doi.org/10.1007/978-3-642-32584-7_6",
-      "pages": "65-80",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "ORE: an iterative approach to the design and evolution of multi-dimensional schemas.",
-      "year": 2012,
-      "month": 0,
-      "day": 23,
-      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
-      "venue": "DOLAP",
-      "url": "https://doi.org/10.1145/2390045.2390047",
-      "pages": "1-8",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
-    },
-    {
-      "title": "Requirement-Driven Creation and Deployment of Multidimensional and ETL Designs.",
-      "year": 2012,
-      "month": 0,
-      "day": 23,
-      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
-      "venue": "ER Workshops",
-      "url": "https://doi.org/10.1007/978-3-642-33999-8_47",
-      "pages": "391-395",
-      "slugs": [
-        "petar-jovanovic"
-      ],
-      "primarySlug": "petar-jovanovic"
     }
   ],
   "metadata": {
-    "generatedAt": "2026-07-01T04:28:50.351Z",
+    "generatedAt": "2026-08-01T04:06:06.105Z",
     "totalAuthors": 14,
-    "totalPublications": 99
+    "totalPublications": 39
   }
 }

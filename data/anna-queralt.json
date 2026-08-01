@@ -1,9 +1,9 @@
 {
   "publications": [],
   "metadata": {
-    "lastUpdated": "2026-07-01T04:28:45.150Z",
+    "lastUpdated": "2026-08-01T04:05:59.222Z",
     "personID": "82/6372",
     "count": 0,
-    "error": "request to https://dblp.org/pid/82/6372.xml failed, reason: read ECONNRESET"
+    "error": "HTTP 429: Too Many Requests"
   }
 }

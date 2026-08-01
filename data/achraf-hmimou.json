@@ -12,6 +12,17 @@
       "slug": "achraf-hmimou"
     },
     {
+      "title": "Operationalizing and Automating Data Validation in Data Spaces.",
+      "year": 2026,
+      "month": null,
+      "day": 18,
+      "authors": "Achraf Hmimou, Petar Jovanovic, Sergi Nadal, Oscar Romero, Anna Queralt",
+      "venue": "Data Sci. Eng.",
+      "url": "https://doi.org/10.1007/s41019-025-00317-7",
+      "pages": "303-323",
+      "slug": "achraf-hmimou"
+    },
+    {
       "title": "HealthMesh: An Architectural Framework for Federated Healthcare Data Management.",
       "year": 2024,
       "month": 0,
@@ -24,9 +35,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-07-01T04:28:36.357Z",
+    "lastUpdated": "2026-08-01T04:05:36.950Z",
     "personID": "371/7479",
     "minYear": 2000,
-    "count": 2
+    "count": 3
   }
 }
