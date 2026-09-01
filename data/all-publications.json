@@ -10,7 +10,9 @@
       "url": "https://doi.org/10.1109/ICDEW71238.2026.00025",
       "pages": "197-203",
       "slugs": [
-        "achraf-hmimou"
+        "achraf-hmimou",
+        "petar-jovanovic",
+        "oscar-romero"
       ],
       "primarySlug": "achraf-hmimou"
     },
@@ -24,7 +26,11 @@
       "url": "https://doi.org/10.1007/s41019-025-00317-7",
       "pages": "303-323",
       "slugs": [
-        "achraf-hmimou"
+        "achraf-hmimou",
+        "petar-jovanovic",
+        "sergi-nadal",
+        "oscar-romero",
+        "anna-queralt"
       ],
       "primarySlug": "achraf-hmimou"
     },
@@ -38,9 +44,11 @@
       "url": "https://doi.org/10.1016/j.neucom.2026.134045",
       "pages": "134045",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "anna-queralt",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
     },
     {
       "title": "Capturing and anticipating user intents in data analytics via knowledge graphs.",
@@ -52,9 +60,11 @@
       "url": "https://doi.org/10.1016/j.knosys.2026.115835",
       "pages": "115835",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "anna-queralt",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
     },
     {
       "title": "A Framework for Continual Knowledge Graph Embedding.",
@@ -66,9 +76,11 @@
       "url": "https://doi.org/10.1145/3774905.3793120",
       "pages": "136-139",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "anna-queralt",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
     },
     {
       "title": "Revisiting Catastrophic Forgetting in Continual Knowledge Graph Embedding.",
@@ -80,9 +92,144 @@
       "url": "https://doi.org/10.48550/arXiv.2604.19401",
       "pages": "Unknown",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "anna-queralt",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
+    },
+    {
+      "title": "Freyja: Efficient Join Discovery in Data Lakes.",
+      "year": 2026,
+      "month": null,
+      "day": 25,
+      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
+      "venue": "IEEE Trans. Knowl. Data Eng.",
+      "url": "https://doi.org/10.1109/TKDE.2026.3656786",
+      "pages": "2277-2288",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal",
+        "oscar-romero",
+        "anna-queralt",
+        "marc-maynou"
+      ],
+      "primarySlug": "marc-maynou"
+    },
+    {
+      "title": "CAPS: Cost-Aware ML Pipeline Selection.",
+      "year": 2026,
+      "month": null,
+      "day": 9,
+      "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alberto Abelló, Sergi Nadal, Alkis Simitsis",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol19/p1427-kontaxakis.pdf",
+      "pages": "1427-1440",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Text Data Integration.",
+      "year": 2026,
+      "month": null,
+      "day": 16,
+      "authors": "Md. Ataur Rahman, Dimitris Sacharidis, Óscar Romero, Sergi Nadal",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2603.27055",
+      "pages": "Unknown",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero",
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "Towards Designing Valuable and Explainable Data-Driven Systems.",
+      "year": 2026,
+      "month": null,
+      "day": 29,
+      "authors": "Alberto Abelló, Ladjel Bellatreche, Oscar Romero, Panos Vassiliadis, Robert Wrembel",
+      "venue": "Inf. Syst. Frontiers",
+      "url": "https://doi.org/10.1007/s10796-026-10721-7",
+      "pages": "861-875",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Discovering Approximate Denial Constraints in Large Databases.",
+      "year": 2026,
+      "month": null,
+      "day": 22,
+      "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol19/p2086-martin.pdf",
+      "pages": "2086-2098",
+      "slugs": [
+        "oscar-romero",
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Offloading artificial intelligence workloads across the computing continuum by means of active storage systems.",
+      "year": 2026,
+      "month": 0,
+      "day": 19,
+      "authors": "Alex Barceló, Sebastián A. Cajas Ordóñez, Jaydeep Samanta, Andrés L. Suárez-Cetrulo, Romila Ghosh, Ricardo Simón Carbajo, Anna Queralt",
+      "venue": "Future Gener. Comput. Syst.",
+      "url": "https://doi.org/10.1016/j.future.2025.108271",
+      "pages": "108271",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Unveiling the renal therapeutic potential of Nypa fruticans leaves: An integrated experimental and in silico approach.",
+      "year": 2026,
+      "month": 0,
+      "day": 8,
+      "authors": "Farhana Islam, Mostafa Kamal, Shoeb Ahmad, Masum Shahriar, Fariya Islam Rodru, Md. Nazmul Hasan, Md. Nazmul Hasan Zilani, Md. Ataur Rahman, Shahad Saif Khandker, Saquiba Yesmine",
+      "venue": "Comput. Biol. Medicine",
+      "url": "https://doi.org/10.1016/j.compbiomed.2026.111482",
+      "pages": "111482",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "An Extended Formal Framework for Blockchain-Based Voting Systems with Advanced Cryptographic and Performance Enhancements.",
+      "year": 2026,
+      "month": null,
+      "day": 11,
+      "authors": "Md. Mohimul Alam, Shazneen Islam Akhi, Md. Ataur Rahman, Jubaida Noor Jumana, Shannidhay Lala Ghosh, Rifat Ara Rouf, Mahady Hasan",
+      "venue": "SN Comput. Sci.",
+      "url": "https://doi.org/10.1007/s42979-026-05127-w",
+      "pages": "598",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "Correction: An Extended Formal Framework for Blockchain-Based Voting Systems with Advanced Cryptographic and Performance Enhancements.",
+      "year": 2026,
+      "month": null,
+      "day": 5,
+      "authors": "Md. Mohimul Alam, Shazneen Islam Akhi, Md. Ataur Rahman, Jubaida Nur Jumana, Shannidhay Lala Ghosh, Rifat Ara Rouf, Mahady Hasan",
+      "venue": "SN Comput. Sci.",
+      "url": "https://doi.org/10.1007/s42979-026-05210-2",
+      "pages": "626",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
     },
     {
       "title": "Towards fair machine learning using many-objective feature selection.",
@@ -122,9 +269,10 @@
       "url": "https://doi.org/10.1016/j.is.2025.102523",
       "pages": "102523",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
     },
     {
       "title": "Challenges to Enforce Data Quality in Data Spaces.",
@@ -136,7 +284,8 @@
       "url": "https://ceur-ws.org/Vol-3931/panel1.pdf",
       "pages": "85-87",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "oscar-romero"
       ],
       "primarySlug": "besim-bilalli"
     },
@@ -150,9 +299,11 @@
       "url": "https://doi.org/10.1109/CAIN66642.2025.00018",
       "pages": "89-94",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "anna-queralt",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "anna-queralt"
     },
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
@@ -164,9 +315,11 @@
       "url": "https://doi.org/10.48550/arXiv.2505.02737",
       "pages": "Unknown",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "anna-queralt",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
     },
     {
       "title": "Improving Continual Learning of Knowledge Graph Embeddings via Informed Initialization.",
@@ -178,9 +331,127 @@
       "url": "https://doi.org/10.48550/arXiv.2511.11118",
       "pages": "Unknown",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "anna-queralt",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
+    },
+    {
+      "title": "Enhancing data discovery with contextual pre-filtering.",
+      "year": 2025,
+      "month": null,
+      "day": 1,
+      "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
+      "venue": "J. Big Data",
+      "url": "https://doi.org/10.1186/s40537-025-01312-5",
+      "pages": "262",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "javier-de-jesus-flores-herrera"
+    },
+    {
+      "title": "Advances in databases and information systems - Selected papers from ADBIS 2023.",
+      "year": 2025,
+      "month": 0,
+      "day": 31,
+      "authors": "Alberto Abelló, Ladjel Bellatreche, Oscar Romero, Panos Vassiliadis, Robert Wrembel",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2024.102509",
+      "pages": "102509",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach.",
+      "year": 2025,
+      "month": 0,
+      "day": 15,
+      "authors": "Yeasmin Ara Akter, Alberto Abelló, Petar Jovanovic, Tomer Sagi, Katja Hose",
+      "venue": "ADBIS",
+      "url": "https://doi.org/10.1007/978-3-032-05281-0_10",
+      "pages": "147-163",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Supporting Data Discovery Tasks at Scale with FREYJA.",
+      "year": 2025,
+      "month": 0,
+      "day": 10,
+      "authors": "Marc Maynou, Sergi Nadal",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.48786/edbt.2025.101",
+      "pages": "1110-1113",
+      "slugs": [
+        "sergi-nadal",
+        "marc-maynou"
+      ],
+      "primarySlug": "marc-maynou"
+    },
+    {
+      "title": "Hyppo: Efficient Discovery and Execution of Data Science Pipelines in Collaborative Environments.",
+      "year": 2025,
+      "month": 0,
+      "day": 10,
+      "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alkis Simitsis, Alberto Abelló, Sergi Nadal",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.48786/edbt.2025.107",
+      "pages": "1134-1137",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "How and Why False Denial Constraints are Discovered.",
+      "year": 2025,
+      "month": null,
+      "day": 17,
+      "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol18/p3477-martin.pdf",
+      "pages": "3477-3489",
+      "slugs": [
+        "oscar-romero",
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Offloading Artificial Intelligence Workloads across the Computing Continuum by means of Active Storage Systems.",
+      "year": 2025,
+      "month": null,
+      "day": 23,
+      "authors": "Alex Barceló, Sebastián A. Cajas Ordóñez, Jaydeep Samanta, Andrés L. Suárez-Cetrulo, Romila Ghosh, Ricardo Simón Carbajo, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2512.02646",
+      "pages": "Unknown",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "A Comprehensive Analysis of Classic Machine Learning and Deep Learning Modeling for Breed Recognition of Bananas.",
+      "year": 2025,
+      "month": 0,
+      "day": 27,
+      "authors": "Md. Ataur Rahman, Afiq Raihan, Mohammad Shorif Uddin, Mahady Hasan, Md. Tarek Habib",
+      "venue": "IEEE Access",
+      "url": "https://doi.org/10.1109/ACCESS.2025.3631557",
+      "pages": "194562-194579",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
     },
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
@@ -192,9 +463,29 @@
       "url": "https://doi.org/10.1007/978-3-031-77844-5_9",
       "pages": "162-179",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "anna-queralt",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
+    },
+    {
+      "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
+      "year": 2024,
+      "month": 0,
+      "day": 15,
+      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2412.06637",
+      "pages": "Unknown",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal",
+        "oscar-romero",
+        "anna-queralt",
+        "marc-maynou"
+      ],
+      "primarySlug": "marc-maynou"
     },
     {
       "title": "Capturing Analytical Intents from Text.",
@@ -206,9 +497,10 @@
       "url": "https://doi.org/10.1007/978-3-031-70421-5_8",
       "pages": "81-94",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
     },
     {
       "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
@@ -220,9 +512,11 @@
       "url": "https://doi.org/10.48550/arXiv.2411.01023",
       "pages": "Unknown",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "anna-queralt",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
     },
     {
       "title": "Finding Relevant Information in Big Datasets with ML.",
@@ -248,9 +542,27 @@
       "url": "https://ceur-ws.org/Vol-3653/paper5.pdf",
       "pages": "45-54",
       "slugs": [
-        "achraf-hmimou"
+        "achraf-hmimou",
+        "oscar-romero",
+        "aniol-bisquert"
       ],
-      "primarySlug": "achraf-hmimou"
+      "primarySlug": "aniol-bisquert"
+    },
+    {
+      "title": "Incremental schema integration for data wrangling via knowledge graphs.",
+      "year": 2024,
+      "month": 0,
+      "day": 3,
+      "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
+      "venue": "Semantic Web",
+      "url": "https://doi.org/10.3233/SW-233347",
+      "pages": "793-830",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "javier-de-jesus-flores-herrera"
     },
     {
       "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
@@ -276,7 +588,11 @@
       "url": "https://ceur-ws.org/Vol-3653/panel1.pdf",
       "pages": "88-90",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "petar-jovanovic",
+        "sergi-nadal",
+        "oscar-romero",
+        "anna-queralt"
       ],
       "primarySlug": "besim-bilalli"
     },
@@ -295,6 +611,137 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "Web API Change-Proneness Prediction.",
+      "year": 2024,
+      "month": 0,
+      "day": 30,
+      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
+      "venue": "SANER",
+      "url": "https://doi.org/10.1109/SANER60148.2024.00050",
+      "pages": "429-434",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Mitigating Data Sparsity in Integrated Data through Text Conceptualization.",
+      "year": 2024,
+      "month": 0,
+      "day": 14,
+      "authors": "Md. Ataur Rahman, Sergi Nadal, Oscar Romero, Dimitris Sacharidis",
+      "venue": "ICDE",
+      "url": "https://doi.org/10.1109/ICDE60146.2024.00269",
+      "pages": "3490-3504",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero",
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "HYPPO: Using Equivalences to Optimize Pipelines in Exploratory Machine Learning.",
+      "year": 2024,
+      "month": 0,
+      "day": 6,
+      "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alkis Simitsis, Alberto Abelló, Sergi Nadal",
+      "venue": "ICDE",
+      "url": "https://doi.org/10.1109/ICDE60146.2024.00024",
+      "pages": "221-234",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Discovery of Semantic Non-Syntactic Joins.",
+      "year": 2024,
+      "month": 0,
+      "day": 2,
+      "authors": "Marc Maynou, Sergi Nadal",
+      "venue": "DOLAP",
+      "url": "https://ceur-ws.org/Vol-3653/short3.pdf",
+      "pages": "73-77",
+      "slugs": [
+        "sergi-nadal",
+        "marc-maynou"
+      ],
+      "primarySlug": "marc-maynou"
+    },
+    {
+      "title": "Workload Placement on Heterogeneous CPU-GPU Systems.",
+      "year": 2024,
+      "month": null,
+      "day": 3,
+      "authors": "Marcos N. L. Carvalho, Alkis Simitsis, Anna Queralt, Oscar Romero",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol17/p4241-carvalho.pdf",
+      "pages": "4241-4244",
+      "slugs": [
+        "oscar-romero",
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows.",
+      "year": 2024,
+      "month": null,
+      "day": 1,
+      "authors": "Paolo Ceravolo, Tiziana Catarci, Marco Console, Philippe Cudré-Mauroux, Sven Groppe, Katja Hose, Jaroslav Pokorný, Oscar Romero, Robert Wrembel",
+      "venue": "SIGWEB Newsl.",
+      "url": "https://doi.org/10.1145/3643603.3643607",
+      "pages": "4:1-4:16",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Performance Analysis of Distributed GPU-Accelerated Task-Based Workflows.",
+      "year": 2024,
+      "month": 0,
+      "day": 10,
+      "authors": "Marcos N. L. Carvalho, Anna Queralt, Oscar Romero, Alkis Simitsis, Cristian Tatu, Rosa M. Badia",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.48786/edbt.2024.59",
+      "pages": "690-703",
+      "slugs": [
+        "oscar-romero",
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "CNN Modeling for Recognizing Rice Leaf Diseases.",
+      "year": 2024,
+      "month": 0,
+      "day": 4,
+      "authors": "Urmi Ghosh, Sakib Rokoni, Md. Ataur Rahman, Md. Sadekur Rahman, Md. Tarek Habib",
+      "venue": "ICCCNT",
+      "url": "https://doi.org/10.1109/ICCCNT61001.2024.10725764",
+      "pages": "1-6",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "Miniaturized 3-Lead Electrocardiogram System Based on Einthoven Triangle for Wireless Cardiac Care Monitoring.",
+      "year": 2024,
+      "month": null,
+      "day": 3,
+      "authors": "Md. Ataur Rahman, Md. Rokunuzzaman Robel, Basanagouda Patil, Syed Haider Saleem, Sagar Sanjay Borkhatariya, Madhu Bhaskaran, Sharath Sriram",
+      "venue": "Adv. Intell. Syst.",
+      "url": "https://doi.org/10.1002/aisy.202300659",
+      "pages": "Unknown",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
       "title": "Wrapper Methods for Multi-Objective Feature Selection.",
       "year": 2023,
       "month": 0,
@@ -307,6 +754,22 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
+    },
+    {
+      "title": "Measuring and Predicting the Quality of a Join for Data Discovery.",
+      "year": 2023,
+      "month": 0,
+      "day": 7,
+      "authors": "Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2305.19629",
+      "pages": "Unknown",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
     },
     {
       "title": "A data-science pipeline to enable the Interpretability of Many-Objective Feature Selection.",
@@ -323,6 +786,106 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "Web API evolution patterns: A usage-driven approach.",
+      "year": 2023,
+      "month": null,
+      "day": 13,
+      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
+      "venue": "J. Syst. Softw.",
+      "url": "https://doi.org/10.1016/j.jss.2023.111609",
+      "pages": "111609",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Generating valid test data through data cloning.",
+      "year": 2023,
+      "month": null,
+      "day": 6,
+      "authors": "Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal",
+      "venue": "Future Gener. Comput. Syst.",
+      "url": "https://doi.org/10.1016/j.future.2023.02.020",
+      "pages": "179-191",
+      "slugs": [
+        "sergi-nadal",
+        "marc-maynou"
+      ],
+      "primarySlug": "marc-maynou"
+    },
+    {
+      "title": "Automated database design for document stores with multicriteria optimization.",
+      "year": 2023,
+      "month": null,
+      "day": 12,
+      "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló, Esteban Zimányi",
+      "venue": "Knowl. Inf. Syst.",
+      "url": "https://doi.org/10.1007/s10115-023-01828-3",
+      "pages": "3045-3078",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Enhancing iteration performance on distributed task-based workflows.",
+      "year": 2023,
+      "month": null,
+      "day": 3,
+      "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
+      "venue": "Future Gener. Comput. Syst.",
+      "url": "https://doi.org/10.1016/j.future.2023.07.032",
+      "pages": "359-375",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "BN-DRISHTI: Bangla Document Recognition Through Instance-Level Segmentation of Handwritten Text Images.",
+      "year": 2023,
+      "month": 0,
+      "day": 31,
+      "authors": "Sheikh Mohammad Jubaer, Nazifa Tabassum, Md. Ataur Rahman, Mohammad Khairul Islam",
+      "venue": "ICDAR Workshops (2)",
+      "url": "https://doi.org/10.1007/978-3-031-41501-2_14",
+      "pages": "195-212",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "Graph-Driven Federated Data Management.",
+      "year": 2023,
+      "month": 0,
+      "day": 15,
+      "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
+      "venue": "IEEE Trans. Knowl. Data Eng.",
+      "url": "https://doi.org/10.1109/TKDE.2021.3077044",
+      "pages": "509-520",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Automatic driver distraction detection using deep convolutional neural networks.",
+      "year": 2022,
+      "month": 0,
+      "day": 30,
+      "authors": "Md. Uzzol Hossain, Md. Ataur Rahman, Md. Manowarul Islam, Arnisha Akhter, Md. Ashraf Uddin, Bikash Kumar Paul",
+      "venue": "Intell. Syst. Appl.",
+      "url": "https://doi.org/10.1016/j.iswa.2022.200075",
+      "pages": "200075",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
       "title": "Operationalizing and automating Data Governance.",
       "year": 2022,
       "month": 0,
@@ -332,9 +895,40 @@
       "url": "https://doi.org/10.1186/s40537-022-00673-5",
       "pages": "117",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "petar-jovanovic",
+        "sergi-nadal",
+        "oscar-romero"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Trends in Design, Optimization, Languages, and Analytical Processing of Big Data (DOLAP 2020).",
+      "year": 2022,
+      "month": 0,
+      "day": 26,
+      "authors": "Katja Hose, Oscar Romero, Il-Yeol Song",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2021.101929",
+      "pages": "101929",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "BN-HTRd: A Benchmark Dataset for Document Level Offline Bangla Handwritten Text Recognition (HTR) and Line Segmentation.",
+      "year": 2022,
+      "month": 0,
+      "day": 25,
+      "authors": "Md. Ataur Rahman, Nazifa Tabassum, Mitu Paul, Riya Pal, Mohammad Khairul Islam",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2206.08977",
+      "pages": "Unknown",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
     },
     {
       "title": "Data pre-processing pipeline generation for AutoETL.",
@@ -351,6 +945,49 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "Graph-Driven Federated Data Management (Extended Abstract).",
+      "year": 2022,
+      "month": 0,
+      "day": 21,
+      "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
+      "venue": "ICDE",
+      "url": "https://doi.org/10.1109/ICDE53745.2022.00130",
+      "pages": "1507-1508",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "RosneT: A Block Tensor Algebra Library for Out-of-Core Quantum Computing Simulation.",
+      "year": 2022,
+      "month": 0,
+      "day": 21,
+      "authors": "Sergio Sánchez Ramírez, Javier Conejero, Francesc Lordan, Anna Queralt, Toni Cortes, Rosa M. Badia, Artur García-Sáez",
+      "venue": "CoRR",
+      "url": "https://arxiv.org/abs/2201.06620",
+      "pages": "Unknown",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Enabling Dynamic and Intelligent Workflows for HPC, Data Analytics, and AI Convergence.",
+      "year": 2022,
+      "month": 0,
+      "day": 20,
+      "authors": "Jorge Ejarque, Rosa M. Badia, Loïc Albertin, Giovanni Aloisio, Enrico Baglione, Yolanda Becerra, Stefan Boschert, Julian R. Berlin, Alessandro D'Anca, Donatello Elia, François Exertier, Sandro Fiore, José Flich, Arnau Folch, Steven J. Gibbons, Nikolay Koldunov, Francesc Lordan, Stefano Lorito, Finn Løvholt, Jorge Macías Sánchez, Fabrizio Marozzo, Alberto Michelini, Marisol Monterrubio Velasco, Marta Pienkowska, Josep de la Puente, Anna Queralt, Enrique S. Quintana-Ortí, Juan Esteban Rodriguez, Fabrizio Romano, Riccardo Rossi, Jedrzej Rybicki, Miroslaw Kupczyk, Jacopo Selva, Domenico Talia, Roberto Tonini, Paolo Trunfio, Manuela Volpe",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2204.09287",
+      "pages": "Unknown",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
       "title": "Learning fishing information from AIS data.",
       "year": 2022,
       "month": 0,
@@ -360,9 +997,10 @@
       "url": "https://doi.org/10.1145/3557921.3565543",
       "pages": "9-18",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "gerard-pons"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "gerard-pons"
     },
     {
       "title": "Impact of Filter Feature Selection on Classification: An Empirical Study.",
@@ -393,6 +1031,94 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "D3M: Automated Data-Driven Decision Making.",
+      "year": 2022,
+      "month": 0,
+      "day": 10,
+      "authors": "Carles Farré, Javier Flores, Sergi Nadal, Alejandra Volkova",
+      "venue": "RCIS Workshops",
+      "url": "https://ceur-ws.org/Vol-3144/RP-paper2.pdf",
+      "pages": "Unknown",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal"
+      ],
+      "primarySlug": "javier-de-jesus-flores-herrera"
+    },
+    {
+      "title": "The Knowledge Graph Lifecycle in NTT DATA.",
+      "year": 2022,
+      "month": 0,
+      "day": 10,
+      "authors": "Javier Flores, Emmanuel Jamin, Sergi Nadal, Oscar Romero",
+      "venue": "ISWC (Posters/Demos/Industry)",
+      "url": "https://ceur-ws.org/Vol-3254/paper402.pdf",
+      "pages": "Unknown",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "javier-de-jesus-flores-herrera"
+    },
+    {
+      "title": "A Data Quality Framework for Graph-Based Virtual Data Integration Systems.",
+      "year": 2022,
+      "month": 0,
+      "day": 10,
+      "authors": "Yalei Li, Sergi Nadal, Oscar Romero",
+      "venue": "ADBIS",
+      "url": "https://doi.org/10.1007/978-3-031-15740-0_9",
+      "pages": "104-117",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Big DataBase Management System.",
+      "year": 2022,
+      "month": 0,
+      "day": 10,
+      "authors": "Alberto Abelló, Sergi Nadal",
+      "venue": "EDBT/ICDT Workshops",
+      "url": "https://ceur-ws.org/Vol-3135/dataplat_keynote1.pdf",
+      "pages": "Unknown",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "High-level ETL for semantic data warehouses.",
+      "year": 2022,
+      "month": 0,
+      "day": 6,
+      "authors": "Rudra Pratap Deb Nath, Oscar Romero, Torben Bach Pedersen, Katja Hose",
+      "venue": "Semantic Web",
+      "url": "https://doi.org/10.3233/SW-210429",
+      "pages": "85-132",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Revisiting active object stores: Bringing data locality to the limit with NVM.",
+      "year": 2022,
+      "month": 0,
+      "day": 3,
+      "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
+      "venue": "Future Gener. Comput. Syst.",
+      "url": "https://doi.org/10.1016/j.future.2021.10.025",
+      "pages": "425-439",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
       "title": "A framework for assessing the peer review duration of journals: case study in computer science.",
       "year": 2021,
       "month": 0,
@@ -416,9 +1142,100 @@
       "url": "https://doi.org/10.1007/s10796-020-10001-y",
       "pages": "9-33",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "petar-jovanovic",
+        "sergi-nadal",
+        "oscar-romero"
       ],
-      "primarySlug": "besim-bilalli"
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Towards Scalable Data Discovery.",
+      "year": 2021,
+      "month": 0,
+      "day": 26,
+      "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.5441/002/edbt.2021.47",
+      "pages": "433-438",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "javier-de-jesus-flores-herrera"
+    },
+    {
+      "title": "Effective and Scalable Data Discovery with NextiaJD.",
+      "year": 2021,
+      "month": 0,
+      "day": 26,
+      "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.5441/002/edbt.2021.85",
+      "pages": "690-693",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "javier-de-jesus-flores-herrera"
+    },
+    {
+      "title": "TopoGraph: an End-To-End Framework to Build and Analyze Graph Cubes.",
+      "year": 2021,
+      "month": 0,
+      "day": 26,
+      "authors": "Amine Ghrab, Oscar Romero, Sabri Skhiri, Esteban Zimányi",
+      "venue": "Inf. Syst. Frontiers",
+      "url": "https://doi.org/10.1007/s10796-020-10000-z",
+      "pages": "203-226",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Improving Web API Usage Logging.",
+      "year": 2021,
+      "month": 0,
+      "day": 24,
+      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
+      "venue": "CoRR",
+      "url": "https://arxiv.org/abs/2103.10811",
+      "pages": "Unknown",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Managing the Cloud Continuum: Lessons Learnt from a Real Fog-to-Cloud Deployment.",
+      "year": 2021,
+      "month": 0,
+      "day": 24,
+      "authors": "Xavi Masip-Bruin, Eva Marín-Tordera, Sergio Sánchez-López, Jordi Garcia, Admela Jukan, Ana Juan Ferrer, Anna Queralt, Antonio Salis, Andrea Bartoli, Matija Cankar, Cristovao Cordeiro, Jens Jensen, John Kennedy",
+      "venue": "Sensors",
+      "url": "https://doi.org/10.3390/s21092974",
+      "pages": "2974",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Revisiting Active Object Stores: Bringing Data Locality to the Limit With NVM.",
+      "year": 2021,
+      "month": 0,
+      "day": 16,
+      "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
+      "venue": "CoRR",
+      "url": "https://arxiv.org/abs/2111.06851",
+      "pages": "Unknown",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
     },
     {
       "title": "Effective data pre-processing for AutoML.",
@@ -435,6 +1252,372 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "DocDesign 2.0: Automated Database Design for Document Stores with Multi-criteria Optimization.",
+      "year": 2021,
+      "month": 0,
+      "day": 7,
+      "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.5441/002/edbt.2021.81",
+      "pages": "674-677",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Amorphous Metal Oxide Bilayers to Avoid Sneak-Path Currents for High-Density Resistive Memory Arrays.",
+      "year": 2021,
+      "month": 0,
+      "day": 3,
+      "authors": "Shruti Nirantar, Md. Ataur Rahman, Edwin Mayes, Madhu Bhaskaran, Sumeet Walia, Sharath Sriram",
+      "venue": "Adv. Intell. Syst.",
+      "url": "https://doi.org/10.1002/aisy.202000222",
+      "pages": "2000222",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "PatternLens: Inferring evolutive patterns from web API usage logs.",
+      "year": 2021,
+      "month": 0,
+      "day": 2,
+      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
+      "venue": "CAiSE Forum",
+      "url": "https://doi.org/10.1007/978-3-030-79108-7_17",
+      "pages": "146-153",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Configuring Parallelism for Hybrid Layouts Using Multi-Objective Optimization.",
+      "year": 2020,
+      "month": 0,
+      "day": 30,
+      "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
+      "venue": "Big Data",
+      "url": "https://doi.org/10.1089/big.2019.0068",
+      "pages": "235-247",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Keeping the Data Lake in Form: Proximity Mining for Pre-Filtering Schema Matching.",
+      "year": 2020,
+      "month": 0,
+      "day": 29,
+      "authors": "Ayman Alserafi, Alberto Abelló, Oscar Romero, Toon Calders",
+      "venue": "ACM Trans. Inf. Syst.",
+      "url": "https://doi.org/10.1145/3388870",
+      "pages": "26:1-26:30",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "CAPre: Code-Analysis based Prefetching for Persistent Object Stores.",
+      "year": 2020,
+      "month": 0,
+      "day": 28,
+      "authors": "Rizkallah Touma, Anna Queralt, Toni Cortes",
+      "venue": "CoRR",
+      "url": "https://arxiv.org/abs/2005.11259",
+      "pages": "Unknown",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "A Data-Driven Approach to Measure the Usability of Web APIs.",
+      "year": 2020,
+      "month": 0,
+      "day": 21,
+      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
+      "venue": "SEAA",
+      "url": "https://doi.org/10.1109/SEAA51224.2020.00021",
+      "pages": "64-71",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Data Engineering for Data Science: Two Sides of the Same Coin.",
+      "year": 2020,
+      "month": 0,
+      "day": 19,
+      "authors": "Oscar Romero, Robert Wrembel",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-030-59065-9_13",
+      "pages": "157-166",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "A cost-based storage format selector for materialized results in big data frameworks.",
+      "year": 2020,
+      "month": 0,
+      "day": 19,
+      "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
+      "venue": "Distributed Parallel Databases",
+      "url": "https://doi.org/10.1007/s10619-019-07271-0",
+      "pages": "335-364",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "An Alternative View on Data Processing Pipelines from the DOLAP 2019 Perspective.",
+      "year": 2020,
+      "month": 0,
+      "day": 19,
+      "authors": "Oscar Romero, Robert Wrembel, Il-Yeol Song",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2019.101489",
+      "pages": "101489",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "High-Level ETL for Semantic Data Warehouses - Full Version.",
+      "year": 2020,
+      "month": 0,
+      "day": 17,
+      "authors": "Rudra Pratap Deb Nath, Oscar Romero, Torben Bach Pedersen, Katja Hose",
+      "venue": "CoRR",
+      "url": "https://arxiv.org/abs/2006.07180",
+      "pages": "Unknown",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Workflow environments for advanced cyberinfrastructure platforms.",
+      "year": 2020,
+      "month": 0,
+      "day": 14,
+      "authors": "Rosa M. Badia, Jorge Ejarque, Francesc Lordan, Daniele Lezzi, Javier Conejero, Javier Álvarez Cid-Fuentes, Yolanda Becerra, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://arxiv.org/abs/2006.07066",
+      "pages": "Unknown",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Scalable Data Discovery Using Profiles.",
+      "year": 2020,
+      "month": 0,
+      "day": 7,
+      "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
+      "venue": "CoRR",
+      "url": "https://arxiv.org/abs/2012.00890",
+      "pages": "Unknown",
+      "slugs": [
+        "javier-de-jesus-flores-herrera",
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "javier-de-jesus-flores-herrera"
+    },
+    {
+      "title": "On the Performance Impact of Using JSON, Beyond Impedance Mismatch.",
+      "year": 2020,
+      "month": 0,
+      "day": 7,
+      "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló",
+      "venue": "ADBIS (Short Papers)",
+      "url": "https://doi.org/10.1007/978-3-030-54623-6_7",
+      "pages": "73-83",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Databases and Information Systems in the AI Era: Contributions from ADBIS, TPDL and EDA 2020 Workshops and Doctoral Consortium.",
+      "year": 2020,
+      "month": 0,
+      "day": 6,
+      "authors": "Ladjel Bellatreche, Fadila Bentayeb, Mária Bieliková, Omar Boussaid, Barbara Catania, Paolo Ceravolo, Elena Demidova, Mírian Halfeld Ferrari, María Teresa Gómez-López, Carmem S. Hara, Slavica Kordic, Ivan Lukovic, Andrea Mannocci, Paolo Manghi, Francesco Osborne, Christos Papatheodorou, Sonja Ristic, Dimitris Sacharidis, Oscar Romero, Angelo A. Salatino, Guilaine Talens, Maurice van Keulen, Thanasis Vergoulis, Maja Zumer",
+      "venue": "ADBIS/TPDL/EDA Workshops",
+      "url": "https://doi.org/10.1007/978-3-030-55814-7_1",
+      "pages": "3-20",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "SETLBI: An Integrated Platform for Semantic Business Intelligence.",
+      "year": 2020,
+      "month": 0,
+      "day": 6,
+      "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero, Amrit Bhattacharjee",
+      "venue": "WWW (Companion Volume)",
+      "url": "https://doi.org/10.1145/3366424.3383533",
+      "pages": "167-171",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Artificial Somatosensors: Feedback Receptors for Electronic Skins.",
+      "year": 2020,
+      "month": 0,
+      "day": 4,
+      "authors": "Md. Ataur Rahman, Sumeet Walia, Sumaiya Naznee, Mohammad Taha, Shruti Nirantar, Fahmida Rahman, Madhu Bhaskaran, Sharath Sriram",
+      "venue": "Adv. Intell. Syst.",
+      "url": "https://doi.org/10.1002/aisy.202070106",
+      "pages": "2070106",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "Automatically Configuring Parallelism for Hybrid Layouts.",
+      "year": 2019,
+      "month": 0,
+      "day": 30,
+      "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
+      "venue": "ADBIS (Short Papers and Workshops)",
+      "url": "https://doi.org/10.1007/978-3-030-30278-8_15",
+      "pages": "120-125",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "ARDI: Automatic Generation of RDFS Models from Heterogeneous Data Sources.",
+      "year": 2019,
+      "month": 0,
+      "day": 30,
+      "authors": "Shumet Tadesse, Cristina Gómez, Oscar Romero, Katja Hose, Kashif Rabbani",
+      "venue": "EDOC",
+      "url": "https://doi.org/10.1109/EDOC.2019.00031",
+      "pages": "190-196",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "A Genetic-Based Search for Adaptive Table Recognition in Spreadsheets.",
+      "year": 2019,
+      "month": 0,
+      "day": 30,
+      "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
+      "venue": "ICDAR",
+      "url": "https://doi.org/10.1109/ICDAR.2019.00206",
+      "pages": "1274-1279",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "DECO: A Dataset of Annotated Spreadsheets for Layout and Table Recognition.",
+      "year": 2019,
+      "month": 0,
+      "day": 30,
+      "authors": "Elvis Koci, Maik Thiele, Josephine Rehak, Oscar Romero, Wolfgang Lehner",
+      "venue": "ICDAR",
+      "url": "https://doi.org/10.1109/ICDAR.2019.00207",
+      "pages": "1280-1285",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Multidimensional Integration of RDF Datasets.",
+      "year": 2019,
+      "month": 0,
+      "day": 26,
+      "authors": "Jam Jahanzeb Khan Behan, Oscar Romero, Esteban Zimányi",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-030-27520-4_9",
+      "pages": "119-135",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Keeping the Data Lake in Form: DS-kNN Datasets Categorization Using Proximity Mining.",
+      "year": 2019,
+      "month": 0,
+      "day": 26,
+      "authors": "Ayman Alserafi, Alberto Abelló, Oscar Romero, Toon Calders",
+      "venue": "MEDI",
+      "url": "https://doi.org/10.1007/978-3-030-32065-2_3",
+      "pages": "35-49",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Comparison of Classical Machine Learning Approaches on Bangla Textual Emotion Analysis.",
+      "year": 2019,
+      "month": 0,
+      "day": 23,
+      "authors": "Md. Ataur Rahman, Md. Hanif Seddiqui",
+      "venue": "CoRR",
+      "url": "http://arxiv.org/abs/1907.07826",
+      "pages": "Unknown",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "N-gram Statistical Stemmer for Bangla Corpus.",
+      "year": 2019,
+      "month": 0,
+      "day": 23,
+      "authors": "Rabeya Sadia, Md. Ataur Rahman, Md. Hanif Seddiqui",
+      "venue": "CoRR",
+      "url": "http://arxiv.org/abs/1912.11612",
+      "pages": "Unknown",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "Classification of Changes in API Evolution.",
+      "year": 2019,
+      "month": 0,
+      "day": 21,
+      "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
+      "venue": "EDOC",
+      "url": "https://doi.org/10.1109/EDOC.2019.00037",
+      "pages": "243-249",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
       "title": "PRESISTANT: Learning based assistant for data pre-processing.",
       "year": 2019,
       "month": 0,
@@ -447,6 +1630,165 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
+    },
+    {
+      "title": "An integration-oriented ontology to govern evolution in Big Data ecosystems.",
+      "year": 2019,
+      "month": 0,
+      "day": 19,
+      "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2018.01.006",
+      "pages": "3-19",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "XLIndy: Interactive Recognition and Information Extraction in Spreadsheets.",
+      "year": 2019,
+      "month": 0,
+      "day": 19,
+      "authors": "Elvis Koci, Dana Kuban, Nico Luettig, Dominik Olwig, Maik Thiele, Julius Gonsior, Wolfgang Lehner, Oscar Romero",
+      "venue": "DocEng",
+      "url": "https://doi.org/10.1145/3342558.3345409",
+      "pages": "25:1-25:4",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Workflow Environments for Advanced Cyberinfrastructure Platforms.",
+      "year": 2019,
+      "month": 0,
+      "day": 14,
+      "authors": "Rosa M. Badia, Jorge Ejarque, Francesc Lordan, Daniele Lezzi, Javier Conejero, Javier Álvarez Cid-Fuentes, Yolanda Becerra, Anna Queralt",
+      "venue": "ICDCS",
+      "url": "https://doi.org/10.1109/ICDCS.2019.00171",
+      "pages": "1720-1729",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "ODIN: A Dataspace Management System.",
+      "year": 2019,
+      "month": 0,
+      "day": 10,
+      "authors": "Sergi Nadal, Kashif Rabbani, Oscar Romero, Shumet Tadesse",
+      "venue": "ISWC (Satellites)",
+      "url": "https://ceur-ws.org/Vol-2456/paper48.pdf",
+      "pages": "185-188",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "LSV-UdS at HASOC 2019: The Problem of Defining Hate.",
+      "year": 2019,
+      "month": 0,
+      "day": 10,
+      "authors": "Dana Ruiter, Md. Ataur Rahman, Dietrich Klakow",
+      "venue": "FIRE (Working Notes)",
+      "url": "https://ceur-ws.org/Vol-2517/T3-11.pdf",
+      "pages": "263-270",
+      "slugs": [
+        "md-ataur-rahman"
+      ],
+      "primarySlug": "md-ataur-rahman"
+    },
+    {
+      "title": "Mapreduce performance model for Hadoop 2.x.",
+      "year": 2019,
+      "month": 0,
+      "day": 4,
+      "authors": "Daria Glushkova, Petar Jovanovic, Alberto Abelló",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2017.11.006",
+      "pages": "32-43",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Intermediate Results Materialization Selection and Format for Data-Intensive Flows.",
+      "year": 2018,
+      "month": 0,
+      "day": 30,
+      "authors": "Rana Faisal Munir, Sergi Nadal, Oscar Romero, Alberto Abelló, Petar Jovanovic, Maik Thiele, Wolfgang Lehner",
+      "venue": "Fundam. Informaticae",
+      "url": "https://doi.org/10.3233/FI-2018-1734",
+      "pages": "111-138",
+      "slugs": [
+        "petar-jovanovic",
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Table Recognition in Spreadsheets via a Graph Representation.",
+      "year": 2018,
+      "month": 0,
+      "day": 30,
+      "authors": "Elvis Koci, Maik Thiele, Wolfgang Lehner, Oscar Romero",
+      "venue": "DAS",
+      "url": "https://doi.org/10.1109/DAS.2018.48",
+      "pages": "139-144",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "A Cost-based Storage Format Selector for Materialization in Big Data Frameworks.",
+      "year": 2018,
+      "month": 0,
+      "day": 30,
+      "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
+      "venue": "CoRR",
+      "url": "http://arxiv.org/abs/1806.03901",
+      "pages": "Unknown",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "MDM: Governing Evolution in Big Data Ecosystems.",
+      "year": 2018,
+      "month": 0,
+      "day": 29,
+      "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.5441/002/edbt.2018.84",
+      "pages": "682-685",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Interactive multidimensional modeling of linked data for exploratory OLAP.",
+      "year": 2018,
+      "month": 0,
+      "day": 29,
+      "authors": "Enrico Gallinucci, Matteo Golfarelli, Stefano Rizzi, Alberto Abelló, Oscar Romero",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2018.06.004",
+      "pages": "86-104",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
     },
     {
       "title": "Intelligent assistance for data pre-processing.",
@@ -463,6 +1805,76 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "Graph BI & Analytics: Current State and Future Challenges.",
+      "year": 2018,
+      "month": 0,
+      "day": 26,
+      "authors": "Amine Ghrab, Oscar Romero, Salim Jouili, Sabri Skhiri",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-319-98539-8_1",
+      "pages": "3-18",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "FAME: Supporting Continuous Requirements Elicitation by Combining User Feedback and Monitoring.",
+      "year": 2018,
+      "month": 0,
+      "day": 25,
+      "authors": "Marc Oriol, Melanie J. C. Stade, Farnaz Fotrousi, Sergi Nadal, Jovan Varga, Norbert Seyff, Alberto Abelló, Xavier Franch, Jordi Marco, Oleg Schmidt",
+      "venue": "RE",
+      "url": "https://doi.org/10.1109/RE.2018.00030",
+      "pages": "217-227",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "ATUN-HL: Auto Tuning of Hybrid Layouts Using Workload and Data Characteristics.",
+      "year": 2018,
+      "month": 0,
+      "day": 25,
+      "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
+      "venue": "ADBIS",
+      "url": "https://doi.org/10.1007/978-3-319-98398-1_14",
+      "pages": "200-215",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Introduction to CEBDA 2018.",
+      "year": 2018,
+      "month": 0,
+      "day": 24,
+      "authors": "Shadi Ibrahim, Manish Parashar, Anna Queralt, Domenico Talia",
+      "venue": "IPDPS Workshops",
+      "url": "https://doi.org/10.1109/IPDPSW.2018.00185",
+      "pages": "1204",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Towards Automated Data Integration in Software Analytics.",
+      "year": 2018,
+      "month": 0,
+      "day": 19,
+      "authors": "Silverio Martínez-Fernández, Petar Jovanovic, Xavier Franch, Andreas Jedlitschka",
+      "venue": "BIRTE",
+      "url": "https://doi.org/10.1145/3242153.3242159",
+      "pages": "6:1-6:5",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
       "title": "PRESISTANT: Learning based assistant for data pre-processing.",
       "year": 2018,
       "month": 0,
@@ -475,6 +1887,35 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
+    },
+    {
+      "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
+      "year": 2018,
+      "month": 0,
+      "day": 13,
+      "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
+      "venue": "CoRR",
+      "url": "http://arxiv.org/abs/1801.05161",
+      "pages": "Unknown",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Machine Learning-based Query Augmentation for SPARQL Endpoints.",
+      "year": 2018,
+      "month": 0,
+      "day": 11,
+      "authors": "Mariano Rico, Rizkallah Touma, Anna Queralt, María S. Pérez",
+      "venue": "WEBIST",
+      "url": "https://doi.org/10.5220/0006925300570067",
+      "pages": "57-67",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
     },
     {
       "title": "PRESISTANT: Data Pre-processing Assistant.",
@@ -491,6 +1932,219 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "A Situational Approach for the Definition and Tailoring of a Data-Driven Software Evolution Method.",
+      "year": 2018,
+      "month": 0,
+      "day": 7,
+      "authors": "Xavier Franch, Jolita Ralyté, Anna Perini, Alberto Abelló, David Ameller, Jesús Gorroñogoitia, Sergi Nadal, Marc Oriol, Norbert Seyff, Alberto Siena, Angelo Susi",
+      "venue": "CAiSE",
+      "url": "https://doi.org/10.1007/978-3-319-91563-0_37",
+      "pages": "603-618",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Analytical metadata modeling for next generation BI systems.",
+      "year": 2018,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "J. Syst. Softw.",
+      "url": "https://doi.org/10.1016/j.jss.2018.06.039",
+      "pages": "240-254",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "mF2C: towards a coordinated management of the IoT-fog-cloud continuum.",
+      "year": 2018,
+      "month": 0,
+      "day": 5,
+      "authors": "Xavi Masip-Bruin, Eva Marín-Tordera, Ana Juan Ferrer, Anna Queralt, Admela Jukan, Jordi Garcia, Daniele Lezzi, Jens Jensen, Cristovao Cordeiro, Alexander J. Leckey, Antonio Salis, Denis Guilhot, Matija Cankar",
+      "venue": "SmartObjects@MobiHoc",
+      "url": "https://doi.org/10.1145/3213299.3213307",
+      "pages": "8:1-8:8",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Table Identification and Reconstruction in Spreadsheets.",
+      "year": 2017,
+      "month": 0,
+      "day": 30,
+      "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
+      "venue": "CAiSE",
+      "url": "https://doi.org/10.1007/978-3-319-59536-8_33",
+      "pages": "527-541",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Dataclay: A distributed data store for effective inter-player data sharing.",
+      "year": 2017,
+      "month": 0,
+      "day": 30,
+      "authors": "Jonathan Martí, Anna Queralt, Daniel Gasull, Alex Barceló, Juan José Costa, Toni Cortes",
+      "venue": "J. Syst. Softw.",
+      "url": "https://doi.org/10.1016/j.jss.2017.05.080",
+      "pages": "129-145",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "New Trends in Databases and Information Systems: Contributions from ADBIS 2017 Workshops.",
+      "year": 2017,
+      "month": 0,
+      "day": 26,
+      "authors": "Andreas Behrend, Diego Calvanese, Tania Cerquitelli, Silvia Chiusano, Christiane Engels, Stéphane Jean, Natalija Kozmina, Béatrice Markhoff, Oscar Romero, Sahar Vahdati",
+      "venue": "ADBIS (Short Papers and Workshops)",
+      "url": "https://doi.org/10.1007/978-3-319-67162-8_13",
+      "pages": "111-122",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "DS-Prox: Dataset Proximity Mining for Governing the Data Lake.",
+      "year": 2017,
+      "month": 0,
+      "day": 26,
+      "authors": "Ayman Alserafi, Toon Calders, Alberto Abelló, Oscar Romero",
+      "venue": "SISAP",
+      "url": "https://doi.org/10.1007/978-3-319-68474-1_20",
+      "pages": "284-299",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Data generator for evaluating ETL process quality.",
+      "year": 2017,
+      "month": 0,
+      "day": 25,
+      "authors": "Vasileios Theodorou, Petar Jovanovic, Alberto Abelló, Emona Nakuçi",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2016.04.005",
+      "pages": "80-100",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "A software reference architecture for semantic-aware Big Data systems.",
+      "year": 2017,
+      "month": 0,
+      "day": 16,
+      "authors": "Sergi Nadal, Victor Herrero, Oscar Romero, Alberto Abelló, Xavier Franch, Stijn Vansummeren, Danilo Valerio",
+      "venue": "Inf. Softw. Technol.",
+      "url": "https://doi.org/10.1016/j.infsof.2017.06.001",
+      "pages": "75-92",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "PyCOMPSs: Parallel computational workflows in Python.",
+      "year": 2017,
+      "month": 0,
+      "day": 14,
+      "authors": "Enric Tejedor, Yolanda Becerra, Guillem Alomar, Anna Queralt, Rosa M. Badia, Jordi Torres, Toni Cortes, Jesús Labarta",
+      "venue": "Int. J. High Perform. Comput. Appl.",
+      "url": "https://doi.org/10.1177/1094342015594678",
+      "pages": "66-82",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Predicting Access to Persistent Objects Through Static Code Analysis.",
+      "year": 2017,
+      "month": 0,
+      "day": 11,
+      "authors": "Rizkallah Touma, Anna Queralt, Toni Cortes, María S. Pérez",
+      "venue": "ADBIS (Short Papers and Workshops)",
+      "url": "https://doi.org/10.1007/978-3-319-67162-8_7",
+      "pages": "54-62",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "MapReduce Performance Models for Hadoop 2.x.",
+      "year": 2017,
+      "month": 0,
+      "day": 10,
+      "authors": "Daria Glushkova, Petar Jovanovic, Alberto Abelló",
+      "venue": "EDBT/ICDT Workshops",
+      "url": "https://ceur-ws.org/Vol-1810/DOLAP_paper_28.pdf",
+      "pages": "Unknown",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
+      "year": 2017,
+      "month": 0,
+      "day": 10,
+      "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
+      "venue": "EDBT/ICDT Workshops",
+      "url": "https://ceur-ws.org/Vol-1810/DOLAP_paper_09.pdf",
+      "pages": "Unknown",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Big Data Management Challenges in SUPERSEDE.",
+      "year": 2017,
+      "month": 0,
+      "day": 10,
+      "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Jovan Varga",
+      "venue": "EDBT/ICDT Workshops",
+      "url": "https://ceur-ws.org/Vol-1810/EuroPro_paper_06.pdf",
+      "pages": "Unknown",
+      "slugs": [
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "A Data-Driven Approach to Improve the Process of Data-Intensive API Creation and Evolution.",
+      "year": 2017,
+      "month": 0,
+      "day": 10,
+      "authors": "Alberto Abelló, Claudia P. Ayala, Carles Farré, Cristina Gómez, Marc Oriol, Oscar Romero",
+      "venue": "CAiSE-Forum-DC",
+      "url": "https://ceur-ws.org/Vol-1848/CAiSE2017_Forum_Paper1.pdf",
+      "pages": "1-8",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
       "title": "On the predictive power of meta-features in OpenML.",
       "year": 2017,
       "month": 0,
@@ -505,6 +2159,34 @@
       "primarySlug": "besim-bilalli"
     },
     {
+      "title": "SM4MQ: A Semantic Model for Multidimensional Queries.",
+      "year": 2017,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Ekaterina Dobrokhotova, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "ESWC (1)",
+      "url": "https://doi.org/10.1007/978-3-319-58068-5_28",
+      "pages": "449-464",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "SETL: A programmable semantic extract-transform-load framework for semantic data warehouses.",
+      "year": 2017,
+      "month": 0,
+      "day": 6,
+      "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2017.01.005",
+      "pages": "17-43",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
       "title": "ResilientStore: A Heuristic-Based Data Format Selector for Intermediate Results.",
       "year": 2016,
       "month": 0,
@@ -514,9 +2196,153 @@
       "url": "https://doi.org/10.1007/978-3-319-45547-1_4",
       "pages": "42-56",
       "slugs": [
-        "besim-bilalli"
+        "besim-bilalli",
+        "oscar-romero"
       ],
       "primarySlug": "besim-bilalli"
+    },
+    {
+      "title": "A Machine Learning Approach for Layout Inference in Spreadsheets.",
+      "year": 2016,
+      "month": 0,
+      "day": 30,
+      "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
+      "venue": "KDIR",
+      "url": "https://doi.org/10.5220/0006052200770088",
+      "pages": "77-88",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Cell Classification for Layout Recognition in Spreadsheets.",
+      "year": 2016,
+      "month": 0,
+      "day": 30,
+      "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
+      "venue": "IC3K",
+      "url": "https://doi.org/10.1007/978-3-319-99701-8_4",
+      "pages": "78-100",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Incremental Consolidation of Data-Intensive Multi-Flows.",
+      "year": 2016,
+      "month": 0,
+      "day": 29,
+      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
+      "venue": "IEEE Trans. Knowl. Data Eng.",
+      "url": "https://doi.org/10.1109/TKDE.2016.2515609",
+      "pages": "1203-1216",
+      "slugs": [
+        "petar-jovanovic",
+        "oscar-romero"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "H-WorD: Supporting Job Scheduling in Hadoop with Workload-Driven Data Redistribution.",
+      "year": 2016,
+      "month": 0,
+      "day": 26,
+      "authors": "Petar Jovanovic, Oscar Romero, Toon Calders, Alberto Abelló",
+      "venue": "ADBIS",
+      "url": "https://doi.org/10.1007/978-3-319-44039-2_21",
+      "pages": "306-320",
+      "slugs": [
+        "petar-jovanovic",
+        "oscar-romero"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "A Unified View of Data-Intensive Flows in Business Intelligence Systems: A Survey.",
+      "year": 2016,
+      "month": 0,
+      "day": 26,
+      "authors": "Petar Jovanovic, Oscar Romero, Alberto Abelló",
+      "venue": "Trans. Large Scale Data Knowl. Centered Syst.",
+      "url": "https://doi.org/10.1007/978-3-662-54037-4_3",
+      "pages": "66-107",
+      "slugs": [
+        "petar-jovanovic",
+        "oscar-romero"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "NOSQL Design for Analytical Workloads: Variability Matters.",
+      "year": 2016,
+      "month": 0,
+      "day": 26,
+      "authors": "Victor Herrero, Alberto Abelló, Oscar Romero",
+      "venue": "ER",
+      "url": "https://doi.org/10.1007/978-3-319-46397-1_4",
+      "pages": "50-64",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Towards Information Profiling: Data Lake Content Metadata Management.",
+      "year": 2016,
+      "month": 0,
+      "day": 24,
+      "authors": "Ayman Alserafi, Alberto Abelló, Oscar Romero, Toon Calders",
+      "venue": "ICDM Workshops",
+      "url": "https://doi.org/10.1109/ICDMW.2016.0033",
+      "pages": "178-185",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "DSS from an RE Perspective: A systematic mapping.",
+      "year": 2016,
+      "month": 0,
+      "day": 24,
+      "authors": "Stephany García, Oscar Romero, Ruth Raventós",
+      "venue": "J. Syst. Softw.",
+      "url": "https://doi.org/10.1016/j.jss.2016.03.046",
+      "pages": "488-507",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "GRAD: On Graph Database Modeling.",
+      "year": 2016,
+      "month": 0,
+      "day": 13,
+      "authors": "Amine Ghrab, Oscar Romero, Sabri Skhiri, Alejandro A. Vaisman, Esteban Zimányi",
+      "venue": "CoRR",
+      "url": "http://arxiv.org/abs/1602.00503",
+      "pages": "Unknown",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Towards Exploratory OLAP on Linked Data.",
+      "year": 2016,
+      "month": 0,
+      "day": 10,
+      "authors": "Stefano Rizzi, Enrico Gallinucci, Matteo Golfarelli, Alberto Abelló, Oscar Romero",
+      "venue": "SEBD",
+      "url": "db/conf/sebd/sebd2016.html#RizziGGAR16",
+      "pages": "86-93",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
     },
     {
       "title": "Towards Intelligent Data Analysis: The Metadata Challenge.",
@@ -545,11 +2371,886 @@
         "besim-bilalli"
       ],
       "primarySlug": "besim-bilalli"
+    },
+    {
+      "title": "QB2OLAP: Enabling OLAP on Statistical Linked Open Data.",
+      "year": 2016,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Lorena Etcheverry, Alejandro A. Vaisman, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "ICDE",
+      "url": "https://doi.org/10.1109/ICDE.2016.7498341",
+      "pages": "1346-1349",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Dimensional enrichment of statistical linked open data.",
+      "year": 2016,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Alejandro A. Vaisman, Oscar Romero, Lorena Etcheverry, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "J. Web Semant.",
+      "url": "https://doi.org/10.1016/j.websem.2016.07.003",
+      "pages": "22-51",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Supporting Data Integration Tasks with Semi-Automatic Ontology Construction.",
+      "year": 2015,
+      "month": 0,
+      "day": 29,
+      "authors": "Rizkallah Touma, Oscar Romero, Petar Jovanovic",
+      "venue": "DOLAP",
+      "url": "https://doi.org/10.1145/2811222.2811228",
+      "pages": "89-98",
+      "slugs": [
+        "petar-jovanovic",
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Quarry: Digging Up the Gems of Your Data Treasury.",
+      "year": 2015,
+      "month": 0,
+      "day": 29,
+      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Héctor Candón, Sergi Nadal",
+      "venue": "EDBT",
+      "url": "https://doi.org/10.5441/002/edbt.2015.55",
+      "pages": "549-552",
+      "slugs": [
+        "petar-jovanovic",
+        "sergi-nadal",
+        "oscar-romero"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "A Framework for Building OLAP Cubes on Graphs.",
+      "year": 2015,
+      "month": 0,
+      "day": 26,
+      "authors": "Amine Ghrab, Oscar Romero, Sabri Skhiri, Alejandro A. Vaisman, Esteban Zimányi",
+      "venue": "ADBIS",
+      "url": "https://doi.org/10.1007/978-3-319-23135-8_7",
+      "pages": "92-105",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Fusing Storage and Computing for the Domain of Business Intelligence and Analytics - Research Opportunities.",
+      "year": 2015,
+      "month": 0,
+      "day": 24,
+      "authors": "Anna Queralt, Jonathan Martí, Henning Baars, André Brinkmann, Toni Cortes",
+      "venue": "HICSS",
+      "url": "https://doi.org/10.1109/HICSS.2015.565",
+      "pages": "4752-4761",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Big Data Benchmark Compendium.",
+      "year": 2015,
+      "month": 0,
+      "day": 24,
+      "authors": "Todor Ivanov, Tilmann Rabl, Meikel Poess, Anna Queralt, John Poelman, Nicolás Poggi, Jeffrey Buell",
+      "venue": "TPCTC",
+      "url": "https://doi.org/10.1007/978-3-319-31409-9_9",
+      "pages": "135-155",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Tuning small analytics on Big Data: Data partitioning and secondary indexes in the Hadoop ecosystem.",
+      "year": 2015,
+      "month": 0,
+      "day": 23,
+      "authors": "Oscar Romero, Victor Herrero, Alberto Abelló, Jaume Ferrarons",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2014.09.005",
+      "pages": "336-356",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "An Approach for Alert Raising in Real-Time Data Warehouses.",
+      "year": 2015,
+      "month": 0,
+      "day": 20,
+      "authors": "Maximiliano Ariel López, Sergi Nadal, Mahfoud Djedaini, Patrick Marcel, Verónika Peralta, Pedro Furtado",
+      "venue": "EDA",
+      "url": "http://editions-rnti.fr/?inprocid=1002132",
+      "pages": "145-160",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "AuRUS: explaining the validation of UML/OCL conceptual schemas.",
+      "year": 2015,
+      "month": 0,
+      "day": 18,
+      "authors": "Guillem Rull, Carles Farré, Anna Queralt, Ernest Teniente, Toni Urpí",
+      "venue": "Softw. Syst. Model.",
+      "url": "https://doi.org/10.1007/s10270-013-0350-8",
+      "pages": "953-980",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Materializing Baseline Views for Deviation Detection Exploratory OLAP.",
+      "year": 2015,
+      "month": 0,
+      "day": 7,
+      "authors": "Pedro Furtado, Sergi Nadal, Verónika Peralta, Mahfoud Djedaini, Nicolas Labroche, Patrick Marcel",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-319-22729-0_19",
+      "pages": "243-254",
+      "slugs": [
+        "sergi-nadal"
+      ],
+      "primarySlug": "sergi-nadal"
+    },
+    {
+      "title": "Using Semantic Web Technologies for Exploratory OLAP: A Survey.",
+      "year": 2015,
+      "month": 0,
+      "day": 6,
+      "authors": "Alberto Abelló, Oscar Romero, Torben Bach Pedersen, Rafael Berlanga Llavori, Victoria Nebot, María José Aramburu Cabo, Alkis Simitsis",
+      "venue": "IEEE Trans. Knowl. Data Eng.",
+      "url": "https://doi.org/10.1109/TKDE.2014.2330822",
+      "pages": "571-588",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "On the Complexity of Requirements Engineering for Decision-Support Systems: The CID Case Study.",
+      "year": 2014,
+      "month": 0,
+      "day": 26,
+      "authors": "Ruth Raventós, Stephany García, Oscar Romero, Alberto Abelló, Jaume Viñas",
+      "venue": "eBISS",
+      "url": "https://doi.org/10.1007/978-3-319-17551-5_1",
+      "pages": "1-38",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Bijoux: Data Generator for Evaluating ETL Process Quality.",
+      "year": 2014,
+      "month": 0,
+      "day": 25,
+      "authors": "Emona Nakuçi, Vasileios Theodorou, Petar Jovanovic, Alberto Abelló",
+      "venue": "DOLAP",
+      "url": "https://doi.org/10.1145/2666158.2666183",
+      "pages": "23-32",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Engine independence for logical analytic flows.",
+      "year": 2014,
+      "month": 0,
+      "day": 24,
+      "authors": "Petar Jovanovic, Alkis Simitsis, Kevin Wilkinson",
+      "venue": "ICDE",
+      "url": "https://doi.org/10.1109/ICDE.2014.6816723",
+      "pages": "1060-1071",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "A requirement-driven approach to the design and evolution of data warehouses.",
+      "year": 2014,
+      "month": 0,
+      "day": 23,
+      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Daria Mayorova",
+      "venue": "Inf. Syst.",
+      "url": "https://doi.org/10.1016/j.is.2014.01.004",
+      "pages": "94-119",
+      "slugs": [
+        "petar-jovanovic",
+        "oscar-romero"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "BabbleFlow: a translator for analytic data flow programs.",
+      "year": 2014,
+      "month": 0,
+      "day": 6,
+      "authors": "Petar Jovanovic, Alkis Simitsis, Kevin Wilkinson",
+      "venue": "SIGMOD Conference",
+      "url": "https://doi.org/10.1145/2588555.2594534",
+      "pages": "713-716",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Towards Next Generation BI Systems: The Analytical Metadata Challenge.",
+      "year": 2014,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-319-10160-6_9",
+      "pages": "89-101",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "SM4AM: A Semantic Metamodel for Analytical Metadata.",
+      "year": 2014,
+      "month": 0,
+      "day": 6,
+      "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
+      "venue": "DOLAP",
+      "url": "https://doi.org/10.1145/2666158.2666182",
+      "pages": "57-66",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Specifying Artifact-Centric Business Process Models in UML.",
+      "year": 2014,
+      "month": 0,
+      "day": 3,
+      "authors": "Montserrat Estañol, Anna Queralt, Maria-Ribera Sancho, Ernest Teniente",
+      "venue": "BMSD",
+      "url": "https://doi.org/10.1007/978-3-319-20052-1_4",
+      "pages": "62-81",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Automated reasoning on UML conceptual schemas with derived information and queries.",
+      "year": 2013,
+      "month": 0,
+      "day": 27,
+      "authors": "Carles Farré, Anna Queralt, Guillem Rull, Ernest Teniente, Toni Urpí",
+      "venue": "Inf. Softw. Technol.",
+      "url": "https://doi.org/10.1016/j.infsof.2013.02.010",
+      "pages": "1529-1550",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Open Access Semantic Aware Business Intelligence.",
+      "year": 2013,
+      "month": 0,
+      "day": 26,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "eBISS",
+      "url": "https://doi.org/10.1007/978-3-319-05461-2_4",
+      "pages": "121-149",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Towards DaaS 2.0: Enriching Data Models.",
+      "year": 2013,
+      "month": 0,
+      "day": 24,
+      "authors": "Jonathan Martí, Daniel Gasull, Anna Queralt, Toni Cortes",
+      "venue": "SERVICES",
+      "url": "https://doi.org/10.1109/SERVICES.2013.59",
+      "pages": "349-355",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "xPAD: a platform for analytic data flows.",
+      "year": 2013,
+      "month": 0,
+      "day": 6,
+      "authors": "Alkis Simitsis, Kevin Wilkinson, Petar Jovanovic",
+      "venue": "SIGMOD Conference",
+      "url": "https://doi.org/10.1145/2463676.2465247",
+      "pages": "1109-1112",
+      "slugs": [
+        "petar-jovanovic"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "OCL-Lite: Finite reasoning on UML/OCL conceptual schemas.",
+      "year": 2012,
+      "month": 0,
+      "day": 29,
+      "authors": "Anna Queralt, Alessandro Artale, Diego Calvanese, Ernest Teniente",
+      "venue": "Data Knowl. Eng.",
+      "url": "https://doi.org/10.1016/j.datak.2011.09.004",
+      "pages": "1-22",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Integrating ETL Processes from Information Requirements.",
+      "year": 2012,
+      "month": 0,
+      "day": 23,
+      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-642-32584-7_6",
+      "pages": "65-80",
+      "slugs": [
+        "petar-jovanovic",
+        "oscar-romero"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "ORE: an iterative approach to the design and evolution of multi-dimensional schemas.",
+      "year": 2012,
+      "month": 0,
+      "day": 23,
+      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
+      "venue": "DOLAP",
+      "url": "https://doi.org/10.1145/2390045.2390047",
+      "pages": "1-8",
+      "slugs": [
+        "petar-jovanovic",
+        "oscar-romero"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Requirement-Driven Creation and Deployment of Multidimensional and ETL Designs.",
+      "year": 2012,
+      "month": 0,
+      "day": 23,
+      "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
+      "venue": "ER Workshops",
+      "url": "https://doi.org/10.1007/978-3-642-33999-8_47",
+      "pages": "391-395",
+      "slugs": [
+        "petar-jovanovic",
+        "oscar-romero"
+      ],
+      "primarySlug": "petar-jovanovic"
+    },
+    {
+      "title": "Ontology driven search of compound IDs.",
+      "year": 2012,
+      "month": 0,
+      "day": 23,
+      "authors": "Alberto Abelló, Oscar Romero",
+      "venue": "Knowl. Inf. Syst.",
+      "url": "https://doi.org/10.1007/s10115-011-0418-0",
+      "pages": "191-216",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Artifact-Centric Business Process Models in UML.",
+      "year": 2012,
+      "month": 0,
+      "day": 21,
+      "authors": "Montserrat Estañol, Anna Queralt, Maria-Ribera Sancho, Ernest Teniente",
+      "venue": "Business Process Management Workshops",
+      "url": "https://doi.org/10.1007/978-3-642-36285-9_34",
+      "pages": "292-303",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "OCL-Lite: A Decidable (Yet Expressive) Fragment of OCL.",
+      "year": 2012,
+      "month": 0,
+      "day": 10,
+      "authors": "Anna Queralt, Alessandro Artale, Diego Calvanese, Ernest Teniente",
+      "venue": "Description Logics",
+      "url": "https://ceur-ws.org/Vol-846/paper_55.pdf",
+      "pages": "Unknown",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Verification and Validation of UML Conceptual Schemas with OCL Constraints.",
+      "year": 2012,
+      "month": 0,
+      "day": 6,
+      "authors": "Anna Queralt, Ernest Teniente",
+      "venue": "ACM Trans. Softw. Eng. Methodol.",
+      "url": "https://doi.org/10.1145/2089116.2089123",
+      "pages": "13:1-13:41",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "GEM: Requirement-Driven Generation of ETL and Multidimensional Conceptual Designs.",
+      "year": 2011,
+      "month": 0,
+      "day": 23,
+      "authors": "Oscar Romero, Alkis Simitsis, Alberto Abelló",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-642-23544-3_7",
+      "pages": "80-95",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Describing Analytical Sessions Using a Multidimensional Algebra.",
+      "year": 2011,
+      "month": 0,
+      "day": 23,
+      "authors": "Oscar Romero, Patrick Marcel, Alberto Abelló, Verónika Peralta, Ladjel Bellatreche",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-642-23544-3_17",
+      "pages": "224-239",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Building cubes with MapReduce.",
+      "year": 2011,
+      "month": 0,
+      "day": 23,
+      "authors": "Alberto Abelló, Jaume Ferrarons, Oscar Romero",
+      "venue": "DOLAP",
+      "url": "https://doi.org/10.1145/2064676.2064680",
+      "pages": "17-24",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Service-Oriented Business Intelligence.",
+      "year": 2011,
+      "month": 0,
+      "day": 23,
+      "authors": "Alberto Abelló, Oscar Romero",
+      "venue": "eBISS",
+      "url": "https://doi.org/10.1007/978-3-642-27358-2_8",
+      "pages": "156-185",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "A Comprehensive Framework on Multidimensional Modeling.",
+      "year": 2011,
+      "month": 0,
+      "day": 23,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "ER Workshops",
+      "url": "https://doi.org/10.1007/978-3-642-24574-9_14",
+      "pages": "108-117",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Data-Driven Multidimensional Design for OLAP.",
+      "year": 2011,
+      "month": 0,
+      "day": 23,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "SSDBM",
+      "url": "https://doi.org/10.1007/978-3-642-22351-8_51",
+      "pages": "594-595",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "A framework for multidimensional design of data warehouses from ontologies.",
+      "year": 2010,
+      "month": 0,
+      "day": 28,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "Data Knowl. Eng.",
+      "url": "https://doi.org/10.1016/j.datak.2010.07.007",
+      "pages": "1138-1157",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "AuRUS: Automated Reasoning on UML/OCL Schemas.",
+      "year": 2010,
+      "month": 0,
+      "day": 27,
+      "authors": "Anna Queralt, Guillem Rull, Ernest Teniente, Carles Farré, Toni Urpí",
+      "venue": "ER",
+      "url": "https://doi.org/10.1007/978-3-642-16373-9_32",
+      "pages": "438-444",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Using ontologies to discover fact IDs.",
+      "year": 2010,
+      "month": 0,
+      "day": 23,
+      "authors": "Alberto Abelló, Oscar Romero",
+      "venue": "DOLAP",
+      "url": "https://doi.org/10.1145/1871940.1871944",
+      "pages": "3-10",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Automatic validation of requirements to support multidimensional design.",
+      "year": 2010,
+      "month": 0,
+      "day": 23,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "Data Knowl. Eng.",
+      "url": "https://doi.org/10.1016/j.datak.2010.03.006",
+      "pages": "917-942",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Discovering functional dependencies for multidimensional design.",
+      "year": 2009,
+      "month": 0,
+      "day": 23,
+      "authors": "Oscar Romero, Diego Calvanese, Alberto Abelló, Mariano Rodriguez-Muro",
+      "venue": "DOLAP",
+      "url": "https://doi.org/10.1145/1651291.1651293",
+      "pages": "1-8",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "A Survey of Multidimensional Modeling Methodologies.",
+      "year": 2009,
+      "month": 0,
+      "day": 23,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "Int. J. Data Warehous. Min.",
+      "url": "https://doi.org/10.4018/jdwm.2009040101",
+      "pages": "1-23",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Reasoning on UML Conceptual Schemas with Operations.",
+      "year": 2009,
+      "month": 0,
+      "day": 23,
+      "authors": "Anna Queralt, Ernest Teniente",
+      "venue": "CAiSE",
+      "url": "https://doi.org/10.1007/978-3-642-02144-2_9",
+      "pages": "47-62",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Decidable Reasoning in UML Schemas with Constraints.",
+      "year": 2009,
+      "month": 0,
+      "day": 18,
+      "authors": "Anna Queralt, Ernest Teniente",
+      "venue": "JISBD",
+      "url": "db/conf/jisbd/jisbd2009.html#QueraltT09",
+      "pages": "354-254",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "MDBE: Automatic Multidimensional Modeling.",
+      "year": 2008,
+      "month": 0,
+      "day": 25,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "ER",
+      "url": "https://doi.org/10.1007/978-3-540-87877-3_48",
+      "pages": "534-535",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Decidable Reasoning in UML Schemas with Constraints.",
+      "year": 2008,
+      "month": 0,
+      "day": 23,
+      "authors": "Anna Queralt, Ernest Teniente",
+      "venue": "CAiSE",
+      "url": "https://doi.org/10.1007/978-3-540-69534-9_23",
+      "pages": "281-295",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "A platform independent model for the electronic marketplace domain.",
+      "year": 2008,
+      "month": 0,
+      "day": 18,
+      "authors": "Anna Queralt, Ernest Teniente",
+      "venue": "Softw. Syst. Model.",
+      "url": "https://doi.org/10.1007/s10270-007-0047-y",
+      "pages": "219-235",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Validation of UML Conceptual Schemas with Operations.",
+      "year": 2008,
+      "month": 0,
+      "day": 10,
+      "authors": "Anna Queralt, Ernest Teniente",
+      "venue": "CAiSE Forum",
+      "url": "https://ceur-ws.org/Vol-344/paper26.pdf",
+      "pages": "101-104",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Drawing Preconditions of Operation Contracts from Conceptual Schemas.",
+      "year": 2008,
+      "month": 0,
+      "day": 2,
+      "authors": "Dolors Costal, Cristina Gómez, Anna Queralt, Ernest Teniente",
+      "venue": "CAiSE",
+      "url": "https://doi.org/10.1007/978-3-540-69534-9_22",
+      "pages": "266-280",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Improving the definition of general constraints in UML.",
+      "year": 2008,
+      "month": 0,
+      "day": 2,
+      "authors": "Dolors Costal, Cristina Gómez, Anna Queralt, Ruth Raventós, Ernest Teniente",
+      "venue": "Softw. Syst. Model.",
+      "url": "https://doi.org/10.1007/s10270-007-0078-4",
+      "pages": "469-486",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Automating multidimensional design from ontologies.",
+      "year": 2007,
+      "month": 0,
+      "day": 23,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "DOLAP",
+      "url": "https://doi.org/10.1145/1317331.1317333",
+      "pages": "1-8",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "On the Need of a Reference Algebra for OLAP.",
+      "year": 2007,
+      "month": 0,
+      "day": 21,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/978-3-540-74553-2_10",
+      "pages": "99-110",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Generating Multidimensional Schemas from the Semantic Web.",
+      "year": 2007,
+      "month": 0,
+      "day": 10,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "CAiSE Forum",
+      "url": "https://ceur-ws.org/Vol-247/FORUM_18.pdf",
+      "pages": "Unknown",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "MDBE: Una Herramienta Automática para el Modelado Multidimensional.",
+      "year": 2007,
+      "month": 0,
+      "day": 10,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "JISBD",
+      "url": "db/conf/jisbd/jisbd2007.html#RomeroA07",
+      "pages": "387-388",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Reasoning on UML Class Diagrams with OCL Constraints.",
+      "year": 2006,
+      "month": 0,
+      "day": 25,
+      "authors": "Anna Queralt, Ernest Teniente",
+      "venue": "ER",
+      "url": "https://doi.org/10.1007/11901181_37",
+      "pages": "497-512",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Multidimensional Design by Examples.",
+      "year": 2006,
+      "month": 0,
+      "day": 21,
+      "authors": "Oscar Romero, Alberto Abelló",
+      "venue": "DaWaK",
+      "url": "https://doi.org/10.1007/11823728_9",
+      "pages": "85-94",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "Specifying the Semantics of Operation Contracts in Conceptual Modeling.",
+      "year": 2006,
+      "month": 0,
+      "day": 16,
+      "authors": "Anna Queralt, Ernest Teniente",
+      "venue": "J. Data Semant.",
+      "url": "https://doi.org/10.1007/11890591_2",
+      "pages": "33-56",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Facilitating the Definition of General Constraints in UML.",
+      "year": 2006,
+      "month": 0,
+      "day": 2,
+      "authors": "Dolors Costal, Cristina Gómez, Anna Queralt, Ruth Raventós, Ernest Teniente",
+      "venue": "MoDELS",
+      "url": "https://doi.org/10.1007/11880240_19",
+      "pages": "260-274",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
+    },
+    {
+      "title": "Improving automatic SQL translation for ROLAP tools.",
+      "year": 2005,
+      "month": 0,
+      "day": 10,
+      "authors": "Oscar Romero Moral, Alberto Abelló",
+      "venue": "JISBD",
+      "url": "db/conf/jisbd/jisbd2005.html#MoralG05",
+      "pages": "123-130",
+      "slugs": [
+        "oscar-romero"
+      ],
+      "primarySlug": "oscar-romero"
+    },
+    {
+      "title": "On the Semantics of Operation Contracts in Conceptual Modeling.",
+      "year": 2005,
+      "month": 0,
+      "day": 10,
+      "authors": "Anna Queralt, Ernest Teniente",
+      "venue": "CAiSE Short Paper Proceedings",
+      "url": "https://ceur-ws.org/Vol-161/FORUM_25.pdf",
+      "pages": "Unknown",
+      "slugs": [
+        "anna-queralt"
+      ],
+      "primarySlug": "anna-queralt"
     }
   ],
   "metadata": {
-    "generatedAt": "2026-08-01T04:06:06.105Z",
+    "generatedAt": "2026-09-01T03:05:50.625Z",
     "totalAuthors": 14,
-    "totalPublications": 39
+    "totalPublications": 225
   }
 }
