@@ -1,9 +1,9 @@
 {
   "publications": [],
   "metadata": {
-    "lastUpdated": "2026-09-01T03:05:47.472Z",
+    "lastUpdated": "2026-10-01T03:07:49.526Z",
     "personID": "319/0064",
     "count": 0,
-    "error": "network timeout at: https://dblp.org/pid/319/0064.xml"
+    "error": "request to https://dblp.org/pid/319/0064.xml failed, reason: read ECONNRESET"
   }
 }

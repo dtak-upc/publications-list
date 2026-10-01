@@ -1,9 +1,9 @@
 {
   "publications": [],
   "metadata": {
-    "lastUpdated": "2026-09-01T03:05:50.601Z",
+    "lastUpdated": "2026-10-01T03:07:51.130Z",
     "personID": "40/3898",
     "count": 0,
-    "error": "HTTP 503: Service Unavailable"
+    "error": "request to https://dblp.org/pid/40/3898.xml failed, reason: read ECONNRESET"
   }
 }
