@@ -1,9 +1,9 @@
 {
   "publications": [],
   "metadata": {
-    "lastUpdated": "2026-11-01T03:02:34.991Z",
+    "lastUpdated": "2026-12-01T03:03:03.090Z",
     "personID": "245/2778",
     "count": 0,
-    "error": "HTTP 429: Too Many Requests"
+    "error": "Attribute style redefined"
   }
 }
