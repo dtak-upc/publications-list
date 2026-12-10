@@ -22,7 +22,9 @@ document.addEventListener("DOMContentLoaded", () => {
         "uchechukwu-njoku": "uchechukwu.fortune.njoku@upc.edu",
         "yeasmin-ara": "yeasmin.ara.akter@upc.edu",
         "jose-norberto-mazon-1": "jose.norberto.mazon@upc.edu",
-        "albert-martin": "albert.martin.g@upc.edu"
+        "albert-martin": "albert.martin.g@upc.edu",
+        "alex-barcelo": "alex.barcelo@upc.edu",
+        "adria-aumatell": "adria.aumatell@upc.edu"
     };
 
     let itemsPerPage = 10;

@@ -26,3 +26,7 @@ Thumbs.db
 *.log
 logs/
 
+dblp-browser-profile
+*.pyc
+dblp-data
+publications

@@ -1,41 +1,89 @@
-name: Update Publications
+
+name: DBLP XML Scraper
 
 on:
-  schedule:
-    - cron: '0 3 1 * *'  # 1st of every month at 3 AM UTC
   workflow_dispatch:
-  push:
-    branches: [ main ]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
 
 jobs:
-  update:
+  scrape-and-publish:
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 30
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
-    - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install Node.js dependencies
+        run: npm ci
+
+      - name: Install Chromium and Linux dependencies
+        run: npx playwright install --with-deps chromium
+
+      - name: Install Xvfb
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb
+
+      - name: Run DBLP scraper
+        run: xvfb-run -a node ./scripts/dblp_scrapper.js
+
+      - name: Verify XML files exist
+        run: |
+          set -eu
+          test -n "$(find dblp-data -maxdepth 1 -type f -name '*.xml' -print -quit)"
+          ls -lh publications/*.xml
       
-    - uses: actions/setup-node@v4
-      with:
-        node-version: '20'
-        
-    - run: mkdir -p data
-    - run: npm install
-    - run: npm run fetch
+      - name: Create JSON files
+        run: npm run fetch
       
-    - name: Check changes
-      id: changes
-      run: |
-        if [ -n "$(git status --porcelain)" ]; then
-          echo "changed=true" >> $GITHUB_OUTPUT
-        else
-          echo "changed=false" >> $GITHUB_OUTPUT
-        fi
-        
-    - name: Commit changes
-      if: steps.changes.outputs.changed == 'true'
-      run: |
-        git config --local user.email "action@github.com"
-        git config --local user.name "GitHub Action"
-        git add data/
-        git commit -m "📚 Update publications - $(date +'%Y-%m-%d')"
-        git push
+      - name: Prepare GitHub Pages site
+        run: |
+          mkdir -p site
+          cp data/*.json site/
+
+          # Generate a homepage listing the XML files.
+          {
+            echo '<!doctype html>'
+            echo '<html lang="en">'
+            echo '<head><meta charset="utf-8"><title>DBLP XML files</title></head>'
+            echo '<body><h1>DBLP XML files</h1><ul>'
+
+            for file in site/*.json; do
+              [ -f "$file" ] || continue
+              name=$(basename "$file")
+              printf '<li><a href="%s">%s</a></li>\n' "$name" "$name"
+            done
+
+            echo '</ul></body></html>'
+          } > site/index.html
+
+          echo "Files prepared for publication:"
+          find site -maxdepth 1 -type f -print
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -4,11 +4,17 @@
   "description": "DBLP Publications Fetcher for Research Group",
   "main": "scripts/fetch-publications.js",
   "scripts": {
+    "scrap": "node scripts/scrap-publications",
     "fetch": "node scripts/fetch-publications.js"
   },
   "dependencies": {
-    "xmldom": "^0.6.0",
-    "node-fetch": "^2.6.7"
+    "fast-xml-parser": "^5.11.2",
+    "iconv-lite": "^0.7.3",
+    "n3": "^2.13.12",
+    "node-fetch": "^2.6.7",
+    "playwright": "^1.64.1",
+    "sax": "^1.6.1",
+    "xmldom": "^0.6.0"
   },
   "keywords": [
     "dblp",

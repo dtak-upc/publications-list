@@ -2,6 +2,7 @@ const fs = require('fs');
 const fetch = require('node-fetch');
 const { DOMParser } = require('xmldom');
 const path = require('path');
+const fsprom = require('node:fs/promises');
 
 // Load configuration
 const configPath = path.join(__dirname, '..', 'config.json');
@@ -25,25 +26,15 @@ function getPersonNameVariations(personKey) {
 }
 
 // Function to fetch XML data from DBLP
-async function fetchXML(url) {
-    console.log(`Fetching: ${url}`);
-    try {
-        const response = await fetch(url, {
-            headers: {
-                'User-Agent': 'GitHub-Action-Publications-Fetcher/1.0'
-            },
-            timeout: 30000
-        });
-        
-        if (!response.ok) {
-            throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-        }
-        
-        return await response.text();
-    } catch (error) {
-        console.error(`Failed to fetch ${url}:`, error.message);
-        throw error;
-    }
+async function readXML(personID) {
+    const safeID = personID.replace(/\//g, "_")
+    const filePath = path.join(
+        __dirname,
+        '../publications',
+        `${safeID}.xml`
+    );
+
+    return await fsprom.readFile(filePath, 'utf8');
 }
 
 // Function to parse publications from XML
@@ -129,8 +120,9 @@ async function fetchAllPublications() {
         try {
             console.log(`\n📚 Processing ${personKey} (${personID})...`);
             
-            const url = `https://dblp.org/pid/${personID}.xml`;
-            const xmlData = await fetchXML(url);
+            //const url = `https://dblp.org/pid/${personID}.xml`;
+            const xmlData = await readXML(personID)
+            console.log(xmlData)
             const minYear = yearDictionary[personKey] || 2000;
 
             let publications = parsePublications(xmlData, minYear);
@@ -319,7 +311,7 @@ module.exports = {
     saveData,
     getPersonNameVariations,
     parsePublications,
-    fetchXML,
+    readXML,
     personDictionary,
     yearDictionary
 };

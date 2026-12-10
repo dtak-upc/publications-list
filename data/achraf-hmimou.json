@@ -1,9 +1,43 @@
 {
-  "publications": [],
+  "publications": [
+    {
+      "title": "Implicit to Explicit: A Pipeline for Inter-Policy Conflict Detection in Data Ecosystems Governance.",
+      "year": 2026,
+      "month": 0,
+      "day": 27,
+      "authors": "Achraf Hmimou, Petar Jovanovic, Oscar Romero",
+      "venue": "ICDEW",
+      "url": "https://doi.org/10.1109/ICDEW71238.2026.00025",
+      "pages": "197-203",
+      "slug": "achraf-hmimou"
+    },
+    {
+      "title": "Operationalizing and Automating Data Validation in Data Spaces.",
+      "year": 2026,
+      "month": null,
+      "day": 18,
+      "authors": "Achraf Hmimou, Petar Jovanovic, Sergi Nadal, Oscar Romero, Anna Queralt",
+      "venue": "Data Sci. Eng.",
+      "url": "https://doi.org/10.1007/s41019-025-00317-7",
+      "pages": "303-323",
+      "slug": "achraf-hmimou"
+    },
+    {
+      "title": "HealthMesh: An Architectural Framework for Federated Healthcare Data Management.",
+      "year": 2024,
+      "month": 0,
+      "day": 3,
+      "authors": "Aniol Bisquert, Achraf Hmimou, Josep Lluis Berral, Alberto Gutierrez-Torre, Oscar Romero",
+      "venue": "DOLAP",
+      "url": "https://ceur-ws.org/Vol-3653/paper5.pdf",
+      "pages": "45-54",
+      "slug": "achraf-hmimou"
+    }
+  ],
   "metadata": {
-    "lastUpdated": "2026-10-27T06:56:07.923Z",
+    "lastUpdated": "2026-11-13T18:08:21.674Z",
     "personID": "371/7479",
-    "count": 0,
-    "error": "Attribute style redefined"
+    "minYear": 2000,
+    "count": 3
   }
 }
