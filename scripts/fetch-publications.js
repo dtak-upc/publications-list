@@ -315,6 +315,12 @@ async function saveData() {
                 totalPublications: allPublications.length
             }
         };
+
+                // Ensure data directory exists
+        if (!fs.existsSync('static')) {
+            fs.mkdirSync('static', { recursive: true });
+        }
+        
         fs.writeFileSync('static/publications.json', JSON.stringify(allData, null, 2));
         console.log(`   ✓ Saved data/all-publications.json (${allPublications.length} publications total)`);
         
