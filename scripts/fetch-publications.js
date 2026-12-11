@@ -256,6 +256,7 @@ function generateMarkdownFromJson(publications) {
     pubs.sort((a, b) => Number(b.year) - Number(a.year));
 
     let markdown = "";
+    markdown += "---\nlayout: default\ntitle: Publications\n---\n\n";
 
     for (const pub of pubs) {
         const title = pub.title || "Untitled";

@@ -56,6 +56,7 @@ function generateMarkdownFromJson(publications) {
     }
 
     let markdown = "";
+    markdown += "---\nlayout: default\ntitle: Projects\n---\n\n";
 
     for (const pub of publications) {
         const title = fixApostrof(pub.Title || "Untitled");
