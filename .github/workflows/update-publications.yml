@@ -98,11 +98,18 @@ jobs:
           echo "Files prepared for publication:"
           find site -maxdepth 1 -type f -print
 
+    # Actually render Markdown using Jekyll.
+      - name: Build Jekyll site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./site
+          destination: ./_site
 
+      # Upload the rendered HTML, CSS and JSON files.
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: ./_site
 
       - name: Deploy to GitHub Pages
         id: deployment
