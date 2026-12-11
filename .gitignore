@@ -30,3 +30,4 @@ dblp-browser-profile
 *.pyc
 dblp-data
 publications
+static

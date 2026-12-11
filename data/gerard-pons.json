@@ -3,7 +3,6 @@
     {
       "title": "Improving continual knowledge graph embedding via informed initialization.",
       "year": 2026,
-      "month": 0,
       "day": 25,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "Neurocomputing",
@@ -14,7 +13,6 @@
     {
       "title": "A Framework for Continual Knowledge Graph Embedding.",
       "year": 2026,
-      "month": 0,
       "day": 22,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "WWW (Companion Volume)",
@@ -25,7 +23,6 @@
     {
       "title": "Capturing and anticipating user intents in data analytics via knowledge graphs.",
       "year": 2026,
-      "month": 0,
       "day": 9,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "Knowl. Based Syst.",
@@ -36,7 +33,7 @@
     {
       "title": "Revisiting Catastrophic Forgetting in Continual Knowledge Graph Embedding.",
       "year": 2026,
-      "month": null,
+      "month": "April",
       "day": 18,
       "authors": "Gerard Pons, Carlos Escolano, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
@@ -47,7 +44,6 @@
     {
       "title": "On the use of trajectory data for tackling data scarcity.",
       "year": 2025,
-      "month": 0,
       "day": 14,
       "authors": "Gerard Pons, Besim Bilalli, Alberto Abelló, Santiago Blanco Sánchez",
       "venue": "Inf. Syst.",
@@ -58,7 +54,6 @@
     {
       "title": "Towards Continuous Experiment-Driven MLOps.",
       "year": 2025,
-      "month": 0,
       "day": 5,
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CAIN",
@@ -69,7 +64,7 @@
     {
       "title": "Towards Continuous Experiment-driven MLOps.",
       "year": 2025,
-      "month": null,
+      "month": "March",
       "day": 11,
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
@@ -80,7 +75,7 @@
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
       "year": 2025,
-      "month": null,
+      "month": "May",
       "day": 20,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
@@ -91,7 +86,7 @@
     {
       "title": "Improving Continual Learning of Knowledge Graph Embeddings via Informed Initialization.",
       "year": 2025,
-      "month": null,
+      "month": "November",
       "day": 9,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
@@ -102,7 +97,6 @@
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
       "year": 2024,
-      "month": 0,
       "day": 22,
       "authors": "Gerard Pons Recasens, Besim Bilalli, Anna Queralt",
       "venue": "ISWC (1)",
@@ -113,7 +107,6 @@
     {
       "title": "Capturing Analytical Intents from Text.",
       "year": 2024,
-      "month": 0,
       "day": 14,
       "authors": "Gerard Pons, Miona Dimic, Besim Bilalli",
       "venue": "ADBIS (Short Papers)",
@@ -124,7 +117,6 @@
     {
       "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
       "year": 2024,
-      "month": 0,
       "day": 11,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
@@ -135,7 +127,6 @@
     {
       "title": "Learning fishing information from AIS data.",
       "year": 2022,
-      "month": 0,
       "day": 11,
       "authors": "Gerard Pons Recasens, Besim Bilalli, Alberto Abelló, Santiago Blanco Sánchez",
       "venue": "HANIMOB@SIGSPATIAL",
@@ -145,7 +136,7 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-11-13T18:08:29.864Z",
+    "lastUpdated": "2026-12-11T13:31:08.465Z",
     "personID": "12/9794-1",
     "minYear": 2000,
     "count": 13

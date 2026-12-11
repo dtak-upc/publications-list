@@ -3,7 +3,7 @@
     {
       "title": "Freyja: Efficient Join Discovery in Data Lakes.",
       "year": 2026,
-      "month": null,
+      "month": "April",
       "day": 25,
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "IEEE Trans. Knowl. Data Eng.",
@@ -12,9 +12,19 @@
       "slug": "marc-maynou"
     },
     {
+      "title": "DIADA: Automatic Data Composition in Data Lakes.",
+      "year": 2026,
+      "month": "October",
+      "day": 14,
+      "authors": "Marc Maynou, Albert Martin, Sergi Nadal, Anna Queralt, Oscar Romero",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2610.01646",
+      "pages": "Unknown",
+      "slug": "marc-maynou"
+    },
+    {
       "title": "Supporting Data Discovery Tasks at Scale with FREYJA.",
       "year": 2025,
-      "month": 0,
       "day": 10,
       "authors": "Marc Maynou, Sergi Nadal",
       "venue": "EDBT",
@@ -25,7 +35,6 @@
     {
       "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
       "year": 2024,
-      "month": 0,
       "day": 15,
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "CoRR",
@@ -36,7 +45,6 @@
     {
       "title": "Discovery of Semantic Non-Syntactic Joins.",
       "year": 2024,
-      "month": 0,
       "day": 2,
       "authors": "Marc Maynou, Sergi Nadal",
       "venue": "DOLAP",
@@ -47,7 +55,7 @@
     {
       "title": "Generating valid test data through data cloning.",
       "year": 2023,
-      "month": null,
+      "month": "July",
       "day": 6,
       "authors": "Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal",
       "venue": "Future Gener. Comput. Syst.",
@@ -57,9 +65,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-11-13T18:08:30.874Z",
+    "lastUpdated": "2026-12-11T13:31:09.479Z",
     "personID": "347/1146",
     "minYear": 2000,
-    "count": 5
+    "count": 6
   }
 }

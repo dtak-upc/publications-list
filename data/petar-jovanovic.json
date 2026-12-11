@@ -3,7 +3,6 @@
     {
       "title": "Implicit to Explicit: A Pipeline for Inter-Policy Conflict Detection in Data Ecosystems Governance.",
       "year": 2026,
-      "month": 0,
       "day": 27,
       "authors": "Achraf Hmimou, Petar Jovanovic, Oscar Romero",
       "venue": "ICDEW",
@@ -14,7 +13,7 @@
     {
       "title": "Operationalizing and Automating Data Validation in Data Spaces.",
       "year": 2026,
-      "month": null,
+      "month": "June",
       "day": 18,
       "authors": "Achraf Hmimou, Petar Jovanovic, Sergi Nadal, Oscar Romero, Anna Queralt",
       "venue": "Data Sci. Eng.",
@@ -25,7 +24,6 @@
     {
       "title": "Evaluating Quality of Disparate Data Sources: A Discord-Driven Approach.",
       "year": 2025,
-      "month": 0,
       "day": 15,
       "authors": "Yeasmin Ara Akter, Alberto Abelló, Petar Jovanovic, Tomer Sagi, Katja Hose",
       "venue": "ADBIS",
@@ -36,7 +34,6 @@
     {
       "title": "Web API Change-Proneness Prediction.",
       "year": 2024,
-      "month": 0,
       "day": 30,
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "SANER",
@@ -47,7 +44,6 @@
     {
       "title": "There is no Data Science without Data Governance: a Proposal Based on Knowledge Graphs.",
       "year": 2024,
-      "month": 0,
       "day": 2,
       "authors": "Besim Bilalli, Petar Jovanovic, Sergi Nadal, Anna Queralt, Oscar Romero",
       "venue": "DOLAP",
@@ -58,7 +54,7 @@
     {
       "title": "Web API evolution patterns: A usage-driven approach.",
       "year": 2023,
-      "month": null,
+      "month": "April",
       "day": 13,
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "J. Syst. Softw.",
@@ -69,7 +65,6 @@
     {
       "title": "Operationalizing and automating Data Governance.",
       "year": 2022,
-      "month": 0,
       "day": 26,
       "authors": "Sergi Nadal, Petar Jovanovic, Besim Bilalli, Oscar Romero",
       "venue": "J. Big Data",
@@ -80,7 +75,6 @@
     {
       "title": "Quarry: A User-centered Big Data Integration Platform.",
       "year": 2021,
-      "month": 0,
       "day": 26,
       "authors": "Petar Jovanovic, Sergi Nadal, Oscar Romero, Alberto Abelló, Besim Bilalli",
       "venue": "Inf. Syst. Frontiers",
@@ -91,7 +85,6 @@
     {
       "title": "PatternLens: Inferring evolutive patterns from web API usage logs.",
       "year": 2021,
-      "month": 0,
       "day": 2,
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "CAiSE Forum",
@@ -102,7 +95,6 @@
     {
       "title": "Improving Web API Usage Logging.",
       "year": 2021,
-      "month": 0,
       "day": 2,
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "RCIS",
@@ -113,7 +105,6 @@
     {
       "title": "Improving Web API Usage Logging.",
       "year": 2021,
-      "month": 0,
       "day": 1,
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "CoRR",
@@ -124,7 +115,6 @@
     {
       "title": "A Data-Driven Approach to Measure the Usability of Web APIs.",
       "year": 2020,
-      "month": 0,
       "day": 21,
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "SEAA",
@@ -135,7 +125,6 @@
     {
       "title": "Classification of Changes in API Evolution.",
       "year": 2019,
-      "month": 0,
       "day": 21,
       "authors": "Rediana Koçi, Xavier Franch, Petar Jovanovic, Alberto Abelló",
       "venue": "EDOC",
@@ -146,7 +135,6 @@
     {
       "title": "Mapreduce performance model for Hadoop 2.x.",
       "year": 2019,
-      "month": 0,
       "day": 4,
       "authors": "Daria Glushkova, Petar Jovanovic, Alberto Abelló",
       "venue": "Inf. Syst.",
@@ -157,7 +145,6 @@
     {
       "title": "Intermediate Results Materialization Selection and Format for Data-Intensive Flows.",
       "year": 2018,
-      "month": 0,
       "day": 30,
       "authors": "Rana Faisal Munir, Sergi Nadal, Oscar Romero, Alberto Abelló, Petar Jovanovic, Maik Thiele, Wolfgang Lehner",
       "venue": "Fundam. Informaticae",
@@ -168,7 +155,6 @@
     {
       "title": "Towards Automated Data Integration in Software Analytics.",
       "year": 2018,
-      "month": 0,
       "day": 19,
       "authors": "Silverio Martínez-Fernández, Petar Jovanovic, Xavier Franch, Andreas Jedlitschka",
       "venue": "BIRTE",
@@ -179,7 +165,6 @@
     {
       "title": "Towards Automated Data Integration in Software Analytics.",
       "year": 2018,
-      "month": 0,
       "day": 1,
       "authors": "Silverio Martínez-Fernández, Petar Jovanovic, Xavier Franch, Andreas Jedlitschka",
       "venue": "CoRR",
@@ -190,7 +175,6 @@
     {
       "title": "Data generator for evaluating ETL process quality.",
       "year": 2017,
-      "month": 0,
       "day": 25,
       "authors": "Vasileios Theodorou, Petar Jovanovic, Alberto Abelló, Emona Nakuçi",
       "venue": "Inf. Syst.",
@@ -201,7 +185,6 @@
     {
       "title": "MapReduce Performance Models for Hadoop 2.x.",
       "year": 2017,
-      "month": 0,
       "day": 10,
       "authors": "Daria Glushkova, Petar Jovanovic, Alberto Abelló",
       "venue": "EDBT/ICDT Workshops",
@@ -212,7 +195,6 @@
     {
       "title": "Incremental Consolidation of Data-Intensive Multi-Flows.",
       "year": 2016,
-      "month": 0,
       "day": 29,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "IEEE Trans. Knowl. Data Eng.",
@@ -223,7 +205,6 @@
     {
       "title": "H-WorD: Supporting Job Scheduling in Hadoop with Workload-Driven Data Redistribution.",
       "year": 2016,
-      "month": 0,
       "day": 26,
       "authors": "Petar Jovanovic, Oscar Romero, Toon Calders, Alberto Abelló",
       "venue": "ADBIS",
@@ -234,7 +215,6 @@
     {
       "title": "A Unified View of Data-Intensive Flows in Business Intelligence Systems: A Survey.",
       "year": 2016,
-      "month": 0,
       "day": 26,
       "authors": "Petar Jovanovic, Oscar Romero, Alberto Abelló",
       "venue": "Trans. Large Scale Data Knowl. Centered Syst.",
@@ -245,7 +225,6 @@
     {
       "title": "Supporting Data Integration Tasks with Semi-Automatic Ontology Construction.",
       "year": 2015,
-      "month": 0,
       "day": 29,
       "authors": "Rizkallah Touma, Oscar Romero, Petar Jovanovic",
       "venue": "DOLAP",
@@ -256,7 +235,6 @@
     {
       "title": "Quarry: Digging Up the Gems of Your Data Treasury.",
       "year": 2015,
-      "month": 0,
       "day": 29,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Héctor Candón, Sergi Nadal",
       "venue": "EDBT",
@@ -267,7 +245,6 @@
     {
       "title": "Bijoux: Data Generator for Evaluating ETL Process Quality.",
       "year": 2014,
-      "month": 0,
       "day": 25,
       "authors": "Emona Nakuçi, Vasileios Theodorou, Petar Jovanovic, Alberto Abelló",
       "venue": "DOLAP",
@@ -278,7 +255,6 @@
     {
       "title": "Engine independence for logical analytic flows.",
       "year": 2014,
-      "month": 0,
       "day": 24,
       "authors": "Petar Jovanovic, Alkis Simitsis, Kevin Wilkinson",
       "venue": "ICDE",
@@ -289,7 +265,6 @@
     {
       "title": "A requirement-driven approach to the design and evolution of data warehouses.",
       "year": 2014,
-      "month": 0,
       "day": 23,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Daria Mayorova",
       "venue": "Inf. Syst.",
@@ -300,7 +275,6 @@
     {
       "title": "BabbleFlow: a translator for analytic data flow programs.",
       "year": 2014,
-      "month": 0,
       "day": 6,
       "authors": "Petar Jovanovic, Alkis Simitsis, Kevin Wilkinson",
       "venue": "SIGMOD Conference",
@@ -311,7 +285,6 @@
     {
       "title": "xPAD: a platform for analytic data flows.",
       "year": 2013,
-      "month": 0,
       "day": 6,
       "authors": "Alkis Simitsis, Kevin Wilkinson, Petar Jovanovic",
       "venue": "SIGMOD Conference",
@@ -322,7 +295,6 @@
     {
       "title": "Integrating ETL Processes from Information Requirements.",
       "year": 2012,
-      "month": 0,
       "day": 23,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "DaWaK",
@@ -333,7 +305,6 @@
     {
       "title": "ORE: an iterative approach to the design and evolution of multi-dimensional schemas.",
       "year": 2012,
-      "month": 0,
       "day": 23,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "DOLAP",
@@ -344,7 +315,6 @@
     {
       "title": "Requirement-Driven Creation and Deployment of Multidimensional and ETL Designs.",
       "year": 2012,
-      "month": 0,
       "day": 23,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "ER Workshops",
@@ -354,7 +324,7 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-11-13T18:08:24.722Z",
+    "lastUpdated": "2026-12-11T13:31:04.289Z",
     "personID": "34/1397-1",
     "minYear": 2000,
     "count": 32

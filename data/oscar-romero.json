@@ -3,7 +3,6 @@
     {
       "title": "Implicit to Explicit: A Pipeline for Inter-Policy Conflict Detection in Data Ecosystems Governance.",
       "year": 2026,
-      "month": 0,
       "day": 27,
       "authors": "Achraf Hmimou, Petar Jovanovic, Oscar Romero",
       "venue": "ICDEW",
@@ -12,9 +11,20 @@
       "slug": "oscar-romero"
     },
     {
+      "title": "Towards Designing Valuable and Explainable Data-Driven Systems.",
+      "year": 2026,
+      "month": "June",
+      "day": 22,
+      "authors": "Alberto Abelló, Ladjel Bellatreche, Oscar Romero, Panos Vassiliadis, Robert Wrembel",
+      "venue": "Inf. Syst. Frontiers",
+      "url": "https://doi.org/10.1007/s10796-026-10721-7",
+      "pages": "861-875",
+      "slug": "oscar-romero"
+    },
+    {
       "title": "Operationalizing and Automating Data Validation in Data Spaces.",
       "year": 2026,
-      "month": null,
+      "month": "June",
       "day": 18,
       "authors": "Achraf Hmimou, Petar Jovanovic, Sergi Nadal, Oscar Romero, Anna Queralt",
       "venue": "Data Sci. Eng.",
@@ -23,20 +33,9 @@
       "slug": "oscar-romero"
     },
     {
-      "title": "Towards Designing Valuable and Explainable Data-Driven Systems.",
-      "year": 2026,
-      "month": null,
-      "day": 29,
-      "authors": "Alberto Abelló, Ladjel Bellatreche, Oscar Romero, Panos Vassiliadis, Robert Wrembel",
-      "venue": "Inf. Syst. Frontiers",
-      "url": "https://doi.org/10.1007/s10796-026-10721-7",
-      "pages": "861-875",
-      "slug": "oscar-romero"
-    },
-    {
       "title": "Discovering Approximate Denial Constraints in Large Databases.",
       "year": 2026,
-      "month": null,
+      "month": "May",
       "day": 22,
       "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
       "venue": "Proc. VLDB Endow.",
@@ -47,7 +46,7 @@
     {
       "title": "LIMA: Denial Constraint Discovery in Large Dynamic Databases.",
       "year": 2026,
-      "month": null,
+      "month": "August",
       "day": 27,
       "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
       "venue": "Proc. VLDB Endow.",
@@ -58,7 +57,7 @@
     {
       "title": "Freyja: Efficient Join Discovery in Data Lakes.",
       "year": 2026,
-      "month": null,
+      "month": "April",
       "day": 25,
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "IEEE Trans. Knowl. Data Eng.",
@@ -69,7 +68,7 @@
     {
       "title": "Text Data Integration.",
       "year": 2026,
-      "month": null,
+      "month": "March",
       "day": 16,
       "authors": "Md. Ataur Rahman, Dimitris Sacharidis, Óscar Romero, Sergi Nadal",
       "venue": "CoRR",
@@ -80,7 +79,7 @@
     {
       "title": "Discovery-Driven Integration of Disjoint Tables via Text.",
       "year": 2026,
-      "month": null,
+      "month": "September",
       "day": 15,
       "authors": "Md. Ataur Rahman, Dimitris Sacharidis, Oscar Romero, Sergi Nadal",
       "venue": "CoRR",
@@ -89,10 +88,20 @@
       "slug": "oscar-romero"
     },
     {
+      "title": "DIADA: Automatic Data Composition in Data Lakes.",
+      "year": 2026,
+      "month": "October",
+      "day": 14,
+      "authors": "Marc Maynou, Albert Martin, Sergi Nadal, Anna Queralt, Oscar Romero",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2610.01646",
+      "pages": "Unknown",
+      "slug": "oscar-romero"
+    },
+    {
       "title": "Advances in databases and information systems - Selected papers from ADBIS 2023.",
       "year": 2025,
-      "month": 0,
-      "day": 31,
+      "day": 22,
       "authors": "Alberto Abelló, Ladjel Bellatreche, Oscar Romero, Panos Vassiliadis, Robert Wrembel",
       "venue": "Inf. Syst.",
       "url": "https://doi.org/10.1016/j.is.2024.102509",
@@ -102,7 +111,6 @@
     {
       "title": "Challenges to Enforce Data Quality in Data Spaces.",
       "year": 2025,
-      "month": 0,
       "day": 6,
       "authors": "Claudia P. Ayala, Besim Bilalli, Cristina Gómez, Jose-Norberto Mazón, Oscar Romero",
       "venue": "DOLAP",
@@ -113,8 +121,8 @@
     {
       "title": "Enhancing data discovery with contextual pre-filtering.",
       "year": 2025,
-      "month": null,
-      "day": 1,
+      "month": "December",
+      "day": 22,
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "J. Big Data",
       "url": "https://doi.org/10.1186/s40537-025-01312-5",
@@ -124,8 +132,8 @@
     {
       "title": "How and Why False Denial Constraints are Discovered.",
       "year": 2025,
-      "month": null,
-      "day": 17,
+      "month": "June",
+      "day": 22,
       "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
       "venue": "Proc. VLDB Endow.",
       "url": "https://www.vldb.org/pvldb/vol18/p3477-martin.pdf",
@@ -135,7 +143,7 @@
     {
       "title": "Workload Placement on Heterogeneous CPU-GPU Systems.",
       "year": 2024,
-      "month": null,
+      "month": "August",
       "day": 3,
       "authors": "Marcos N. L. Carvalho, Alkis Simitsis, Anna Queralt, Oscar Romero",
       "venue": "Proc. VLDB Endow.",
@@ -144,9 +152,29 @@
       "slug": "oscar-romero"
     },
     {
+      "title": "Incremental schema integration for data wrangling via knowledge graphs.",
+      "year": 2024,
+      "day": 22,
+      "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
+      "venue": "Semantic Web",
+      "url": "https://doi.org/10.3233/SW-233347",
+      "pages": "793-830",
+      "slug": "oscar-romero"
+    },
+    {
+      "title": "moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows.",
+      "year": 2024,
+      "month": "Winter",
+      "day": 1,
+      "authors": "Paolo Ceravolo, Tiziana Catarci, Marco Console, Philippe Cudré-Mauroux, Sven Groppe, Katja Hose, Jaroslav Pokorný, Oscar Romero, Robert Wrembel",
+      "venue": "SIGWEB Newsl.",
+      "url": "https://doi.org/10.1145/3643603.3643607",
+      "pages": "4:1-4:16",
+      "slug": "oscar-romero"
+    },
+    {
       "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
       "year": 2024,
-      "month": 0,
       "day": 15,
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "CoRR",
@@ -157,7 +185,6 @@
     {
       "title": "Mitigating Data Sparsity in Integrated Data through Text Conceptualization.",
       "year": 2024,
-      "month": 0,
       "day": 14,
       "authors": "Md. Ataur Rahman, Sergi Nadal, Oscar Romero, Dimitris Sacharidis",
       "venue": "ICDE",
@@ -168,7 +195,6 @@
     {
       "title": "Performance Analysis of Distributed GPU-Accelerated Task-Based Workflows.",
       "year": 2024,
-      "month": 0,
       "day": 10,
       "authors": "Marcos N. L. Carvalho, Anna Queralt, Oscar Romero, Alkis Simitsis, Cristian Tatu, Rosa M. Badia",
       "venue": "EDBT",
@@ -179,7 +205,6 @@
     {
       "title": "HealthMesh: An Architectural Framework for Federated Healthcare Data Management.",
       "year": 2024,
-      "month": 0,
       "day": 3,
       "authors": "Aniol Bisquert, Achraf Hmimou, Josep Lluis Berral, Alberto Gutierrez-Torre, Oscar Romero",
       "venue": "DOLAP",
@@ -188,20 +213,8 @@
       "slug": "oscar-romero"
     },
     {
-      "title": "Incremental schema integration for data wrangling via knowledge graphs.",
-      "year": 2024,
-      "month": 0,
-      "day": 3,
-      "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
-      "venue": "Semantic Web",
-      "url": "https://doi.org/10.3233/SW-233347",
-      "pages": "793-830",
-      "slug": "oscar-romero"
-    },
-    {
       "title": "There is no Data Science without Data Governance: a Proposal Based on Knowledge Graphs.",
       "year": 2024,
-      "month": 0,
       "day": 2,
       "authors": "Besim Bilalli, Petar Jovanovic, Sergi Nadal, Anna Queralt, Oscar Romero",
       "venue": "DOLAP",
@@ -210,20 +223,8 @@
       "slug": "oscar-romero"
     },
     {
-      "title": "moduli: A Disaggregated Data Management Architecture for Data-Intensive Workflows.",
-      "year": 2024,
-      "month": null,
-      "day": 1,
-      "authors": "Paolo Ceravolo, Tiziana Catarci, Marco Console, Philippe Cudré-Mauroux, Sven Groppe, Katja Hose, Jaroslav Pokorný, Oscar Romero, Robert Wrembel",
-      "venue": "SIGWEB Newsl.",
-      "url": "https://doi.org/10.1145/3643603.3643607",
-      "pages": "4:1-4:16",
-      "slug": "oscar-romero"
-    },
-    {
       "title": "Graph-Driven Federated Data Management.",
       "year": 2023,
-      "month": 0,
       "day": 15,
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
       "venue": "IEEE Trans. Knowl. Data Eng.",
@@ -234,7 +235,6 @@
     {
       "title": "Measuring and Predicting the Quality of a Join for Data Discovery.",
       "year": 2023,
-      "month": 0,
       "day": 7,
       "authors": "Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero",
       "venue": "CoRR",
@@ -245,7 +245,6 @@
     {
       "title": "Trends in Design, Optimization, Languages, and Analytical Processing of Big Data (DOLAP 2020).",
       "year": 2022,
-      "month": 0,
       "day": 26,
       "authors": "Katja Hose, Oscar Romero, Il-Yeol Song",
       "venue": "Inf. Syst.",
@@ -256,7 +255,6 @@
     {
       "title": "Operationalizing and automating Data Governance.",
       "year": 2022,
-      "month": 0,
       "day": 26,
       "authors": "Sergi Nadal, Petar Jovanovic, Besim Bilalli, Oscar Romero",
       "venue": "J. Big Data",
@@ -267,8 +265,7 @@
     {
       "title": "Graph-Driven Federated Data Management (Extended Abstract).",
       "year": 2022,
-      "month": 0,
-      "day": 21,
+      "day": 22,
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
       "venue": "ICDE",
       "url": "https://doi.org/10.1109/ICDE53745.2022.00130",
@@ -276,9 +273,18 @@
       "slug": "oscar-romero"
     },
     {
+      "title": "High-level ETL for semantic data warehouses.",
+      "year": 2022,
+      "day": 22,
+      "authors": "Rudra Pratap Deb Nath, Oscar Romero, Torben Bach Pedersen, Katja Hose",
+      "venue": "Semantic Web",
+      "url": "https://doi.org/10.3233/SW-210429",
+      "pages": "85-132",
+      "slug": "oscar-romero"
+    },
+    {
       "title": "A Data Quality Framework for Graph-Based Virtual Data Integration Systems.",
       "year": 2022,
-      "month": 0,
       "day": 10,
       "authors": "Yalei Li, Sergi Nadal, Oscar Romero",
       "venue": "ADBIS",
@@ -289,7 +295,6 @@
     {
       "title": "The Knowledge Graph Lifecycle in NTT DATA.",
       "year": 2022,
-      "month": 0,
       "day": 10,
       "authors": "Javier Flores, Emmanuel Jamin, Sergi Nadal, Oscar Romero",
       "venue": "ISWC (Posters/Demos/Industry)",
@@ -298,20 +303,8 @@
       "slug": "oscar-romero"
     },
     {
-      "title": "High-level ETL for semantic data warehouses.",
-      "year": 2022,
-      "month": 0,
-      "day": 6,
-      "authors": "Rudra Pratap Deb Nath, Oscar Romero, Torben Bach Pedersen, Katja Hose",
-      "venue": "Semantic Web",
-      "url": "https://doi.org/10.3233/SW-210429",
-      "pages": "85-132",
-      "slug": "oscar-romero"
-    },
-    {
       "title": "Towards Scalable Data Discovery.",
       "year": 2021,
-      "month": 0,
       "day": 26,
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "EDBT",
@@ -322,7 +315,6 @@
     {
       "title": "Effective and Scalable Data Discovery with NextiaJD.",
       "year": 2021,
-      "month": 0,
       "day": 26,
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "EDBT",
@@ -333,7 +325,6 @@
     {
       "title": "Quarry: A User-centered Big Data Integration Platform.",
       "year": 2021,
-      "month": 0,
       "day": 26,
       "authors": "Petar Jovanovic, Sergi Nadal, Oscar Romero, Alberto Abelló, Besim Bilalli",
       "venue": "Inf. Syst. Frontiers",
@@ -344,7 +335,6 @@
     {
       "title": "TopoGraph: an End-To-End Framework to Build and Analyze Graph Cubes.",
       "year": 2021,
-      "month": 0,
       "day": 26,
       "authors": "Amine Ghrab, Oscar Romero, Sabri Skhiri, Esteban Zimányi",
       "venue": "Inf. Syst. Frontiers",
@@ -355,7 +345,6 @@
     {
       "title": "Configuring Parallelism for Hybrid Layouts Using Multi-Objective Optimization.",
       "year": 2020,
-      "month": 0,
       "day": 30,
       "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
       "venue": "Big Data",
@@ -366,7 +355,6 @@
     {
       "title": "Keeping the Data Lake in Form: Proximity Mining for Pre-Filtering Schema Matching.",
       "year": 2020,
-      "month": 0,
       "day": 29,
       "authors": "Ayman Alserafi, Alberto Abelló, Oscar Romero, Toon Calders",
       "venue": "ACM Trans. Inf. Syst.",
@@ -377,7 +365,6 @@
     {
       "title": "Data Engineering for Data Science: Two Sides of the Same Coin.",
       "year": 2020,
-      "month": 0,
       "day": 19,
       "authors": "Oscar Romero, Robert Wrembel",
       "venue": "DaWaK",
@@ -388,7 +375,6 @@
     {
       "title": "A cost-based storage format selector for materialized results in big data frameworks.",
       "year": 2020,
-      "month": 0,
       "day": 19,
       "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
       "venue": "Distributed Parallel Databases",
@@ -399,7 +385,6 @@
     {
       "title": "An Alternative View on Data Processing Pipelines from the DOLAP 2019 Perspective.",
       "year": 2020,
-      "month": 0,
       "day": 19,
       "authors": "Oscar Romero, Robert Wrembel, Il-Yeol Song",
       "venue": "Inf. Syst.",
@@ -410,7 +395,6 @@
     {
       "title": "High-Level ETL for Semantic Data Warehouses - Full Version.",
       "year": 2020,
-      "month": 0,
       "day": 9,
       "authors": "Rudra Pratap Deb Nath, Oscar Romero, Torben Bach Pedersen, Katja Hose",
       "venue": "CoRR",
@@ -421,7 +405,6 @@
     {
       "title": "Databases and Information Systems in the AI Era: Contributions from ADBIS, TPDL and EDA 2020 Workshops and Doctoral Consortium.",
       "year": 2020,
-      "month": 0,
       "day": 6,
       "authors": "Ladjel Bellatreche, Fadila Bentayeb, Mária Bieliková, Omar Boussaid, Barbara Catania, Paolo Ceravolo, Elena Demidova, Mírian Halfeld Ferrari, María Teresa Gómez-López, Carmem S. Hara, Slavica Kordic, Ivan Lukovic, Andrea Mannocci, Paolo Manghi, Francesco Osborne, Christos Papatheodorou, Sonja Ristic, Dimitris Sacharidis, Oscar Romero, Angelo A. Salatino, Guilaine Talens, Maurice van Keulen, Thanasis Vergoulis, Maja Zumer",
       "venue": "ADBIS/TPDL/EDA Workshops",
@@ -432,7 +415,6 @@
     {
       "title": "SETLBI: An Integrated Platform for Semantic Business Intelligence.",
       "year": 2020,
-      "month": 0,
       "day": 6,
       "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero, Amrit Bhattacharjee",
       "venue": "WWW (Companion Volume)",
@@ -443,7 +425,6 @@
     {
       "title": "Scalable Data Discovery Using Profiles.",
       "year": 2020,
-      "month": 0,
       "day": 1,
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "CoRR",
@@ -454,7 +435,6 @@
     {
       "title": "Automatically Configuring Parallelism for Hybrid Layouts.",
       "year": 2019,
-      "month": 0,
       "day": 30,
       "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
       "venue": "ADBIS (Short Papers and Workshops)",
@@ -465,7 +445,6 @@
     {
       "title": "ARDI: Automatic Generation of RDFS Models from Heterogeneous Data Sources.",
       "year": 2019,
-      "month": 0,
       "day": 30,
       "authors": "Shumet Tadesse, Cristina Gómez, Oscar Romero, Katja Hose, Kashif Rabbani",
       "venue": "EDOC",
@@ -476,7 +455,6 @@
     {
       "title": "A Genetic-Based Search for Adaptive Table Recognition in Spreadsheets.",
       "year": 2019,
-      "month": 0,
       "day": 30,
       "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
       "venue": "ICDAR",
@@ -487,7 +465,6 @@
     {
       "title": "DECO: A Dataset of Annotated Spreadsheets for Layout and Table Recognition.",
       "year": 2019,
-      "month": 0,
       "day": 30,
       "authors": "Elvis Koci, Maik Thiele, Josephine Rehak, Oscar Romero, Wolfgang Lehner",
       "venue": "ICDAR",
@@ -498,7 +475,6 @@
     {
       "title": "Multidimensional Integration of RDF Datasets.",
       "year": 2019,
-      "month": 0,
       "day": 26,
       "authors": "Jam Jahanzeb Khan Behan, Oscar Romero, Esteban Zimányi",
       "venue": "DaWaK",
@@ -509,7 +485,6 @@
     {
       "title": "Keeping the Data Lake in Form: DS-kNN Datasets Categorization Using Proximity Mining.",
       "year": 2019,
-      "month": 0,
       "day": 26,
       "authors": "Ayman Alserafi, Alberto Abelló, Oscar Romero, Toon Calders",
       "venue": "MEDI",
@@ -520,7 +495,6 @@
     {
       "title": "XLIndy: Interactive Recognition and Information Extraction in Spreadsheets.",
       "year": 2019,
-      "month": 0,
       "day": 19,
       "authors": "Elvis Koci, Dana Kuban, Nico Luettig, Dominik Olwig, Maik Thiele, Julius Gonsior, Wolfgang Lehner, Oscar Romero",
       "venue": "DocEng",
@@ -531,7 +505,6 @@
     {
       "title": "An integration-oriented ontology to govern evolution in Big Data ecosystems.",
       "year": 2019,
-      "month": 0,
       "day": 19,
       "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
       "venue": "Inf. Syst.",
@@ -542,7 +515,6 @@
     {
       "title": "ODIN: A Dataspace Management System.",
       "year": 2019,
-      "month": 0,
       "day": 10,
       "authors": "Sergi Nadal, Kashif Rabbani, Oscar Romero, Shumet Tadesse",
       "venue": "ISWC (Satellites)",
@@ -553,7 +525,6 @@
     {
       "title": "Table Recognition in Spreadsheets via a Graph Representation.",
       "year": 2018,
-      "month": 0,
       "day": 30,
       "authors": "Elvis Koci, Maik Thiele, Wolfgang Lehner, Oscar Romero",
       "venue": "DAS",
@@ -564,7 +535,6 @@
     {
       "title": "Intermediate Results Materialization Selection and Format for Data-Intensive Flows.",
       "year": 2018,
-      "month": 0,
       "day": 30,
       "authors": "Rana Faisal Munir, Sergi Nadal, Oscar Romero, Alberto Abelló, Petar Jovanovic, Maik Thiele, Wolfgang Lehner",
       "venue": "Fundam. Informaticae",
@@ -575,7 +545,6 @@
     {
       "title": "MDM: Governing Evolution in Big Data Ecosystems.",
       "year": 2018,
-      "month": 0,
       "day": 29,
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
       "venue": "EDBT",
@@ -586,7 +555,6 @@
     {
       "title": "Interactive multidimensional modeling of linked data for exploratory OLAP.",
       "year": 2018,
-      "month": 0,
       "day": 29,
       "authors": "Enrico Gallinucci, Matteo Golfarelli, Stefano Rizzi, Alberto Abelló, Oscar Romero",
       "venue": "Inf. Syst.",
@@ -597,7 +565,6 @@
     {
       "title": "Graph BI & Analytics: Current State and Future Challenges.",
       "year": 2018,
-      "month": 0,
       "day": 26,
       "authors": "Amine Ghrab, Oscar Romero, Salim Jouili, Sabri Skhiri",
       "venue": "DaWaK",
@@ -608,7 +575,6 @@
     {
       "title": "ATUN-HL: Auto Tuning of Hybrid Layouts Using Workload and Data Characteristics.",
       "year": 2018,
-      "month": 0,
       "day": 25,
       "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
       "venue": "ADBIS",
@@ -619,7 +585,6 @@
     {
       "title": "Analytical metadata modeling for next generation BI systems.",
       "year": 2018,
-      "month": 0,
       "day": 6,
       "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
       "venue": "J. Syst. Softw.",
@@ -630,7 +595,6 @@
     {
       "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
       "year": 2018,
-      "month": 0,
       "day": 1,
       "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
       "venue": "CoRR",
@@ -641,7 +605,6 @@
     {
       "title": "A Cost-based Storage Format Selector for Materialization in Big Data Frameworks.",
       "year": 2018,
-      "month": 0,
       "day": 1,
       "authors": "Rana Faisal Munir, Alberto Abelló, Oscar Romero, Maik Thiele, Wolfgang Lehner",
       "venue": "CoRR",
@@ -652,7 +615,6 @@
     {
       "title": "Table Identification and Reconstruction in Spreadsheets.",
       "year": 2017,
-      "month": 0,
       "day": 30,
       "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
       "venue": "CAiSE",
@@ -663,7 +625,6 @@
     {
       "title": "New Trends in Databases and Information Systems: Contributions from ADBIS 2017 Workshops.",
       "year": 2017,
-      "month": 0,
       "day": 26,
       "authors": "Andreas Behrend, Diego Calvanese, Tania Cerquitelli, Silvia Chiusano, Christiane Engels, Stéphane Jean, Natalija Kozmina, Béatrice Markhoff, Oscar Romero, Sahar Vahdati",
       "venue": "ADBIS (Short Papers and Workshops)",
@@ -674,7 +635,6 @@
     {
       "title": "DS-Prox: Dataset Proximity Mining for Governing the Data Lake.",
       "year": 2017,
-      "month": 0,
       "day": 26,
       "authors": "Ayman Alserafi, Toon Calders, Alberto Abelló, Oscar Romero",
       "venue": "SISAP",
@@ -685,7 +645,6 @@
     {
       "title": "A software reference architecture for semantic-aware Big Data systems.",
       "year": 2017,
-      "month": 0,
       "day": 16,
       "authors": "Sergi Nadal, Victor Herrero, Oscar Romero, Alberto Abelló, Xavier Franch, Stijn Vansummeren, Danilo Valerio",
       "venue": "Inf. Softw. Technol.",
@@ -696,7 +655,6 @@
     {
       "title": "A Data-Driven Approach to Improve the Process of Data-Intensive API Creation and Evolution.",
       "year": 2017,
-      "month": 0,
       "day": 10,
       "authors": "Alberto Abelló, Claudia P. Ayala, Carles Farré, Cristina Gómez, Marc Oriol, Oscar Romero",
       "venue": "CAiSE-Forum-DC",
@@ -707,7 +665,6 @@
     {
       "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
       "year": 2017,
-      "month": 0,
       "day": 10,
       "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
       "venue": "EDBT/ICDT Workshops",
@@ -718,7 +675,6 @@
     {
       "title": "Big Data Management Challenges in SUPERSEDE.",
       "year": 2017,
-      "month": 0,
       "day": 10,
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Jovan Varga",
       "venue": "EDBT/ICDT Workshops",
@@ -729,7 +685,6 @@
     {
       "title": "SM4MQ: A Semantic Model for Multidimensional Queries.",
       "year": 2017,
-      "month": 0,
       "day": 6,
       "authors": "Jovan Varga, Ekaterina Dobrokhotova, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
       "venue": "ESWC (1)",
@@ -740,7 +695,6 @@
     {
       "title": "SETL: A programmable semantic extract-transform-load framework for semantic data warehouses.",
       "year": 2017,
-      "month": 0,
       "day": 6,
       "authors": "Rudra Pratap Deb Nath, Katja Hose, Torben Bach Pedersen, Oscar Romero",
       "venue": "Inf. Syst.",
@@ -751,7 +705,6 @@
     {
       "title": "A Machine Learning Approach for Layout Inference in Spreadsheets.",
       "year": 2016,
-      "month": 0,
       "day": 30,
       "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
       "venue": "KDIR",
@@ -762,7 +715,6 @@
     {
       "title": "Cell Classification for Layout Recognition in Spreadsheets.",
       "year": 2016,
-      "month": 0,
       "day": 30,
       "authors": "Elvis Koci, Maik Thiele, Oscar Romero, Wolfgang Lehner",
       "venue": "IC3K",
@@ -773,7 +725,6 @@
     {
       "title": "ResilientStore: A Heuristic-Based Data Format Selector for Intermediate Results.",
       "year": 2016,
-      "month": 0,
       "day": 30,
       "authors": "Rana Faisal Munir, Oscar Romero, Alberto Abelló, Besim Bilalli, Maik Thiele, Wolfgang Lehner",
       "venue": "MEDI",
@@ -784,7 +735,6 @@
     {
       "title": "Incremental Consolidation of Data-Intensive Multi-Flows.",
       "year": 2016,
-      "month": 0,
       "day": 29,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "IEEE Trans. Knowl. Data Eng.",
@@ -795,7 +745,6 @@
     {
       "title": "H-WorD: Supporting Job Scheduling in Hadoop with Workload-Driven Data Redistribution.",
       "year": 2016,
-      "month": 0,
       "day": 26,
       "authors": "Petar Jovanovic, Oscar Romero, Toon Calders, Alberto Abelló",
       "venue": "ADBIS",
@@ -806,7 +755,6 @@
     {
       "title": "NOSQL Design for Analytical Workloads: Variability Matters.",
       "year": 2016,
-      "month": 0,
       "day": 26,
       "authors": "Victor Herrero, Alberto Abelló, Oscar Romero",
       "venue": "ER",
@@ -817,7 +765,6 @@
     {
       "title": "A Unified View of Data-Intensive Flows in Business Intelligence Systems: A Survey.",
       "year": 2016,
-      "month": 0,
       "day": 26,
       "authors": "Petar Jovanovic, Oscar Romero, Alberto Abelló",
       "venue": "Trans. Large Scale Data Knowl. Centered Syst.",
@@ -828,7 +775,6 @@
     {
       "title": "Towards Information Profiling: Data Lake Content Metadata Management.",
       "year": 2016,
-      "month": 0,
       "day": 24,
       "authors": "Ayman Alserafi, Alberto Abelló, Oscar Romero, Toon Calders",
       "venue": "ICDM Workshops",
@@ -839,7 +785,6 @@
     {
       "title": "DSS from an RE Perspective: A systematic mapping.",
       "year": 2016,
-      "month": 0,
       "day": 24,
       "authors": "Stephany García, Oscar Romero, Ruth Raventós",
       "venue": "J. Syst. Softw.",
@@ -850,7 +795,6 @@
     {
       "title": "Towards Exploratory OLAP on Linked Data.",
       "year": 2016,
-      "month": 0,
       "day": 10,
       "authors": "Stefano Rizzi, Enrico Gallinucci, Matteo Golfarelli, Alberto Abelló, Oscar Romero",
       "venue": "SEBD",
@@ -861,7 +805,6 @@
     {
       "title": "QB2OLAP: Enabling OLAP on Statistical Linked Open Data.",
       "year": 2016,
-      "month": 0,
       "day": 6,
       "authors": "Jovan Varga, Lorena Etcheverry, Alejandro A. Vaisman, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
       "venue": "ICDE",
@@ -872,7 +815,6 @@
     {
       "title": "Dimensional enrichment of statistical linked open data.",
       "year": 2016,
-      "month": 0,
       "day": 6,
       "authors": "Jovan Varga, Alejandro A. Vaisman, Oscar Romero, Lorena Etcheverry, Torben Bach Pedersen, Christian Thomsen",
       "venue": "J. Web Semant.",
@@ -883,7 +825,6 @@
     {
       "title": "GRAD: On Graph Database Modeling.",
       "year": 2016,
-      "month": 0,
       "day": 1,
       "authors": "Amine Ghrab, Oscar Romero, Sabri Skhiri, Alejandro A. Vaisman, Esteban Zimányi",
       "venue": "CoRR",
@@ -894,7 +835,6 @@
     {
       "title": "Supporting Data Integration Tasks with Semi-Automatic Ontology Construction.",
       "year": 2015,
-      "month": 0,
       "day": 29,
       "authors": "Rizkallah Touma, Oscar Romero, Petar Jovanovic",
       "venue": "DOLAP",
@@ -905,7 +845,6 @@
     {
       "title": "Quarry: Digging Up the Gems of Your Data Treasury.",
       "year": 2015,
-      "month": 0,
       "day": 29,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Héctor Candón, Sergi Nadal",
       "venue": "EDBT",
@@ -916,7 +855,6 @@
     {
       "title": "A Framework for Building OLAP Cubes on Graphs.",
       "year": 2015,
-      "month": 0,
       "day": 26,
       "authors": "Amine Ghrab, Oscar Romero, Sabri Skhiri, Alejandro A. Vaisman, Esteban Zimányi",
       "venue": "ADBIS",
@@ -927,7 +865,6 @@
     {
       "title": "Tuning small analytics on Big Data: Data partitioning and secondary indexes in the Hadoop ecosystem.",
       "year": 2015,
-      "month": 0,
       "day": 23,
       "authors": "Oscar Romero, Victor Herrero, Alberto Abelló, Jaume Ferrarons",
       "venue": "Inf. Syst.",
@@ -938,7 +875,6 @@
     {
       "title": "Using Semantic Web Technologies for Exploratory OLAP: A Survey.",
       "year": 2015,
-      "month": 0,
       "day": 6,
       "authors": "Alberto Abelló, Oscar Romero, Torben Bach Pedersen, Rafael Berlanga Llavori, Victoria Nebot, María José Aramburu Cabo, Alkis Simitsis",
       "venue": "IEEE Trans. Knowl. Data Eng.",
@@ -949,7 +885,6 @@
     {
       "title": "On the Complexity of Requirements Engineering for Decision-Support Systems: The CID Case Study.",
       "year": 2014,
-      "month": 0,
       "day": 26,
       "authors": "Ruth Raventós, Stephany García, Oscar Romero, Alberto Abelló, Jaume Viñas",
       "venue": "eBISS",
@@ -960,7 +895,6 @@
     {
       "title": "A requirement-driven approach to the design and evolution of data warehouses.",
       "year": 2014,
-      "month": 0,
       "day": 23,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Daria Mayorova",
       "venue": "Inf. Syst.",
@@ -971,7 +905,6 @@
     {
       "title": "Towards Next Generation BI Systems: The Analytical Metadata Challenge.",
       "year": 2014,
-      "month": 0,
       "day": 6,
       "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
       "venue": "DaWaK",
@@ -982,7 +915,6 @@
     {
       "title": "SM4AM: A Semantic Metamodel for Analytical Metadata.",
       "year": 2014,
-      "month": 0,
       "day": 6,
       "authors": "Jovan Varga, Oscar Romero, Torben Bach Pedersen, Christian Thomsen",
       "venue": "DOLAP",
@@ -993,7 +925,6 @@
     {
       "title": "Open Access Semantic Aware Business Intelligence.",
       "year": 2013,
-      "month": 0,
       "day": 26,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "eBISS",
@@ -1004,7 +935,6 @@
     {
       "title": "Integrating ETL Processes from Information Requirements.",
       "year": 2012,
-      "month": 0,
       "day": 23,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "DaWaK",
@@ -1015,7 +945,6 @@
     {
       "title": "ORE: an iterative approach to the design and evolution of multi-dimensional schemas.",
       "year": 2012,
-      "month": 0,
       "day": 23,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "DOLAP",
@@ -1026,7 +955,6 @@
     {
       "title": "Requirement-Driven Creation and Deployment of Multidimensional and ETL Designs.",
       "year": 2012,
-      "month": 0,
       "day": 23,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "ER Workshops",
@@ -1037,7 +965,6 @@
     {
       "title": "Ontology driven search of compound IDs.",
       "year": 2012,
-      "month": 0,
       "day": 23,
       "authors": "Alberto Abelló, Oscar Romero",
       "venue": "Knowl. Inf. Syst.",
@@ -1048,7 +975,6 @@
     {
       "title": "GEM: Requirement-Driven Generation of ETL and Multidimensional Conceptual Designs.",
       "year": 2011,
-      "month": 0,
       "day": 23,
       "authors": "Oscar Romero, Alkis Simitsis, Alberto Abelló",
       "venue": "DaWaK",
@@ -1059,7 +985,6 @@
     {
       "title": "Describing Analytical Sessions Using a Multidimensional Algebra.",
       "year": 2011,
-      "month": 0,
       "day": 23,
       "authors": "Oscar Romero, Patrick Marcel, Alberto Abelló, Verónika Peralta, Ladjel Bellatreche",
       "venue": "DaWaK",
@@ -1070,7 +995,6 @@
     {
       "title": "Building cubes with MapReduce.",
       "year": 2011,
-      "month": 0,
       "day": 23,
       "authors": "Alberto Abelló, Jaume Ferrarons, Oscar Romero",
       "venue": "DOLAP",
@@ -1081,7 +1005,6 @@
     {
       "title": "Service-Oriented Business Intelligence.",
       "year": 2011,
-      "month": 0,
       "day": 23,
       "authors": "Alberto Abelló, Oscar Romero",
       "venue": "eBISS",
@@ -1092,7 +1015,6 @@
     {
       "title": "A Comprehensive Framework on Multidimensional Modeling.",
       "year": 2011,
-      "month": 0,
       "day": 23,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "ER Workshops",
@@ -1103,7 +1025,6 @@
     {
       "title": "Data-Driven Multidimensional Design for OLAP.",
       "year": 2011,
-      "month": 0,
       "day": 23,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "SSDBM",
@@ -1114,7 +1035,6 @@
     {
       "title": "A framework for multidimensional design of data warehouses from ontologies.",
       "year": 2010,
-      "month": 0,
       "day": 28,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "Data Knowl. Eng.",
@@ -1125,7 +1045,6 @@
     {
       "title": "Using ontologies to discover fact IDs.",
       "year": 2010,
-      "month": 0,
       "day": 23,
       "authors": "Alberto Abelló, Oscar Romero",
       "venue": "DOLAP",
@@ -1136,7 +1055,6 @@
     {
       "title": "Automatic validation of requirements to support multidimensional design.",
       "year": 2010,
-      "month": 0,
       "day": 23,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "Data Knowl. Eng.",
@@ -1147,7 +1065,6 @@
     {
       "title": "Discovering functional dependencies for multidimensional design.",
       "year": 2009,
-      "month": 0,
       "day": 23,
       "authors": "Oscar Romero, Diego Calvanese, Alberto Abelló, Mariano Rodriguez-Muro",
       "venue": "DOLAP",
@@ -1158,7 +1075,6 @@
     {
       "title": "A Survey of Multidimensional Modeling Methodologies.",
       "year": 2009,
-      "month": 0,
       "day": 23,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "Int. J. Data Warehous. Min.",
@@ -1169,7 +1085,6 @@
     {
       "title": "MDBE: Automatic Multidimensional Modeling.",
       "year": 2008,
-      "month": 0,
       "day": 25,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "ER",
@@ -1180,7 +1095,6 @@
     {
       "title": "Automating multidimensional design from ontologies.",
       "year": 2007,
-      "month": 0,
       "day": 23,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "DOLAP",
@@ -1191,7 +1105,6 @@
     {
       "title": "On the Need of a Reference Algebra for OLAP.",
       "year": 2007,
-      "month": 0,
       "day": 21,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "DaWaK",
@@ -1202,7 +1115,6 @@
     {
       "title": "Generating Multidimensional Schemas from the Semantic Web.",
       "year": 2007,
-      "month": 0,
       "day": 10,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "CAiSE Forum",
@@ -1213,7 +1125,6 @@
     {
       "title": "MDBE: Una Herramienta Automática para el Modelado Multidimensional.",
       "year": 2007,
-      "month": 0,
       "day": 10,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "JISBD",
@@ -1224,7 +1135,6 @@
     {
       "title": "Multidimensional Design by Examples.",
       "year": 2006,
-      "month": 0,
       "day": 21,
       "authors": "Oscar Romero, Alberto Abelló",
       "venue": "DaWaK",
@@ -1235,7 +1145,6 @@
     {
       "title": "Improving automatic SQL translation for ROLAP tools.",
       "year": 2005,
-      "month": 0,
       "day": 10,
       "authors": "Oscar Romero Moral, Alberto Abelló",
       "venue": "JISBD",
@@ -1245,9 +1154,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-11-13T18:08:26.818Z",
+    "lastUpdated": "2026-12-11T13:31:06.422Z",
     "personID": "r/OscarRomero",
     "minYear": 2000,
-    "count": 113
+    "count": 114
   }
 }

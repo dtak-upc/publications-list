@@ -3,7 +3,6 @@
     {
       "title": "Unveiling the renal therapeutic potential of Nypa fruticans leaves: An integrated experimental and in silico approach.",
       "year": 2026,
-      "month": 0,
       "day": 8,
       "authors": "Farhana Islam, Mostafa Kamal, Shoeb Ahmad, Masum Shahriar, Fariya Islam Rodru, Md. Nazmul Hasan, Md. Nazmul Hasan Zilani, Md. Ataur Rahman, Shahad Saif Khandker, Saquiba Yesmine",
       "venue": "Comput. Biol. Medicine",
@@ -14,7 +13,7 @@
     {
       "title": "An Extended Formal Framework for Blockchain-Based Voting Systems with Advanced Cryptographic and Performance Enhancements.",
       "year": 2026,
-      "month": null,
+      "month": "August",
       "day": 11,
       "authors": "Md. Mohimul Alam, Shazneen Islam Akhi, Md. Ataur Rahman, Jubaida Noor Jumana, Shannidhay Lala Ghosh, Rifat Ara Rouf, Mahady Hasan",
       "venue": "SN Comput. Sci.",
@@ -25,7 +24,7 @@
     {
       "title": "Correction: An Extended Formal Framework for Blockchain-Based Voting Systems with Advanced Cryptographic and Performance Enhancements.",
       "year": 2026,
-      "month": null,
+      "month": "August",
       "day": 5,
       "authors": "Md. Mohimul Alam, Shazneen Islam Akhi, Md. Ataur Rahman, Jubaida Nur Jumana, Shannidhay Lala Ghosh, Rifat Ara Rouf, Mahady Hasan",
       "venue": "SN Comput. Sci.",
@@ -36,7 +35,7 @@
     {
       "title": "Text Data Integration.",
       "year": 2026,
-      "month": null,
+      "month": "March",
       "day": 16,
       "authors": "Md. Ataur Rahman, Dimitris Sacharidis, Óscar Romero, Sergi Nadal",
       "venue": "CoRR",
@@ -47,7 +46,7 @@
     {
       "title": "Discovery-Driven Integration of Disjoint Tables via Text.",
       "year": 2026,
-      "month": null,
+      "month": "September",
       "day": 15,
       "authors": "Md. Ataur Rahman, Dimitris Sacharidis, Oscar Romero, Sergi Nadal",
       "venue": "CoRR",
@@ -58,7 +57,6 @@
     {
       "title": "A Comprehensive Analysis of Classic Machine Learning and Deep Learning Modeling for Breed Recognition of Bananas.",
       "year": 2025,
-      "month": 0,
       "day": 27,
       "authors": "Md. Ataur Rahman, Afiq Raihan, Mohammad Shorif Uddin, Mahady Hasan, Md. Tarek Habib",
       "venue": "IEEE Access",
@@ -69,7 +67,6 @@
     {
       "title": "Mitigating Data Sparsity in Integrated Data through Text Conceptualization.",
       "year": 2024,
-      "month": 0,
       "day": 14,
       "authors": "Md. Ataur Rahman, Sergi Nadal, Oscar Romero, Dimitris Sacharidis",
       "venue": "ICDE",
@@ -80,7 +77,6 @@
     {
       "title": "CNN Modeling for Recognizing Rice Leaf Diseases.",
       "year": 2024,
-      "month": 0,
       "day": 4,
       "authors": "Urmi Ghosh, Sakib Rokoni, Md. Ataur Rahman, Md. Sadekur Rahman, Md. Tarek Habib",
       "venue": "ICCCNT",
@@ -91,7 +87,7 @@
     {
       "title": "Miniaturized 3-Lead Electrocardiogram System Based on Einthoven Triangle for Wireless Cardiac Care Monitoring.",
       "year": 2024,
-      "month": null,
+      "month": "January",
       "day": 3,
       "authors": "Md. Ataur Rahman, Md. Rokunuzzaman Robel, Basanagouda Patil, Syed Haider Saleem, Sagar Sanjay Borkhatariya, Madhu Bhaskaran, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
@@ -102,7 +98,6 @@
     {
       "title": "BN-DRISHTI: Bangla Document Recognition Through Instance-Level Segmentation of Handwritten Text Images.",
       "year": 2023,
-      "month": 0,
       "day": 31,
       "authors": "Sheikh Mohammad Jubaer, Nazifa Tabassum, Md. Ataur Rahman, Mohammad Khairul Islam",
       "venue": "ICDAR Workshops (2)",
@@ -113,7 +108,6 @@
     {
       "title": "BN-DRISHTI: Bangla Document Recognition through Instance-level Segmentation of Handwritten Text Images.",
       "year": 2023,
-      "month": 0,
       "day": 22,
       "authors": "Sheikh Mohammad Jubaer, Nazifa Tabassum, Md. Ataur Rahman, Mohammad Khairul Islam",
       "venue": "CoRR",
@@ -124,7 +118,6 @@
     {
       "title": "Automatic driver distraction detection using deep convolutional neural networks.",
       "year": 2022,
-      "month": 0,
       "day": 30,
       "authors": "Md. Uzzol Hossain, Md. Ataur Rahman, Md. Manowarul Islam, Arnisha Akhter, Md. Ashraf Uddin, Bikash Kumar Paul",
       "venue": "Intell. Syst. Appl.",
@@ -135,7 +128,6 @@
     {
       "title": "BN-HTRd: A Benchmark Dataset for Document Level Offline Bangla Handwritten Text Recognition (HTR) and Line Segmentation.",
       "year": 2022,
-      "month": 0,
       "day": 25,
       "authors": "Md. Ataur Rahman, Nazifa Tabassum, Mitu Paul, Riya Pal, Mohammad Khairul Islam",
       "venue": "CoRR",
@@ -146,7 +138,6 @@
     {
       "title": "Amorphous Metal Oxide Bilayers to Avoid Sneak-Path Currents for High-Density Resistive Memory Arrays.",
       "year": 2021,
-      "month": 0,
       "day": 3,
       "authors": "Shruti Nirantar, Md. Ataur Rahman, Edwin Mayes, Madhu Bhaskaran, Sumeet Walia, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
@@ -157,7 +148,6 @@
     {
       "title": "Artificial Somatosensors: Feedback Receptors for Electronic Skins.",
       "year": 2020,
-      "month": 0,
       "day": 4,
       "authors": "Md. Ataur Rahman, Sumeet Walia, Sumaiya Naznee, Mohammad Taha, Shruti Nirantar, Fahmida Rahman, Madhu Bhaskaran, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
@@ -168,7 +158,6 @@
     {
       "title": "Artificial Somatosensors: Feedback Receptors for Electronic Skins.",
       "year": 2020,
-      "month": 0,
       "day": 2,
       "authors": "Md. Ataur Rahman, Sumeet Walia, Sumaiya Naznee, Mohammad Taha, Shruti Nirantar, Fahmida Rahman, Madhu Bhaskaran, Sharath Sriram",
       "venue": "Adv. Intell. Syst.",
@@ -179,7 +168,6 @@
     {
       "title": "LSV-UdS at HASOC 2019: The Problem of Defining Hate.",
       "year": 2019,
-      "month": 0,
       "day": 10,
       "authors": "Dana Ruiter, Md. Ataur Rahman, Dietrich Klakow",
       "venue": "FIRE (Working Notes)",
@@ -190,7 +178,6 @@
     {
       "title": "Comparison of Classical Machine Learning Approaches on Bangla Textual Emotion Analysis.",
       "year": 2019,
-      "month": 0,
       "day": 1,
       "authors": "Md. Ataur Rahman, Md. Hanif Seddiqui",
       "venue": "CoRR",
@@ -201,7 +188,6 @@
     {
       "title": "N-gram Statistical Stemmer for Bangla Corpus.",
       "year": 2019,
-      "month": 0,
       "day": 1,
       "authors": "Rabeya Sadia, Md. Ataur Rahman, Md. Hanif Seddiqui",
       "venue": "CoRR",
@@ -211,7 +197,7 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-11-13T18:08:31.891Z",
+    "lastUpdated": "2026-12-11T13:31:10.495Z",
     "personID": "245/2778",
     "minYear": 2000,
     "count": 19

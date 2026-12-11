@@ -1,0 +1,92 @@
+{
+  "publications": [
+    {
+      "title": "Offloading artificial intelligence workloads across the computing continuum by means of active storage systems.",
+      "year": 2026,
+      "day": 19,
+      "authors": "Alex Barceló, Sebastián A. Cajas Ordóñez, Jaydeep Samanta, Andrés L. Suárez-Cetrulo, Romila Ghosh, Ricardo Simón Carbajo, Anna Queralt",
+      "venue": "Future Gener. Comput. Syst.",
+      "url": "https://doi.org/10.1016/j.future.2025.108271",
+      "pages": "108271",
+      "slug": "alex-barcelo"
+    },
+    {
+      "title": "An Open-Source AI-as-a-Service Framework for Federated, Efficient, and Drift-Robust Learning in the Continuum Edge-Cloud.",
+      "year": 2026,
+      "day": 5,
+      "authors": "Sebastián Andrés Cajas Ordóñez, Jaydeep Samanta, Andrés L. Suárez-Cetrulo, Romila Ghosh, Anastasios E. Giannopoulos, Alex Barceló, Ricardo Simón Carbajo",
+      "venue": "IEEE Access",
+      "url": "https://doi.org/10.1109/ACCESS.2026.3665133",
+      "pages": "26265-26277",
+      "slug": "alex-barcelo"
+    },
+    {
+      "title": "Offloading Artificial Intelligence Workloads across the Computing Continuum by means of Active Storage Systems.",
+      "year": 2025,
+      "month": "December",
+      "day": 23,
+      "authors": "Alex Barceló, Sebastián A. Cajas Ordóñez, Jaydeep Samanta, Andrés L. Suárez-Cetrulo, Romila Ghosh, Ricardo Simón Carbajo, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2512.02646",
+      "pages": "Unknown",
+      "slug": "alex-barcelo"
+    },
+    {
+      "title": "Enhancing iteration performance on distributed task-based workflows.",
+      "year": 2023,
+      "month": "December",
+      "day": 3,
+      "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
+      "venue": "Future Gener. Comput. Syst.",
+      "url": "https://doi.org/10.1016/j.future.2023.07.032",
+      "pages": "359-375",
+      "slug": "alex-barcelo"
+    },
+    {
+      "title": "Enhancing iteration performance on distributed task-based workflows.",
+      "year": 2023,
+      "day": 4,
+      "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2308.03480",
+      "pages": "Unknown",
+      "slug": "alex-barcelo"
+    },
+    {
+      "title": "Revisiting active object stores: Bringing data locality to the limit with NVM.",
+      "year": 2022,
+      "day": 3,
+      "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
+      "venue": "Future Gener. Comput. Syst.",
+      "url": "https://doi.org/10.1016/j.future.2021.10.025",
+      "pages": "425-439",
+      "slug": "alex-barcelo"
+    },
+    {
+      "title": "Revisiting Active Object Stores: Bringing Data Locality to the Limit With NVM.",
+      "year": 2021,
+      "day": 9,
+      "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2111.06851",
+      "pages": "Unknown",
+      "slug": "alex-barcelo"
+    },
+    {
+      "title": "Dataclay: A distributed data store for effective inter-player data sharing.",
+      "year": 2017,
+      "day": 30,
+      "authors": "Jonathan Martí, Anna Queralt, Daniel Gasull, Alex Barceló, Juan José Costa, Toni Cortes",
+      "venue": "J. Syst. Softw.",
+      "url": "https://doi.org/10.1016/j.jss.2017.05.080",
+      "pages": "129-145",
+      "slug": "alex-barcelo"
+    }
+  ],
+  "metadata": {
+    "lastUpdated": "2026-12-11T13:31:12.522Z",
+    "personID": "204/7451",
+    "minYear": 2000,
+    "count": 8
+  }
+}

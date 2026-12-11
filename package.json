@@ -4,10 +4,12 @@
   "description": "DBLP Publications Fetcher for Research Group",
   "main": "scripts/fetch-publications.js",
   "scripts": {
-    "scrap": "node scripts/scrap-publications",
-    "fetch": "node scripts/fetch-publications.js"
+    "scrap-publications": "node scripts/scrap-publications.js",
+    "fetch-publications": "node scripts/fetch-publications.js",
+    "fetch-projects": "node scripts/fetch-projects.js"
   },
   "dependencies": {
+    "csv-parse": "^7.0.3",
     "fast-xml-parser": "^5.11.2",
     "iconv-lite": "^0.7.3",
     "n3": "^2.13.12",

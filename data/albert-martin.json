@@ -1,0 +1,54 @@
+{
+  "publications": [
+    {
+      "title": "Discovering Approximate Denial Constraints in Large Databases.",
+      "year": 2026,
+      "month": "May",
+      "day": 22,
+      "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol19/p2086-martin.pdf",
+      "pages": "2086-2098",
+      "slug": "albert-martin"
+    },
+    {
+      "title": "LIMA: Denial Constraint Discovery in Large Dynamic Databases.",
+      "year": 2026,
+      "month": "August",
+      "day": 27,
+      "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol19/p4762-martin.pdf",
+      "pages": "4762-4765",
+      "slug": "albert-martin"
+    },
+    {
+      "title": "DIADA: Automatic Data Composition in Data Lakes.",
+      "year": 2026,
+      "month": "October",
+      "day": 14,
+      "authors": "Marc Maynou, Albert Martin, Sergi Nadal, Anna Queralt, Oscar Romero",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2610.01646",
+      "pages": "Unknown",
+      "slug": "albert-martin"
+    },
+    {
+      "title": "How and Why False Denial Constraints are Discovered.",
+      "year": 2025,
+      "month": "June",
+      "day": 22,
+      "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
+      "venue": "Proc. VLDB Endow.",
+      "url": "https://www.vldb.org/pvldb/vol18/p3477-martin.pdf",
+      "pages": "3477-3489",
+      "slug": "albert-martin"
+    }
+  ],
+  "metadata": {
+    "lastUpdated": "2026-12-11T13:31:13.538Z",
+    "personID": "188/3662",
+    "minYear": 2025,
+    "count": 4
+  }
+}

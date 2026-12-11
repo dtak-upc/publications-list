@@ -3,7 +3,6 @@
     {
       "title": "A Framework for Continual Knowledge Graph Embedding.",
       "year": 2026,
-      "month": 0,
       "day": 22,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "WWW (Companion Volume)",
@@ -14,7 +13,7 @@
     {
       "title": "Operationalizing and Automating Data Validation in Data Spaces.",
       "year": 2026,
-      "month": null,
+      "month": "June",
       "day": 18,
       "authors": "Achraf Hmimou, Petar Jovanovic, Sergi Nadal, Oscar Romero, Anna Queralt",
       "venue": "Data Sci. Eng.",
@@ -25,7 +24,6 @@
     {
       "title": "Improving continual knowledge graph embedding via informed initialization.",
       "year": 2026,
-      "month": 0,
       "day": 25,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "Neurocomputing",
@@ -36,7 +34,6 @@
     {
       "title": "Offloading artificial intelligence workloads across the computing continuum by means of active storage systems.",
       "year": 2026,
-      "month": 0,
       "day": 19,
       "authors": "Alex Barceló, Sebastián A. Cajas Ordóñez, Jaydeep Samanta, Andrés L. Suárez-Cetrulo, Romila Ghosh, Ricardo Simón Carbajo, Anna Queralt",
       "venue": "Future Gener. Comput. Syst.",
@@ -47,7 +44,6 @@
     {
       "title": "Capturing and anticipating user intents in data analytics via knowledge graphs.",
       "year": 2026,
-      "month": 0,
       "day": 9,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "Knowl. Based Syst.",
@@ -58,7 +54,7 @@
     {
       "title": "Discovering Approximate Denial Constraints in Large Databases.",
       "year": 2026,
-      "month": null,
+      "month": "May",
       "day": 22,
       "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
       "venue": "Proc. VLDB Endow.",
@@ -69,7 +65,7 @@
     {
       "title": "LIMA: Denial Constraint Discovery in Large Dynamic Databases.",
       "year": 2026,
-      "month": null,
+      "month": "August",
       "day": 27,
       "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
       "venue": "Proc. VLDB Endow.",
@@ -80,7 +76,7 @@
     {
       "title": "Freyja: Efficient Join Discovery in Data Lakes.",
       "year": 2026,
-      "month": null,
+      "month": "April",
       "day": 25,
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "IEEE Trans. Knowl. Data Eng.",
@@ -91,7 +87,7 @@
     {
       "title": "Revisiting Catastrophic Forgetting in Continual Knowledge Graph Embedding.",
       "year": 2026,
-      "month": null,
+      "month": "April",
       "day": 18,
       "authors": "Gerard Pons, Carlos Escolano, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
@@ -100,9 +96,19 @@
       "slug": "anna-queralt"
     },
     {
+      "title": "DIADA: Automatic Data Composition in Data Lakes.",
+      "year": 2026,
+      "month": "October",
+      "day": 14,
+      "authors": "Marc Maynou, Albert Martin, Sergi Nadal, Anna Queralt, Oscar Romero",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2610.01646",
+      "pages": "Unknown",
+      "slug": "anna-queralt"
+    },
+    {
       "title": "Towards Continuous Experiment-Driven MLOps.",
       "year": 2025,
-      "month": 0,
       "day": 5,
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CAIN",
@@ -113,8 +119,8 @@
     {
       "title": "How and Why False Denial Constraints are Discovered.",
       "year": 2025,
-      "month": null,
-      "day": 17,
+      "month": "June",
+      "day": 22,
       "authors": "Albert Martin, Eduardo C. de Almeida, Oscar Romero, Anna Queralt",
       "venue": "Proc. VLDB Endow.",
       "url": "https://www.vldb.org/pvldb/vol18/p3477-martin.pdf",
@@ -124,7 +130,7 @@
     {
       "title": "Towards Continuous Experiment-driven MLOps.",
       "year": 2025,
-      "month": null,
+      "month": "March",
       "day": 11,
       "authors": "Keerthiga Rajenthiram, Milad Abdullah, Ilias Gerostathopoulos, Petr Hnetynka, Tomás Bures, Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
@@ -135,7 +141,7 @@
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
       "year": 2025,
-      "month": null,
+      "month": "May",
       "day": 20,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
@@ -146,7 +152,7 @@
     {
       "title": "Improving Continual Learning of Knowledge Graph Embeddings via Informed Initialization.",
       "year": 2025,
-      "month": null,
+      "month": "November",
       "day": 9,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
@@ -157,7 +163,7 @@
     {
       "title": "Offloading Artificial Intelligence Workloads across the Computing Continuum by means of Active Storage Systems.",
       "year": 2025,
-      "month": null,
+      "month": "December",
       "day": 23,
       "authors": "Alex Barceló, Sebastián A. Cajas Ordóñez, Jaydeep Samanta, Andrés L. Suárez-Cetrulo, Romila Ghosh, Ricardo Simón Carbajo, Anna Queralt",
       "venue": "CoRR",
@@ -168,7 +174,6 @@
     {
       "title": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation.",
       "year": 2024,
-      "month": 0,
       "day": 22,
       "authors": "Gerard Pons Recasens, Besim Bilalli, Anna Queralt",
       "venue": "ISWC (1)",
@@ -177,20 +182,8 @@
       "slug": "anna-queralt"
     },
     {
-      "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
-      "year": 2024,
-      "month": 0,
-      "day": 15,
-      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2412.06637",
-      "pages": "Unknown",
-      "slug": "anna-queralt"
-    },
-    {
       "title": "Capturing and Anticipating User Intents in Data Analytics via Knowledge Graphs.",
       "year": 2024,
-      "month": 0,
       "day": 11,
       "authors": "Gerard Pons, Besim Bilalli, Anna Queralt",
       "venue": "CoRR",
@@ -201,7 +194,6 @@
     {
       "title": "Performance Analysis of Distributed GPU-Accelerated Task-Based Workflows.",
       "year": 2024,
-      "month": 0,
       "day": 10,
       "authors": "Marcos N. L. Carvalho, Anna Queralt, Oscar Romero, Alkis Simitsis, Cristian Tatu, Rosa M. Badia",
       "venue": "EDBT",
@@ -212,7 +204,6 @@
     {
       "title": "There is no Data Science without Data Governance: a Proposal Based on Knowledge Graphs.",
       "year": 2024,
-      "month": 0,
       "day": 2,
       "authors": "Besim Bilalli, Petar Jovanovic, Sergi Nadal, Anna Queralt, Oscar Romero",
       "venue": "DOLAP",
@@ -223,7 +214,7 @@
     {
       "title": "Workload Placement on Heterogeneous CPU-GPU Systems.",
       "year": 2024,
-      "month": null,
+      "month": "August",
       "day": 3,
       "authors": "Marcos N. L. Carvalho, Alkis Simitsis, Anna Queralt, Oscar Romero",
       "venue": "Proc. VLDB Endow.",
@@ -232,9 +223,19 @@
       "slug": "anna-queralt"
     },
     {
+      "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
+      "year": 2024,
+      "day": 15,
+      "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2412.06637",
+      "pages": "Unknown",
+      "slug": "anna-queralt"
+    },
+    {
       "title": "Enhancing iteration performance on distributed task-based workflows.",
       "year": 2023,
-      "month": null,
+      "month": "December",
       "day": 3,
       "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
       "venue": "Future Gener. Comput. Syst.",
@@ -245,7 +246,6 @@
     {
       "title": "Enhancing iteration performance on distributed task-based workflows.",
       "year": 2023,
-      "month": 0,
       "day": 4,
       "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
       "venue": "CoRR",
@@ -256,7 +256,6 @@
     {
       "title": "Enabling Dynamic and Intelligent Workflows for HPC, Data Analytics, and AI Convergence.",
       "year": 2022,
-      "month": 0,
       "day": 20,
       "authors": "Jorge Ejarque, Rosa M. Badia, Loïc Albertin, Giovanni Aloisio, Enrico Baglione, Yolanda Becerra, Stefan Boschert, Julian R. Berlin, Alessandro D'Anca, Donatello Elia, François Exertier, Sandro Fiore, José Flich, Arnau Folch, Steven J. Gibbons, Nikolay Koldunov, Francesc Lordan, Stefano Lorito, Finn Løvholt, Jorge Macías Sánchez, Fabrizio Marozzo, Alberto Michelini, Marisol Monterrubio Velasco, Marta Pienkowska, Josep de la Puente, Anna Queralt, Enrique S. Quintana-Ortí, Juan Esteban Rodriguez, Fabrizio Romano, Riccardo Rossi, Jedrzej Rybicki, Miroslaw Kupczyk, Jacopo Selva, Domenico Talia, Roberto Tonini, Paolo Trunfio, Manuela Volpe",
       "venue": "CoRR",
@@ -267,7 +266,6 @@
     {
       "title": "RosneT: A Block Tensor Algebra Library for Out-of-Core Quantum Computing Simulation.",
       "year": 2022,
-      "month": 0,
       "day": 9,
       "authors": "Sergio Sánchez Ramírez, Javier Conejero, Francesc Lordan, Anna Queralt, Toni Cortes, Rosa M. Badia, Artur García-Sáez",
       "venue": "CoRR",
@@ -278,7 +276,6 @@
     {
       "title": "Revisiting active object stores: Bringing data locality to the limit with NVM.",
       "year": 2022,
-      "month": 0,
       "day": 3,
       "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
       "venue": "Future Gener. Comput. Syst.",
@@ -289,7 +286,6 @@
     {
       "title": "Enabling dynamic and intelligent workflows for HPC, data analytics, and AI convergence.",
       "year": 2022,
-      "month": 0,
       "day": 3,
       "authors": "Jorge Ejarque, Rosa M. Badia, Loïc Albertin, Giovanni Aloisio, Enrico Baglione, Yolanda Becerra, Stefan Boschert, Julian R. Berlin, Alessandro D'Anca, Donatello Elia, François Exertier, Sandro Fiore, José Flich, Arnau Folch, Steven J. Gibbons, Nikolay Koldunov, Francesc Lordan, Stefano Lorito, Finn Løvholt, Jorge Macías Sánchez, Fabrizio Marozzo, Alberto Michelini, Marisol Monterrubio Velasco, Marta Pienkowska, Josep de la Puente, Anna Queralt, Enrique S. Quintana-Ortí, Juan Esteban Rodriguez, Fabrizio Romano, Riccardo Rossi, Jedrzej Rybicki, Miroslaw Kupczyk, Jacopo Selva, Domenico Talia, Roberto Tonini, Paolo Trunfio, Manuela Volpe",
       "venue": "Future Gener. Comput. Syst.",
@@ -300,7 +296,6 @@
     {
       "title": "Managing the Cloud Continuum: Lessons Learnt from a Real Fog-to-Cloud Deployment.",
       "year": 2021,
-      "month": 0,
       "day": 24,
       "authors": "Xavi Masip-Bruin, Eva Marín-Tordera, Sergio Sánchez-López, Jordi Garcia, Admela Jukan, Ana Juan Ferrer, Anna Queralt, Antonio Salis, Andrea Bartoli, Matija Cankar, Cristovao Cordeiro, Jens Jensen, John Kennedy",
       "venue": "Sensors",
@@ -311,7 +306,6 @@
     {
       "title": "Revisiting Active Object Stores: Bringing Data Locality to the Limit With NVM.",
       "year": 2021,
-      "month": 0,
       "day": 9,
       "authors": "Alex Barceló, Anna Queralt, Toni Cortes",
       "venue": "CoRR",
@@ -322,7 +316,6 @@
     {
       "title": "CAPre: Code-Analysis based Prefetching for Persistent Object Stores.",
       "year": 2020,
-      "month": 0,
       "day": 19,
       "authors": "Rizkallah Touma, Anna Queralt, Toni Cortes",
       "venue": "Future Gener. Comput. Syst.",
@@ -333,7 +326,6 @@
     {
       "title": "CAPre: Code-Analysis based Prefetching for Persistent Object Stores.",
       "year": 2020,
-      "month": 0,
       "day": 9,
       "authors": "Rizkallah Touma, Anna Queralt, Toni Cortes",
       "venue": "CoRR",
@@ -344,7 +336,6 @@
     {
       "title": "Workflow environments for advanced cyberinfrastructure platforms.",
       "year": 2020,
-      "month": 0,
       "day": 1,
       "authors": "Rosa M. Badia, Jorge Ejarque, Francesc Lordan, Daniele Lezzi, Javier Conejero, Javier Álvarez Cid-Fuentes, Yolanda Becerra, Anna Queralt",
       "venue": "CoRR",
@@ -355,7 +346,6 @@
     {
       "title": "Workflow Environments for Advanced Cyberinfrastructure Platforms.",
       "year": 2019,
-      "month": 0,
       "day": 14,
       "authors": "Rosa M. Badia, Jorge Ejarque, Francesc Lordan, Daniele Lezzi, Javier Conejero, Javier Álvarez Cid-Fuentes, Yolanda Becerra, Anna Queralt",
       "venue": "ICDCS",
@@ -366,7 +356,6 @@
     {
       "title": "Introduction to CEBDA 2018.",
       "year": 2018,
-      "month": 0,
       "day": 24,
       "authors": "Shadi Ibrahim, Manish Parashar, Anna Queralt, Domenico Talia",
       "venue": "IPDPS Workshops",
@@ -377,7 +366,6 @@
     {
       "title": "Machine Learning-based Query Augmentation for SPARQL Endpoints.",
       "year": 2018,
-      "month": 0,
       "day": 11,
       "authors": "Mariano Rico, Rizkallah Touma, Anna Queralt, María S. Pérez",
       "venue": "WEBIST",
@@ -388,7 +376,6 @@
     {
       "title": "mF2C: towards a coordinated management of the IoT-fog-cloud continuum.",
       "year": 2018,
-      "month": 0,
       "day": 5,
       "authors": "Xavi Masip-Bruin, Eva Marín-Tordera, Ana Juan Ferrer, Anna Queralt, Admela Jukan, Jordi Garcia, Daniele Lezzi, Jens Jensen, Cristovao Cordeiro, Alexander J. Leckey, Antonio Salis, Denis Guilhot, Matija Cankar",
       "venue": "SmartObjects@MobiHoc",
@@ -399,7 +386,6 @@
     {
       "title": "Dataclay: A distributed data store for effective inter-player data sharing.",
       "year": 2017,
-      "month": 0,
       "day": 30,
       "authors": "Jonathan Martí, Anna Queralt, Daniel Gasull, Alex Barceló, Juan José Costa, Toni Cortes",
       "venue": "J. Syst. Softw.",
@@ -410,7 +396,6 @@
     {
       "title": "PyCOMPSs: Parallel computational workflows in Python.",
       "year": 2017,
-      "month": 0,
       "day": 14,
       "authors": "Enric Tejedor, Yolanda Becerra, Guillem Alomar, Anna Queralt, Rosa M. Badia, Jordi Torres, Toni Cortes, Jesús Labarta",
       "venue": "Int. J. High Perform. Comput. Appl.",
@@ -421,7 +406,6 @@
     {
       "title": "Predicting Access to Persistent Objects Through Static Code Analysis.",
       "year": 2017,
-      "month": 0,
       "day": 11,
       "authors": "Rizkallah Touma, Anna Queralt, Toni Cortes, María S. Pérez",
       "venue": "ADBIS (Short Papers and Workshops)",
@@ -432,7 +416,6 @@
     {
       "title": "Fusing Storage and Computing for the Domain of Business Intelligence and Analytics - Research Opportunities.",
       "year": 2015,
-      "month": 0,
       "day": 24,
       "authors": "Anna Queralt, Jonathan Martí, Henning Baars, André Brinkmann, Toni Cortes",
       "venue": "HICSS",
@@ -443,7 +426,6 @@
     {
       "title": "Big Data Benchmark Compendium.",
       "year": 2015,
-      "month": 0,
       "day": 24,
       "authors": "Todor Ivanov, Tilmann Rabl, Meikel Poess, Anna Queralt, John Poelman, Nicolás Poggi, Jeffrey Buell",
       "venue": "TPCTC",
@@ -454,7 +436,6 @@
     {
       "title": "AuRUS: explaining the validation of UML/OCL conceptual schemas.",
       "year": 2015,
-      "month": 0,
       "day": 18,
       "authors": "Guillem Rull, Carles Farré, Anna Queralt, Ernest Teniente, Toni Urpí",
       "venue": "Softw. Syst. Model.",
@@ -465,7 +446,6 @@
     {
       "title": "Specifying Artifact-Centric Business Process Models in UML.",
       "year": 2014,
-      "month": 0,
       "day": 3,
       "authors": "Montserrat Estañol, Anna Queralt, Maria-Ribera Sancho, Ernest Teniente",
       "venue": "BMSD",
@@ -476,7 +456,6 @@
     {
       "title": "Automated reasoning on UML conceptual schemas with derived information and queries.",
       "year": 2013,
-      "month": 0,
       "day": 27,
       "authors": "Carles Farré, Anna Queralt, Guillem Rull, Ernest Teniente, Toni Urpí",
       "venue": "Inf. Softw. Technol.",
@@ -487,7 +466,6 @@
     {
       "title": "Towards DaaS 2.0: Enriching Data Models.",
       "year": 2013,
-      "month": 0,
       "day": 24,
       "authors": "Jonathan Martí, Daniel Gasull, Anna Queralt, Toni Cortes",
       "venue": "SERVICES",
@@ -498,7 +476,6 @@
     {
       "title": "OCL-Lite: Finite reasoning on UML/OCL conceptual schemas.",
       "year": 2012,
-      "month": 0,
       "day": 29,
       "authors": "Anna Queralt, Alessandro Artale, Diego Calvanese, Ernest Teniente",
       "venue": "Data Knowl. Eng.",
@@ -509,7 +486,6 @@
     {
       "title": "Artifact-Centric Business Process Models in UML.",
       "year": 2012,
-      "month": 0,
       "day": 21,
       "authors": "Montserrat Estañol, Anna Queralt, Maria-Ribera Sancho, Ernest Teniente",
       "venue": "Business Process Management Workshops",
@@ -520,7 +496,6 @@
     {
       "title": "OCL-Lite: A Decidable (Yet Expressive) Fragment of OCL.",
       "year": 2012,
-      "month": 0,
       "day": 10,
       "authors": "Anna Queralt, Alessandro Artale, Diego Calvanese, Ernest Teniente",
       "venue": "Description Logics",
@@ -531,7 +506,6 @@
     {
       "title": "Verification and Validation of UML Conceptual Schemas with OCL Constraints.",
       "year": 2012,
-      "month": 0,
       "day": 6,
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "ACM Trans. Softw. Eng. Methodol.",
@@ -542,7 +516,6 @@
     {
       "title": "AuRUS: Automated Reasoning on UML/OCL Schemas.",
       "year": 2010,
-      "month": 0,
       "day": 27,
       "authors": "Anna Queralt, Guillem Rull, Ernest Teniente, Carles Farré, Toni Urpí",
       "venue": "ER",
@@ -553,7 +526,6 @@
     {
       "title": "Reasoning on UML Conceptual Schemas with Operations.",
       "year": 2009,
-      "month": 0,
       "day": 23,
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "CAiSE",
@@ -564,7 +536,6 @@
     {
       "title": "Decidable Reasoning in UML Schemas with Constraints.",
       "year": 2009,
-      "month": 0,
       "day": 18,
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "JISBD",
@@ -575,7 +546,6 @@
     {
       "title": "Decidable Reasoning in UML Schemas with Constraints.",
       "year": 2008,
-      "month": 0,
       "day": 23,
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "CAiSE",
@@ -586,7 +556,6 @@
     {
       "title": "A platform independent model for the electronic marketplace domain.",
       "year": 2008,
-      "month": 0,
       "day": 18,
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "Softw. Syst. Model.",
@@ -597,7 +566,6 @@
     {
       "title": "Validation of UML Conceptual Schemas with Operations.",
       "year": 2008,
-      "month": 0,
       "day": 10,
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "CAiSE Forum",
@@ -608,7 +576,6 @@
     {
       "title": "Drawing Preconditions of Operation Contracts from Conceptual Schemas.",
       "year": 2008,
-      "month": 0,
       "day": 2,
       "authors": "Dolors Costal, Cristina Gómez, Anna Queralt, Ernest Teniente",
       "venue": "CAiSE",
@@ -619,7 +586,6 @@
     {
       "title": "Improving the definition of general constraints in UML.",
       "year": 2008,
-      "month": 0,
       "day": 2,
       "authors": "Dolors Costal, Cristina Gómez, Anna Queralt, Ruth Raventós, Ernest Teniente",
       "venue": "Softw. Syst. Model.",
@@ -630,7 +596,6 @@
     {
       "title": "Reasoning on UML Class Diagrams with OCL Constraints.",
       "year": 2006,
-      "month": 0,
       "day": 25,
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "ER",
@@ -641,7 +606,6 @@
     {
       "title": "Specifying the Semantics of Operation Contracts in Conceptual Modeling.",
       "year": 2006,
-      "month": 0,
       "day": 16,
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "J. Data Semant.",
@@ -652,7 +616,6 @@
     {
       "title": "Facilitating the Definition of General Constraints in UML.",
       "year": 2006,
-      "month": 0,
       "day": 2,
       "authors": "Dolors Costal, Cristina Gómez, Anna Queralt, Ruth Raventós, Ernest Teniente",
       "venue": "MoDELS",
@@ -663,7 +626,6 @@
     {
       "title": "On the Semantics of Operation Contracts in Conceptual Modeling.",
       "year": 2005,
-      "month": 0,
       "day": 10,
       "authors": "Anna Queralt, Ernest Teniente",
       "venue": "CAiSE Short Paper Proceedings",
@@ -673,9 +635,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-11-13T18:08:28.853Z",
+    "lastUpdated": "2026-12-11T13:31:07.447Z",
     "personID": "82/6372",
     "minYear": 2000,
-    "count": 61
+    "count": 62
   }
 }

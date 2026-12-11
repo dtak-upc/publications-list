@@ -53,21 +53,27 @@ jobs:
           ls -lh publications/*.xml
       
       - name: Create JSON files
-        run: npm run fetch
+        run: |
+          npm run scrap-publications
+          npm run fetch-publications
+          npm run fetch-projects
       
       - name: Prepare GitHub Pages site
         run: |
           mkdir -p site
-          cp data/*.json site/
 
-          # Generate a homepage listing the XML files.
+          # Copy only the two files to publish.
+          cp data/projects.json site/
+          cp data/publications.json site/
+
+          # Generate a homepage listing the published files.
           {
             echo '<!doctype html>'
             echo '<html lang="en">'
             echo '<head><meta charset="utf-8"><title>DBLP XML files</title></head>'
             echo '<body><h1>DBLP XML files</h1><ul>'
 
-            for file in site/*.json; do
+            for file in static/*; do
               [ -f "$file" ] || continue
               name=$(basename "$file")
               printf '<li><a href="%s">%s</a></li>\n' "$name" "$name"

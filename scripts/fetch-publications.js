@@ -1,5 +1,4 @@
 const fs = require('fs');
-const fetch = require('node-fetch');
 const { DOMParser } = require('xmldom');
 const path = require('path');
 const fsprom = require('node:fs/promises');
@@ -60,7 +59,7 @@ function parsePublications(xmlData, minYear = 2000) {
         try {
             const title = pub.getElementsByTagName('title')[0]?.textContent?.trim() || 'Untitled';
             const year = parseInt(pub.getElementsByTagName('year')[0]?.textContent || '0', 10);
-            const month = parseInt(pub.getElementsByTagName('month')[0]?.textContent || '0', 10);
+            const month = pub.getElementsByTagName('month')[0]?.textContent;
             const day = parseInt(pub.getAttribute('mdate')?.split('-')[2] || '0', 10);
             
             if (year < minYear || year === 0) return;
@@ -250,6 +249,33 @@ async function fetchAllPublications() {
     return { individualFiles, allPublications: uniquePublications };
 }
 
+function generateMarkdownFromJson(publications) {
+    const pubs = publications.publications;
+
+    // Sort publications by year (newest first)
+    pubs.sort((a, b) => Number(b.year) - Number(a.year));
+
+    let markdown = "";
+
+    for (const pub of pubs) {
+        const title = pub.title || "Untitled";
+        const year = pub.year || "Unknown year";
+        const authors = pub.authors || "";
+        const venue = pub.venue || "";
+        const pages = pub.pages || "";
+        const url = pub.url || "";
+
+        markdown += `## ${title}\n\n`;
+        markdown += `**Authors:** ${authors}\n\n`;
+        markdown += `${venue}: ${pages} (${year})\n\n`;
+        markdown += `**URL:** ${url}\n\n`;
+    }
+
+    fs.writeFileSync("static/publications.md", markdown, "utf-8");
+
+    console.log(`Generated Markdown for ${pubs.length} publications.`);
+}
+
 // Save data to files
 async function saveData() {
     try {
@@ -289,10 +315,14 @@ async function saveData() {
                 totalPublications: allPublications.length
             }
         };
-        fs.writeFileSync('data/all-publications.json', JSON.stringify(allData, null, 2));
+        fs.writeFileSync('static/publications.json', JSON.stringify(allData, null, 2));
         console.log(`   ✓ Saved data/all-publications.json (${allPublications.length} publications total)`);
         
         console.log('\n🎉 All files saved successfully!');
+
+        console.log("Generating markdown")
+        generateMarkdownFromJson(allData)
+        console.log("Markdown successfully generated")
         
     } catch (error) {
         console.error('❌ Fatal error:', error);
@@ -301,9 +331,8 @@ async function saveData() {
 }
 
 // Run the script if called directly
-if (require.main === module) {
-    saveData();
-}
+saveData();
+
 
 // Export functions for testing
 module.exports = {

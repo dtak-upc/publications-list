@@ -3,7 +3,7 @@
     {
       "title": "Operationalizing and Automating Data Validation in Data Spaces.",
       "year": 2026,
-      "month": null,
+      "month": "June",
       "day": 18,
       "authors": "Achraf Hmimou, Petar Jovanovic, Sergi Nadal, Oscar Romero, Anna Queralt",
       "venue": "Data Sci. Eng.",
@@ -12,9 +12,20 @@
       "slug": "sergi-nadal"
     },
     {
+      "title": "Text Data Integration.",
+      "year": 2026,
+      "month": "March",
+      "day": 16,
+      "authors": "Md. Ataur Rahman, Dimitris Sacharidis, Óscar Romero, Sergi Nadal",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2603.27055",
+      "pages": "Unknown",
+      "slug": "sergi-nadal"
+    },
+    {
       "title": "CAPS: Cost-Aware ML Pipeline Selection.",
       "year": 2026,
-      "month": null,
+      "month": "March",
       "day": 9,
       "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alberto Abelló, Sergi Nadal, Alkis Simitsis",
       "venue": "Proc. VLDB Endow.",
@@ -25,7 +36,7 @@
     {
       "title": "Freyja: Efficient Join Discovery in Data Lakes.",
       "year": 2026,
-      "month": null,
+      "month": "April",
       "day": 25,
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "IEEE Trans. Knowl. Data Eng.",
@@ -34,20 +45,9 @@
       "slug": "sergi-nadal"
     },
     {
-      "title": "Text Data Integration.",
-      "year": 2026,
-      "month": null,
-      "day": 16,
-      "authors": "Md. Ataur Rahman, Dimitris Sacharidis, Óscar Romero, Sergi Nadal",
-      "venue": "CoRR",
-      "url": "https://doi.org/10.48550/arXiv.2603.27055",
-      "pages": "Unknown",
-      "slug": "sergi-nadal"
-    },
-    {
       "title": "Discovery-Driven Integration of Disjoint Tables via Text.",
       "year": 2026,
-      "month": null,
+      "month": "September",
       "day": 15,
       "authors": "Md. Ataur Rahman, Dimitris Sacharidis, Oscar Romero, Sergi Nadal",
       "venue": "CoRR",
@@ -56,9 +56,19 @@
       "slug": "sergi-nadal"
     },
     {
+      "title": "DIADA: Automatic Data Composition in Data Lakes.",
+      "year": 2026,
+      "month": "October",
+      "day": 14,
+      "authors": "Marc Maynou, Albert Martin, Sergi Nadal, Anna Queralt, Oscar Romero",
+      "venue": "CoRR",
+      "url": "https://doi.org/10.48550/arXiv.2610.01646",
+      "pages": "Unknown",
+      "slug": "sergi-nadal"
+    },
+    {
       "title": "Supporting Data Discovery Tasks at Scale with FREYJA.",
       "year": 2025,
-      "month": 0,
       "day": 10,
       "authors": "Marc Maynou, Sergi Nadal",
       "venue": "EDBT",
@@ -69,7 +79,6 @@
     {
       "title": "Hyppo: Efficient Discovery and Execution of Data Science Pipelines in Collaborative Environments.",
       "year": 2025,
-      "month": 0,
       "day": 10,
       "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alkis Simitsis, Alberto Abelló, Sergi Nadal",
       "venue": "EDBT",
@@ -80,8 +89,8 @@
     {
       "title": "Enhancing data discovery with contextual pre-filtering.",
       "year": 2025,
-      "month": null,
-      "day": 1,
+      "month": "December",
+      "day": 22,
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "J. Big Data",
       "url": "https://doi.org/10.1186/s40537-025-01312-5",
@@ -89,9 +98,18 @@
       "slug": "sergi-nadal"
     },
     {
+      "title": "Incremental schema integration for data wrangling via knowledge graphs.",
+      "year": 2024,
+      "day": 22,
+      "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
+      "venue": "Semantic Web",
+      "url": "https://doi.org/10.3233/SW-233347",
+      "pages": "793-830",
+      "slug": "sergi-nadal"
+    },
+    {
       "title": "FREYJA: Efficient Join Discovery in Data Lakes.",
       "year": 2024,
-      "month": 0,
       "day": 15,
       "authors": "Marc Maynou, Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero, Anna Queralt",
       "venue": "CoRR",
@@ -102,7 +120,6 @@
     {
       "title": "Mitigating Data Sparsity in Integrated Data through Text Conceptualization.",
       "year": 2024,
-      "month": 0,
       "day": 14,
       "authors": "Md. Ataur Rahman, Sergi Nadal, Oscar Romero, Dimitris Sacharidis",
       "venue": "ICDE",
@@ -113,7 +130,6 @@
     {
       "title": "HYPPO: Using Equivalences to Optimize Pipelines in Exploratory Machine Learning.",
       "year": 2024,
-      "month": 0,
       "day": 6,
       "authors": "Antonios Kontaxakis, Dimitris Sacharidis, Alkis Simitsis, Alberto Abelló, Sergi Nadal",
       "venue": "ICDE",
@@ -122,20 +138,8 @@
       "slug": "sergi-nadal"
     },
     {
-      "title": "Incremental schema integration for data wrangling via knowledge graphs.",
-      "year": 2024,
-      "month": 0,
-      "day": 3,
-      "authors": "Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou",
-      "venue": "Semantic Web",
-      "url": "https://doi.org/10.3233/SW-233347",
-      "pages": "793-830",
-      "slug": "sergi-nadal"
-    },
-    {
       "title": "Discovery of Semantic Non-Syntactic Joins.",
       "year": 2024,
-      "month": 0,
       "day": 2,
       "authors": "Marc Maynou, Sergi Nadal",
       "venue": "DOLAP",
@@ -146,7 +150,6 @@
     {
       "title": "There is no Data Science without Data Governance: a Proposal Based on Knowledge Graphs.",
       "year": 2024,
-      "month": 0,
       "day": 2,
       "authors": "Besim Bilalli, Petar Jovanovic, Sergi Nadal, Anna Queralt, Oscar Romero",
       "venue": "DOLAP",
@@ -155,20 +158,9 @@
       "slug": "sergi-nadal"
     },
     {
-      "title": "Generating valid test data through data cloning.",
-      "year": 2023,
-      "month": null,
-      "day": 6,
-      "authors": "Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal",
-      "venue": "Future Gener. Comput. Syst.",
-      "url": "https://doi.org/10.1016/j.future.2023.02.020",
-      "pages": "179-191",
-      "slug": "sergi-nadal"
-    },
-    {
       "title": "Automated database design for document stores with multicriteria optimization.",
       "year": 2023,
-      "month": null,
+      "month": "July",
       "day": 12,
       "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló, Esteban Zimányi",
       "venue": "Knowl. Inf. Syst.",
@@ -177,9 +169,19 @@
       "slug": "sergi-nadal"
     },
     {
+      "title": "Generating valid test data through data cloning.",
+      "year": 2023,
+      "month": "July",
+      "day": 6,
+      "authors": "Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal",
+      "venue": "Future Gener. Comput. Syst.",
+      "url": "https://doi.org/10.1016/j.future.2023.02.020",
+      "pages": "179-191",
+      "slug": "sergi-nadal"
+    },
+    {
       "title": "Graph-Driven Federated Data Management.",
       "year": 2023,
-      "month": 0,
       "day": 15,
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
       "venue": "IEEE Trans. Knowl. Data Eng.",
@@ -190,7 +192,6 @@
     {
       "title": "Measuring and Predicting the Quality of a Join for Data Discovery.",
       "year": 2023,
-      "month": 0,
       "day": 7,
       "authors": "Sergi Nadal, Raquel Panadero, Javier Flores, Oscar Romero",
       "venue": "CoRR",
@@ -201,7 +202,6 @@
     {
       "title": "Operationalizing and automating Data Governance.",
       "year": 2022,
-      "month": 0,
       "day": 26,
       "authors": "Sergi Nadal, Petar Jovanovic, Besim Bilalli, Oscar Romero",
       "venue": "J. Big Data",
@@ -212,8 +212,7 @@
     {
       "title": "Graph-Driven Federated Data Management (Extended Abstract).",
       "year": 2022,
-      "month": 0,
-      "day": 21,
+      "day": 22,
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
       "venue": "ICDE",
       "url": "https://doi.org/10.1109/ICDE53745.2022.00130",
@@ -223,7 +222,6 @@
     {
       "title": "A Data Quality Framework for Graph-Based Virtual Data Integration Systems.",
       "year": 2022,
-      "month": 0,
       "day": 10,
       "authors": "Yalei Li, Sergi Nadal, Oscar Romero",
       "venue": "ADBIS",
@@ -234,7 +232,6 @@
     {
       "title": "Big DataBase Management System.",
       "year": 2022,
-      "month": 0,
       "day": 10,
       "authors": "Alberto Abelló, Sergi Nadal",
       "venue": "EDBT/ICDT Workshops",
@@ -245,7 +242,6 @@
     {
       "title": "D3M: Automated Data-Driven Decision Making.",
       "year": 2022,
-      "month": 0,
       "day": 10,
       "authors": "Carles Farré, Javier Flores, Sergi Nadal, Alejandra Volkova",
       "venue": "RCIS Workshops",
@@ -256,7 +252,6 @@
     {
       "title": "The Knowledge Graph Lifecycle in NTT DATA.",
       "year": 2022,
-      "month": 0,
       "day": 10,
       "authors": "Javier Flores, Emmanuel Jamin, Sergi Nadal, Oscar Romero",
       "venue": "ISWC (Posters/Demos/Industry)",
@@ -267,7 +262,6 @@
     {
       "title": "Towards Scalable Data Discovery.",
       "year": 2021,
-      "month": 0,
       "day": 26,
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "EDBT",
@@ -278,7 +272,6 @@
     {
       "title": "Effective and Scalable Data Discovery with NextiaJD.",
       "year": 2021,
-      "month": 0,
       "day": 26,
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "EDBT",
@@ -289,7 +282,6 @@
     {
       "title": "Quarry: A User-centered Big Data Integration Platform.",
       "year": 2021,
-      "month": 0,
       "day": 26,
       "authors": "Petar Jovanovic, Sergi Nadal, Oscar Romero, Alberto Abelló, Besim Bilalli",
       "venue": "Inf. Syst. Frontiers",
@@ -300,7 +292,6 @@
     {
       "title": "DocDesign 2.0: Automated Database Design for Document Stores with Multi-criteria Optimization.",
       "year": 2021,
-      "month": 0,
       "day": 7,
       "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló",
       "venue": "EDBT",
@@ -311,7 +302,6 @@
     {
       "title": "On the Performance Impact of Using JSON, Beyond Impedance Mismatch.",
       "year": 2020,
-      "month": 0,
       "day": 7,
       "authors": "Moditha Hewasinghage, Sergi Nadal, Alberto Abelló",
       "venue": "ADBIS (Short Papers)",
@@ -322,7 +312,6 @@
     {
       "title": "Scalable Data Discovery Using Profiles.",
       "year": 2020,
-      "month": 0,
       "day": 1,
       "authors": "Javier Flores, Sergi Nadal, Oscar Romero",
       "venue": "CoRR",
@@ -333,7 +322,6 @@
     {
       "title": "An integration-oriented ontology to govern evolution in Big Data ecosystems.",
       "year": 2019,
-      "month": 0,
       "day": 19,
       "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
       "venue": "Inf. Syst.",
@@ -344,7 +332,6 @@
     {
       "title": "ODIN: A Dataspace Management System.",
       "year": 2019,
-      "month": 0,
       "day": 10,
       "authors": "Sergi Nadal, Kashif Rabbani, Oscar Romero, Shumet Tadesse",
       "venue": "ISWC (Satellites)",
@@ -355,7 +342,6 @@
     {
       "title": "Intermediate Results Materialization Selection and Format for Data-Intensive Flows.",
       "year": 2018,
-      "month": 0,
       "day": 30,
       "authors": "Rana Faisal Munir, Sergi Nadal, Oscar Romero, Alberto Abelló, Petar Jovanovic, Maik Thiele, Wolfgang Lehner",
       "venue": "Fundam. Informaticae",
@@ -366,7 +352,6 @@
     {
       "title": "MDM: Governing Evolution in Big Data Ecosystems.",
       "year": 2018,
-      "month": 0,
       "day": 29,
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis",
       "venue": "EDBT",
@@ -377,7 +362,6 @@
     {
       "title": "FAME: Supporting Continuous Requirements Elicitation by Combining User Feedback and Monitoring.",
       "year": 2018,
-      "month": 0,
       "day": 9,
       "authors": "Marc Oriol, Melanie J. C. Stade, Farnaz Fotrousi, Sergi Nadal, Jovan Varga, Norbert Seyff, Alberto Abelló, Xavier Franch, Jordi Marco, Oleg Schmidt",
       "venue": "RE",
@@ -388,7 +372,6 @@
     {
       "title": "A Situational Approach for the Definition and Tailoring of a Data-Driven Software Evolution Method.",
       "year": 2018,
-      "month": 0,
       "day": 7,
       "authors": "Xavier Franch, Jolita Ralyté, Anna Perini, Alberto Abelló, David Ameller, Jesús Gorroñogoitia, Sergi Nadal, Marc Oriol, Norbert Seyff, Alberto Siena, Angelo Susi",
       "venue": "CAiSE",
@@ -399,7 +382,6 @@
     {
       "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
       "year": 2018,
-      "month": 0,
       "day": 1,
       "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
       "venue": "CoRR",
@@ -410,7 +392,6 @@
     {
       "title": "A software reference architecture for semantic-aware Big Data systems.",
       "year": 2017,
-      "month": 0,
       "day": 16,
       "authors": "Sergi Nadal, Victor Herrero, Oscar Romero, Alberto Abelló, Xavier Franch, Stijn Vansummeren, Danilo Valerio",
       "venue": "Inf. Softw. Technol.",
@@ -421,7 +402,6 @@
     {
       "title": "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems.",
       "year": 2017,
-      "month": 0,
       "day": 10,
       "authors": "Sergi Nadal, Oscar Romero, Alberto Abelló, Panos Vassiliadis, Stijn Vansummeren",
       "venue": "EDBT/ICDT Workshops",
@@ -432,7 +412,6 @@
     {
       "title": "Big Data Management Challenges in SUPERSEDE.",
       "year": 2017,
-      "month": 0,
       "day": 10,
       "authors": "Sergi Nadal, Alberto Abelló, Oscar Romero, Jovan Varga",
       "venue": "EDBT/ICDT Workshops",
@@ -443,7 +422,6 @@
     {
       "title": "Quarry: Digging Up the Gems of Your Data Treasury.",
       "year": 2015,
-      "month": 0,
       "day": 29,
       "authors": "Petar Jovanovic, Oscar Romero, Alkis Simitsis, Alberto Abelló, Héctor Candón, Sergi Nadal",
       "venue": "EDBT",
@@ -454,7 +432,6 @@
     {
       "title": "An Approach for Alert Raising in Real-Time Data Warehouses.",
       "year": 2015,
-      "month": 0,
       "day": 20,
       "authors": "Maximiliano Ariel López, Sergi Nadal, Mahfoud Djedaini, Patrick Marcel, Verónika Peralta, Pedro Furtado",
       "venue": "EDA",
@@ -465,7 +442,6 @@
     {
       "title": "Materializing Baseline Views for Deviation Detection Exploratory OLAP.",
       "year": 2015,
-      "month": 0,
       "day": 7,
       "authors": "Pedro Furtado, Sergi Nadal, Verónika Peralta, Mahfoud Djedaini, Nicolas Labroche, Patrick Marcel",
       "venue": "DaWaK",
@@ -475,9 +451,9 @@
     }
   ],
   "metadata": {
-    "lastUpdated": "2026-11-13T18:08:25.741Z",
+    "lastUpdated": "2026-12-11T13:31:05.365Z",
     "personID": "160/1064",
     "minYear": 2000,
-    "count": 43
+    "count": 44
   }
 }
