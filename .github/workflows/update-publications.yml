@@ -56,8 +56,7 @@ jobs:
           mkdir -p site
 
           # Copy only the two files to publish.
-          cp data/projects.json site/
-          cp data/publications.json site/
+          cp static/* site/
 
           # Generate a homepage listing the published files.
           {
