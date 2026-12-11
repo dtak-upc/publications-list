@@ -51,31 +51,53 @@ jobs:
           npm run fetch-publications
           npm run fetch-projects
       
+      
       - name: Prepare GitHub Pages site
         run: |
           mkdir -p site
 
-          # Copy only the two files to publish.
-          cp static/* site/
+          # Copy Markdown and JSON files.
+          cp static/*.md site/
+          cp static/*.json site/
 
-          # Generate a homepage listing the published files.
+          # Configure Jekyll.
+          cat > site/_config.yml <<'EOF'
+          title: Research Publications and Projects
+          markdown: kramdown
+          theme: minima
+          EOF
+
+          # Generate homepage.
           {
-            echo '<!doctype html>'
-            echo '<html lang="en">'
-            echo '<head><meta charset="utf-8"><title>DBLP XML files</title></head>'
-            echo '<body><h1>DBLP XML files</h1><ul>'
-
-            for file in static/*; do
+            echo '---'
+            echo 'layout: default'
+            echo 'title: Home'
+            echo '---'
+            echo '# Research Publications and Projects'
+            echo ''
+            echo '## Markdown pages'
+            echo ''
+            for file in site/*.md; do
               [ -f "$file" ] || continue
               name=$(basename "$file")
-              printf '<li><a href="%s">%s</a></li>\n' "$name" "$name"
+              [ "$name" = "index.md" ] && continue
+              title="${name%.md}"
+              printf -- '- [%s](%s)\n' "$title" "$title"
             done
 
-            echo '</ul></body></html>'
-          } > site/index.html
+            echo ''
+            echo '## JSON data'
+            echo ''
+            for file in site/*.json; do
+              [ -f "$file" ] || continue
+              name=$(basename "$file")
+              printf -- '- [%s](%s)\n' "$name" "$name"
+            done
+          } > site/index.md
 
           echo "Files prepared for publication:"
           find site -maxdepth 1 -type f -print
+
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
