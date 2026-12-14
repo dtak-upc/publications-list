@@ -30,3 +30,4 @@ dblp-browser-profile
 dblp-data
 publications
 static
+data/*.html

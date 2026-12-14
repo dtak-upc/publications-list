@@ -31,9 +31,9 @@ Object.entries(config.authors).forEach(([slug, author]) => {
 const urls = []
 
 for (const [personKey, personID] of Object.entries(personDictionary)) {
-        console.log(`\n📚 Processing ${personKey} (${personID})...`);
-        const url = `https://dblp.org/pid/${personID}.xml`;
-        urls.push(url)
+    console.log(`\n📚 Processing ${personKey} (${personID})...`);
+    const url = `https://dblp.org/pid/${personID}.xml`;
+    urls.push([url, personKey]);
 }
 
 
@@ -118,9 +118,8 @@ async function main() {
   try {
     const page = context.pages()[0] || await context.newPage();
 
-    for (const url of urls) {
-      const personId = url
-        .replace(/^.*pid\//, "").replace(/\//g, "_")
+    for (const [url, personKey] of urls) {
+      const personId = url.replace(/^.*pid\//, "").replace(/\//g, "_")
 
       const outputFile = path.join(
         OUTPUT_DIR,

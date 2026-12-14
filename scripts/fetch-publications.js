@@ -305,6 +305,16 @@ async function saveData() {
             
             fs.writeFileSync(filename, JSON.stringify(fileData, null, 2));
             console.log(`   ✓ Saved ${filename} (${data.publications.length} publications)`);
+
+
+            // Additional HTML file containing the JSON inside a div
+            const htmlFilename = filename.replace(/\.json$/, '.html');
+            const htmlContent = `
+                <div id="publications-data">
+                    ${JSON.stringify(fileData, null, 2)}
+                </div>
+                `;
+            fs.writeFileSync(htmlFilename, htmlContent);
         }
         
         // Save merged file
