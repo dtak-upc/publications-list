@@ -62,6 +62,7 @@ jobs:
           cp static/*.md site/
           cp static/*.json site/
           cp data/*.json site/
+          cp data/*.html site/
 
           # Configure Jekyll.
           cat > site/_config.yml <<'EOF'
