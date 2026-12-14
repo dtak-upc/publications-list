@@ -333,6 +333,14 @@ async function saveData() {
         }
         
         fs.writeFileSync('static/publications.json', JSON.stringify(allData, null, 2));
+
+        const htmlContent = `
+            <div id="publications-data">
+                ${JSON.stringify(allData, null, 2)}
+            </div>
+            `;
+        fs.writeFileSync('data/all-publications.html', htmlContent);
+
         console.log(`   ✓ Saved data/all-publications.json (${allPublications.length} publications total)`);
         
         console.log('\n🎉 All files saved successfully!');
