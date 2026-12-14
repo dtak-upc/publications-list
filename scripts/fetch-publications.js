@@ -1,5 +1,5 @@
 const fs = require('fs');
-const { DOMParser } = require('xmldom');
+const { DOMParser } = require('@xmldom/xmldom');
 const path = require('path');
 const fsprom = require('node:fs/promises');
 

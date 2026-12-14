@@ -59,6 +59,7 @@ jobs:
           # Copy Markdown and JSON files.
           cp static/*.md site/
           cp static/*.json site/
+          cp data/*.json site/
 
           # Configure Jekyll.
           cat > site/_config.yml <<'EOF'
